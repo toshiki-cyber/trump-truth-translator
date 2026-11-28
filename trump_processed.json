@@ -40218,6 +40218,83 @@
       "media_identity": "attachment:117687912933180934:",
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-11-28T16:25:43.810617Z"
+    },
+    "truth:117694508415090547": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43768",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/508/229/048/500/original/bcf759acce57da36.jpeg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:21:17 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-11-28T14:25:23.656816Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43768",
+      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/508/229/048/500/original/bcf759acce57da36.jpeg",
+      "media_identity": "attachment:117694508415090547:bcf759acce57da36.jpeg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/508/229/048/500/small/bcf759acce57da36.jpeg",
+      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/508/229/048/500/original/bcf759acce57da36.jpeg",
+      "truth_social_id": "117694508415090547",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-11-28T14:30:23.656830Z"
+    },
+    "truth:117694509901988603": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43767",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/509/820/686/478/original/b8530e741e3f008e.jpeg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:21:40 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.587066Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43767"
+    },
+    "truth:117694511154957605": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43766",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/511/050/107/407/original/0feefec80eb814b9.jpeg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:21:59 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.586923Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43766"
+    },
+    "truth:117694511762025684": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43765",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/511/698/259/053/original/2c818d829171b32c.jpeg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:22:08 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.586792Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43765"
+    },
+    "truth:117694512456318511": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43764",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19090/82892582bce376e2-b1f3a92328a5.jpg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:22:19 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.586662Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43764"
+    },
+    "truth:117694513456592425": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43763",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19089/3a8f6b7b05a217e8-0c03cea28973.jpg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:22:34 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.586530Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43763"
+    },
+    "truth:117694516326406752": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43769",
+      "source_text": "<p>Trash Island has been completely destroyed by the Storm! It is totally WIPED OUT, including the already eroding seawalls, which have collapsed along the Potomac, and the road, which has largely followed this wall — Almost everything is submerged and obliterated by the tides. God must have been watching the problems we’ve been having with a judge who did everything politically possible to stop a Great Golf Course from being built. Therefore, this was an Act of God! As we have been stating, the seawall has to be substantially lifted in order to protect the land and trees from floods. The Course is now dangerous and uninhabitable, and has been closed by the Department of the Interior, which is asking Judge Reyes to immediately allow this wonderful Project to proceed, without further delay. In the end, she will be very proud of the final product. It would be a shame to have to use the Appellate Courts on such a ridiculous and frivolous case — “A Golf Course for a Golf Course.” Thank you for your attention to this matter. GOD BLESS AMERICA! President DONALD J. TRUMP</p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/694/514/276/250/027/original/26fb36ffa4e2eca2.jpeg\">View image</a></p>",
+      "published": "Sat, 28 Nov 2026 14:23:18 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T14:25:22.586390Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43769"
     }
   }
 }
