@@ -40076,18 +40076,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43728",
       "source_text": "<p>Early reports from Iowa are that the Army’s mitigation efforts have far exceeded expectations.</p>",
       "published": "Wed, 25 Nov 2026 15:20:42 +0000",
-      "retry_count": 17,
-      "updated_at": "2026-11-28T10:10:41.133365Z",
+      "retry_count": 18,
+      "updated_at": "2026-11-28T16:15:41.992915Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43728",
       "first_seen": "2026-11-25T15:26:11.549969Z",
-      "no_media_confirmations": 19,
+      "no_media_confirmations": 20,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Early reports from Iowa are that the Army’s mitigation efforts have far exceeded expectations.",
       "truth_social_id": "117677755116150581",
       "source_fingerprint": "fp:Early reports from Iowa are that the Army’s mitigation efforts have far exceeded expectations.",
       "media_identity": "attachment:117677755116150581:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-11-28T16:10:41.133374Z"
+      "next_retry_at": "2026-11-28T22:15:41.992924Z"
     },
     "truth:117678202296534723": {
       "post_status": "RETRY",
@@ -40387,6 +40387,16 @@
       "truth_social_id": "117694516326406752",
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-11-28T16:25:43.353663Z"
+    },
+    "truth:117694939618513531": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43770",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19096/082bcf6062145b75-a83d32aeb50b.mp4\">View video</a></p>",
+      "published": "Sat, 28 Nov 2026 16:10:57 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-11-28T16:15:25.039833Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43770"
     }
   }
 }
