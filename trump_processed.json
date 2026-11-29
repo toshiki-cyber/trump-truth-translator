@@ -40446,14 +40446,20 @@
       "next_retry_at": "2026-11-29T21:26:15.030104Z"
     },
     "truth:117701500284345737": {
-      "post_status": "DISCOVERED",
+      "post_status": "RETRY",
       "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43774",
       "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@Schoenlaw\" rel=\"nofollow\">@<span>Schoenlaw</span></a></span>Iranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blockade and sanctions imposed by President Trump are working!!!  It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!!  The fear now is that the result of the midterms sends us back to a place of weakness, rather than supporting continued pressure on the terrorist Iranian regime!!! <span class=\"h-card\"><a href=\"https://truthsocial.com/@realDonaldTrump\" rel=\"nofollow\">@<span>realDonaldTrump</span></a></span></p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/43775\">Schoenlaw</a></p><blockquote><p>Iranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blockade and sanctions imposed by President Trump are working!!!  It takes time to undo all the damage done by the fools’ deals Presidents Obama and Biden made over many years!!!  The fear now is that the result of the midterms sends us back to a place of weakness, rather than supporting continued pressure on the terrorist Iranian regime!!! <span class=\"h-card\"><a href=\"https://truthsocial.com/@realDonaldTrump\" rel=\"nofollow\">@<span>realDonaldTrump</span></a></span></p></blockquote>",
       "published": "Sun, 29 Nov 2026 21:18:38 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-29T21:21:05.839843Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43774"
+      "retry_count": 1,
+      "updated_at": "2026-11-29T21:25:58.532139Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43774",
+      "first_seen": "2026-11-29T21:25:58.532099Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:RT \nhttps://truthsocial.com/@SchoenlawIranian currency is plummeting - now 3 million Rial per U.S. Dollar.  The blockade and sanctions imposed by Pres",
+      "next_retry_at": "2026-11-29T21:30:58.532148Z",
+      "truth_social_id": "117701500284345737"
     }
   }
 }
