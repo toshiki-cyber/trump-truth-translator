@@ -40463,6 +40463,22 @@
       "media_identity": "attachment:117701500284345737:",
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-11-29T23:26:15.240173Z"
+    },
+    "truth:117702244174982571": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43776",
+      "source_text": "<p>Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: <a href=\"https://thehill.com/media/6231675-trump-ny-times-lawsuit-proceeds/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thehill.com/media/6231675-trum</span><span class=\"invisible\">p-ny-times-lawsuit-proceeds/</span></a></p>",
+      "published": "Sun, 29 Nov 2026 23:08:36 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-11-29T23:10:58.053477Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43776",
+      "first_seen": "2026-11-29T23:10:58.053440Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: \nhttps://thehill.com/media/6231675-trump-ny-times-lawsui",
+      "next_retry_at": "2026-11-29T23:15:58.053484Z",
+      "truth_social_id": "117702244174982571"
     }
   }
 }
