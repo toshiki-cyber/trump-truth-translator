@@ -40427,14 +40427,20 @@
       "next_retry_at": "2026-11-29T19:56:13.551587Z"
     },
     "truth:117700895991045318": {
-      "post_status": "DISCOVERED",
+      "post_status": "RETRY",
       "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43773",
       "source_text": "<p>The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group to Great Fame and Fortune. He will be missed, but never forgotten! My condolences to his wonderful family. President DONALD J. TRUMP</p>",
       "published": "Sun, 29 Nov 2026 17:25:44 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-29T17:46:04.044120Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43773"
+      "retry_count": 1,
+      "updated_at": "2026-11-29T17:50:58.566170Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43773",
+      "first_seen": "2026-11-29T17:50:58.566131Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group ",
+      "next_retry_at": "2026-11-29T17:55:58.566180Z",
+      "truth_social_id": "117700895991045318"
     }
   }
 }
