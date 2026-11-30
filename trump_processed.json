@@ -40489,18 +40489,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43783",
       "source_text": "<p>Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving along quickly! President DJT</p>",
       "published": "Mon, 30 Nov 2026 03:07:01 +0000",
-      "retry_count": 4,
-      "updated_at": "2026-11-30T04:51:16.155463Z",
+      "retry_count": 5,
+      "updated_at": "2026-11-30T05:41:15.223843Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43783",
       "first_seen": "2026-11-30T03:15:56.573822Z",
-      "no_media_confirmations": 6,
+      "no_media_confirmations": 7,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving alon",
       "truth_social_id": "117703181722852617",
       "source_fingerprint": "fp:Working hard on legislation to bring back Motion Picture, Television, and Entertainment PRODUCTION to the United States, where it belongs. Moving alon",
       "media_identity": "attachment:117703181722852617:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-11-30T05:31:16.155475Z"
+      "next_retry_at": "2026-11-30T07:01:15.223854Z"
     },
     "truth:117703231401820060": {
       "post_status": "RETRY",
