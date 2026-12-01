@@ -40555,14 +40555,20 @@
       "next_retry_at": "2026-12-01T18:15:33.405535Z"
     },
     "truth:117712391683628483": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
+      "post_status": "BLOCKED",
+      "media_state": "INVALID",
       "status_url": "https://www.trumpstruth.org/statuses/43788",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/712/390/430/201/375/original/8333a368a7115be3.mp4\">View video</a></p>",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19105/8333a368a7115be3-1a9121da52c6.mp4\">View video</a></p>",
       "published": "Tue, 01 Dec 2026 18:09:14 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-01T18:10:31.812393Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43788"
+      "retry_count": 1,
+      "updated_at": "2026-12-01T18:15:33.355886Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43788",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19105/8333a368a7115be3-1a9121da52c6.mp4",
+      "media_identity": "attachment:117712391683628483:8333a368a7115be3-1a9121da52c6.mp4",
+      "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 145.3MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/712/390/430/201/375/original/8333a368a7115be3.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19105/8333a368a7115be3-1a9121da52c6.mp4",
+      "truth_social_id": "117712391683628483",
+      "next_retry_at": "2026-12-01T18:20:33.355901Z"
     },
     "truth:117712392870528547": {
       "post_status": "DISCOVERED",
