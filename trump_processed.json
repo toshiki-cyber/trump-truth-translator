@@ -40395,18 +40395,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43771",
       "source_text": "<p>Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explain to her that it’s Super Intelligence, not Artificial Intelligence, and our Great Chairman of the SEC, Paul Atkins, will soon be making that term mandatory. Like me, he likes ACCURACY in language! Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
       "published": "Sat, 28 Nov 2026 19:03:00 +0000",
-      "retry_count": 15,
-      "updated_at": "2026-12-01T02:25:42.270352Z",
+      "retry_count": 16,
+      "updated_at": "2026-12-01T08:30:48.525944Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43771",
       "first_seen": "2026-11-28T19:15:24.910588Z",
-      "no_media_confirmations": 17,
+      "no_media_confirmations": 18,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explai",
       "truth_social_id": "117695616171059915",
       "source_fingerprint": "fp:Shannon Bream is having a show on what she calls Artificial Intelligence (AI) — She says, “Artificial,” over and over again. Can someone please explai",
       "media_identity": "attachment:117695616171059915:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-01T08:25:42.270365Z"
+      "next_retry_at": "2026-12-01T14:30:48.525955Z"
     },
     "truth:117700895991045318": {
       "post_status": "RETRY",
