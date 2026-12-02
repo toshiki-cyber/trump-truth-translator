@@ -40607,19 +40607,22 @@
     },
     "truth:117713602284926155": {
       "post_status": "RETRY",
-      "media_state": "PENDING",
+      "media_state": "NO_MEDIA",
       "status_url": "https://www.trumpstruth.org/statuses/43791",
       "source_text": "<p>Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “Permitting Reform” is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs will be created. Many are saying that this is the Most Significant Bipartisan Victory in decades! President DONALD J. TRUMP</p>",
       "published": "Tue, 01 Dec 2026 23:17:07 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-01T23:50:29.568733Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-02T00:00:49.719123Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43791",
       "first_seen": "2026-12-01T23:40:28.933288Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "no_media_confirmations": 3,
+      "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “P",
-      "next_retry_at": "2026-12-02T00:00:29.568749Z",
-      "truth_social_id": "117713602284926155"
+      "truth_social_id": "117713602284926155",
+      "source_fingerprint": "fp:Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “P",
+      "media_identity": "attachment:117713602284926155:",
+      "failure_stage": "TRANSLATION",
+      "next_retry_at": "2026-12-02T00:05:49.719132Z"
     }
   }
 }
