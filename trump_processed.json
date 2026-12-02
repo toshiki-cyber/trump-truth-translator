@@ -40649,18 +40649,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43793",
       "source_text": "<p>By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal  Government is 100% against this move, and will act accordingly. Thank you for your attention to this matter! President DONALD J. TRUMP</p>",
       "published": "Wed, 02 Dec 2026 15:30:27 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-02T16:46:26.875295Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-02T17:01:31.258909Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43793",
       "first_seen": "2026-12-02T15:36:13.299080Z",
-      "no_media_confirmations": 3,
+      "no_media_confirmations": 4,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal  Governme",
       "truth_social_id": "117717429641526072",
       "source_fingerprint": "fp:By a vote of 3 to 2, Orange County, California, has unfairly decided to strip the name of the Great John Wayne from its airport. The Federal  Governme",
       "media_identity": "attachment:117717429641526072:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-02T16:51:26.875305Z"
+      "next_retry_at": "2026-12-02T17:11:31.258920Z"
     }
   }
 }
