@@ -40376,18 +40376,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43772",
       "source_text": "<p>FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, because Super Intelligence will always win out over Artificial Intelligence. It is a far more accurate name — It’s SUPER, not Artificial! President DONALD J. TRUMP</p>",
       "published": "Sat, 28 Nov 2026 19:02:41 +0000",
-      "retry_count": 24,
-      "updated_at": "2026-12-03T08:06:36.173453Z",
+      "retry_count": 25,
+      "updated_at": "2026-12-03T14:11:25.829092Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43772",
       "first_seen": "2026-11-28T19:15:24.716129Z",
-      "no_media_confirmations": 26,
+      "no_media_confirmations": 27,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, be",
       "truth_social_id": "117695614932536229",
       "source_fingerprint": "fp:FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, be",
       "media_identity": "attachment:117695614932536229:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-03T14:06:36.173463Z"
+      "next_retry_at": "2026-12-03T20:11:25.829103Z"
     },
     "truth:117695616171059915": {
       "post_status": "RETRY",
