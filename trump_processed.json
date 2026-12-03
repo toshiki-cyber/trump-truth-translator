@@ -40720,25 +40720,31 @@
       "status_url": "https://www.trumpstruth.org/statuses/43797",
       "source_text": "<p>The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers &amp; Politicians, proving conclusively that, despite long-time statements to the contrary, the Nobel Committee is highly political and politically controlled. Sources say that this is the reason your favorite President, ME(!), did not receive the Nobel Peace Prize, despite ending and/or stopping the start of 8 WARS (with more to come!). I have, fortunately for the World, proven to be very adept at doing so!<br />Members of the Committee felt strongly that the award should easily go to “TRUMP” but, the Norway Political Establishment stopped it, COLD, while at the same time claiming that they have absolutely No Power over who gets the “Prize,” a statement that has now proven to be false and completely incorrect! The last “winner” was a person that was known only for her  total hatred of Israel. The previous winner, a fine woman, immediately gave her Nobel Prize to me, presented at the Oval Office, stating that, with all of the wars that I have ended, “nobody in history has ever deserved the Nobel Peace Prize more than President Donald J. Trump. My record proves her correct, and so it goes. This has proven to be a massive embarrassment to the country of Norway. They should have done the right thing, but didn’t. I’m just happy that I’ve saved millions of lives in many countries (See the  recent statement made by the President of Azerbaijan while at the White House). God Bless the People of Norway! President DONALD J. TRUMP</p>",
       "published": "Thu, 03 Dec 2026 12:46:53 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-03T13:01:10.482818Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-03T13:16:07.670623Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43797",
       "first_seen": "2026-12-03T13:01:10.482775Z",
-      "no_media_confirmations": 1,
+      "no_media_confirmations": 2,
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contra",
-      "next_retry_at": "2026-12-03T13:06:10.482828Z",
+      "next_retry_at": "2026-12-03T13:26:07.670635Z",
       "truth_social_id": "117722448781336010"
     },
     "truth:117722534629698996": {
-      "post_status": "DISCOVERED",
+      "post_status": "RETRY",
       "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43798",
       "source_text": "<p>The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton &amp; Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT</p>",
       "published": "Thu, 03 Dec 2026 13:08:43 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-03T13:11:04.275241Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43798"
+      "retry_count": 1,
+      "updated_at": "2026-12-03T13:16:07.887311Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43798",
+      "first_seen": "2026-12-03T13:16:07.887287Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even a",
+      "next_retry_at": "2026-12-03T13:21:07.887320Z",
+      "truth_social_id": "117722534629698996"
     }
   }
 }
