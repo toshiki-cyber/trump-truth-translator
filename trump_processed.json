@@ -40739,18 +40739,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43798",
       "source_text": "<p>The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton &amp; Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT</p>",
       "published": "Thu, 03 Dec 2026 13:08:43 +0000",
-      "retry_count": 6,
-      "updated_at": "2026-12-03T18:41:22.111199Z",
+      "retry_count": 7,
+      "updated_at": "2026-12-03T21:31:23.438110Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43798",
       "first_seen": "2026-12-03T13:16:07.887287Z",
-      "no_media_confirmations": 8,
+      "no_media_confirmations": 9,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even a",
       "truth_social_id": "117722534629698996",
       "source_fingerprint": "fp:The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even a",
       "media_identity": "attachment:117722534629698996:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-03T21:21:22.111209Z"
+      "next_retry_at": "2026-12-04T02:51:23.438121Z"
     },
     "truth:117723302346950955": {
       "post_status": "RETRY",
