@@ -40414,18 +40414,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43773",
       "source_text": "<p>The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group to Great Fame and Fortune. He will be missed, but never forgotten! My condolences to his wonderful family. President DONALD J. TRUMP</p>",
       "published": "Sun, 29 Nov 2026 17:25:44 +0000",
-      "retry_count": 20,
-      "updated_at": "2026-12-03T07:06:20.932773Z",
+      "retry_count": 21,
+      "updated_at": "2026-12-03T13:11:21.182346Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43773",
       "first_seen": "2026-11-29T17:50:58.566131Z",
-      "no_media_confirmations": 22,
+      "no_media_confirmations": 23,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group ",
       "truth_social_id": "117700895991045318",
       "source_fingerprint": "fp:The Great Mike Love, a good friend of mine, is dead at 85. Mike was a spectacular person, had a unique and beautiful voice, and helped lead the group ",
       "media_identity": "attachment:117700895991045318:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-03T13:06:20.932783Z"
+      "next_retry_at": "2026-12-03T19:11:21.182357Z"
     },
     "truth:117701500284345737": {
       "post_status": "RETRY",
@@ -40729,6 +40729,16 @@
       "fingerprint": "fp:The Nobel Prize “Head” Has Just Been Ousted by Norway’s Lawmakers & Politicians, proving conclusively that, despite long-time statements to the contra",
       "next_retry_at": "2026-12-03T13:06:10.482828Z",
       "truth_social_id": "117722448781336010"
+    },
+    "truth:117722534629698996": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43798",
+      "source_text": "<p>The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton &amp; Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT</p>",
+      "published": "Thu, 03 Dec 2026 13:08:43 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-03T13:11:04.275241Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43798"
     }
   }
 }
