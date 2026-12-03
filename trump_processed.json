@@ -40735,19 +40735,22 @@
     },
     "truth:117722534629698996": {
       "post_status": "RETRY",
-      "media_state": "PENDING",
+      "media_state": "NO_MEDIA",
       "status_url": "https://www.trumpstruth.org/statuses/43798",
       "source_text": "<p>The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even asked me for a comment! I agree that Pete is a “Bad Ass,” but actually, for the position of Secretary of War, that is exactly what I want. Pete is smart (A great student at Princeton &amp; Harvard!), tough, and truly loves the USA. We won the war in Venezuela in one day, and are kicking the hell out of Iran, with the best Blockade in Naval history, and without even using major force - We could end it very quickly. I AM VERY HAPPY WITH THE JOB THAT PETE HEGSETH IS DOING! President DJT</p>",
       "published": "Thu, 03 Dec 2026 13:08:43 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-03T13:41:09.741091Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-03T13:51:29.110662Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43798",
       "first_seen": "2026-12-03T13:16:07.887287Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "no_media_confirmations": 3,
+      "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even a",
-      "next_retry_at": "2026-12-03T13:51:09.741110Z",
-      "truth_social_id": "117722534629698996"
+      "truth_social_id": "117722534629698996",
+      "source_fingerprint": "fp:The statement made by the Fake News Washington Post that I am looking to replace Pete Hegseth is FALSE AND COMPLETELY WITHOUT MERIT. They never even a",
+      "media_identity": "attachment:117722534629698996:",
+      "failure_stage": "TRANSLATION",
+      "next_retry_at": "2026-12-03T13:56:29.110673Z"
     }
   }
 }
