@@ -40452,18 +40452,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43776",
       "source_text": "<p>Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: <a href=\"https://thehill.com/media/6231675-trump-ny-times-lawsuit-proceeds/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">thehill.com/media/6231675-trum</span><span class=\"invisible\">p-ny-times-lawsuit-proceeds/</span></a></p>",
       "published": "Sun, 29 Nov 2026 23:08:36 +0000",
-      "retry_count": 21,
-      "updated_at": "2026-12-03T18:06:42.808454Z",
+      "retry_count": 22,
+      "updated_at": "2026-12-04T00:11:32.452781Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43776",
       "first_seen": "2026-11-29T23:10:58.053440Z",
-      "no_media_confirmations": 23,
+      "no_media_confirmations": 24,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: \nhttps://thehill.com/media/6231675-trump-ny-times-lawsui",
       "truth_social_id": "117702244174982571",
       "source_fingerprint": "fp:Judge rules Trump’s defamation case against New York Times, Penguin Random House may proceed: \nhttps://thehill.com/media/6231675-trump-ny-times-lawsui",
       "media_identity": "attachment:117702244174982571:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-04T00:06:42.808466Z"
+      "next_retry_at": "2026-12-04T06:11:32.452791Z"
     },
     "truth:117702573890047408": {
       "post_status": "BLOCKED",
@@ -40816,6 +40816,36 @@
       "retry_count": 0,
       "updated_at": "2026-12-04T00:01:10.282115Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43802"
+    },
+    "truth:117725121253142999": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43805",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19114/98cb4c96fd502032-2a06f59fe902.mp4\">View video</a></p>",
+      "published": "Fri, 04 Dec 2026 00:06:32 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T00:11:15.768238Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43805"
+    },
+    "truth:117725122468763981": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43804",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/725/122/130/628/816/original/51185879af3e2e0d.mp4\">View video</a></p>",
+      "published": "Fri, 04 Dec 2026 00:06:51 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T00:11:15.768103Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43804"
+    },
+    "truth:117725123394366779": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43803",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725122468763981</span>Wow!</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19112/58169d9295c9d191-b1e06182e350.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43804\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/725/122/130/628/816/original/51185879af3e2e0d.mp4\">View video</a></p></blockquote>",
+      "published": "Fri, 04 Dec 2026 00:07:05 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T00:11:15.767961Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43803"
     }
   }
 }
