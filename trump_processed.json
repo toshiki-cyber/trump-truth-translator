@@ -40849,18 +40849,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43802",
       "source_text": "<p>The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White House, which can properly handle not many more than 100. Frankly, it was ridiculous. Each Country was hoping to have 300 to 500 people at their visit, before even counting the Guests of the United States of America. I said to them, \"How about 10?\" I will only have the use of this vitally needed Ballroom, which is being built on time, and under budget, for the last 6 months of my Administration. It is a Gift to America, and the Patriots that contributed, thereby making it possible, should be praised for their generosity! Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
       "published": "Thu, 03 Dec 2026 23:58:04 +0000",
-      "retry_count": 4,
-      "updated_at": "2026-12-04T02:46:24.729480Z",
+      "retry_count": 5,
+      "updated_at": "2026-12-04T03:36:01.760833Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43802",
       "first_seen": "2026-12-04T00:36:23.406177Z",
-      "no_media_confirmations": 6,
+      "no_media_confirmations": 7,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be pe",
       "truth_social_id": "117725087987048250",
       "source_fingerprint": "fp:The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be pe",
       "media_identity": "attachment:117725087987048250:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-04T03:26:24.729489Z"
+      "next_retry_at": "2026-12-04T04:56:01.760843Z"
     },
     "truth:117725121253142999": {
       "post_status": "RETRY",
