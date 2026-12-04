@@ -39946,18 +39946,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43719",
       "source_text": "<p>I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in History, no Country is better positioned than the United States to be home to the largest Women's Sporting Event in History. The FIFA Women's World Cup 2031 will bring Generational Economic Impact to the United States, grow the sport of Soccer throughout our Country and the World, and showcase America’s Exceptionalism. Thank you to Gianni Infantino, and his great staff, for working to bring the Tournament to the U.S.A. President DONALD J. TRUMP</p>",
       "published": "Tue, 24 Nov 2026 17:08:51 +0000",
-      "retry_count": 42,
-      "updated_at": "2026-12-03T19:26:25.967602Z",
+      "retry_count": 43,
+      "updated_at": "2026-12-04T01:31:22.122458Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43719",
       "first_seen": "2026-11-24T17:20:32.498588Z",
-      "no_media_confirmations": 44,
+      "no_media_confirmations": 45,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in Histo",
       "truth_social_id": "117672518077966619",
       "source_fingerprint": "fp:I am proud to announce that the FIFA Women's World Cup 2031 will take place in the United States! After hosting the Most Successful World Cup in Histo",
       "media_identity": "attachment:117672518077966619:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-04T01:26:25.967612Z"
+      "next_retry_at": "2026-12-04T07:31:22.122468Z"
     },
     "truth:117672619106081295": {
       "post_status": "RETRY",
@@ -40935,6 +40935,26 @@
       "retry_count": 0,
       "updated_at": "2026-12-04T00:56:07.956492Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43806"
+    },
+    "truth:117725439579463025": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43809",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19118/27e72af73032ecee-f9351cc11b91.mp4\">View video</a></p>",
+      "published": "Fri, 04 Dec 2026 01:27:29 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T01:31:05.268686Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43809"
+    },
+    "truth:117725440250663149": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43808",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725439579463025</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19117/a71bf167bec584a2-0d4160304ff4.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43809\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19118/27e72af73032ecee-f9351cc11b91.mp4\">View video</a></p></blockquote>",
+      "published": "Fri, 04 Dec 2026 01:27:40 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T01:31:05.268548Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43808"
     }
   }
 }
