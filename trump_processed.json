@@ -40809,19 +40809,22 @@
     },
     "truth:117725087987048250": {
       "post_status": "RETRY",
-      "media_state": "PENDING",
+      "media_state": "NO_MEDIA",
       "status_url": "https://www.trumpstruth.org/statuses/43802",
       "source_text": "<p>The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be permanently owned by our Country, not by me. The people that contributed to this incredible Project are not giving money to me, or to anyone else for that matter, they are giving money for the construction of a Magnificent Building, that has been desperately needed at the White House, and that former Presidents have badly wanted for over 150 years. Over the last few months, President Xi, of China, and King Charles, of the United Kingdom, would have much preferred to be hosted in a large, State of the Art Room that could have handled many Guests, instead of the existing space in the White House, which can properly handle not many more than 100. Frankly, it was ridiculous. Each Country was hoping to have 300 to 500 people at their visit, before even counting the Guests of the United States of America. I said to them, \"How about 10?\" I will only have the use of this vitally needed Ballroom, which is being built on time, and under budget, for the last 6 months of my Administration. It is a Gift to America, and the Patriots that contributed, thereby making it possible, should be praised for their generosity! Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
       "published": "Thu, 03 Dec 2026 23:58:04 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-04T00:46:06.184819Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-04T00:56:24.403291Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43802",
       "first_seen": "2026-12-04T00:36:23.406177Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "no_media_confirmations": 3,
+      "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be pe",
-      "next_retry_at": "2026-12-04T00:56:06.184829Z",
-      "truth_social_id": "117725087987048250"
+      "truth_social_id": "117725087987048250",
+      "source_fingerprint": "fp:The Ballroom that is being built at the White House is a contribution to the United States of America, not to President Donald J. Trump! It will be pe",
+      "media_identity": "attachment:117725087987048250:",
+      "failure_stage": "TRANSLATION",
+      "next_retry_at": "2026-12-04T01:01:24.403301Z"
     },
     "truth:117725121253142999": {
       "post_status": "RETRY",
@@ -40912,6 +40915,26 @@
       "retry_count": 0,
       "updated_at": "2026-12-04T00:11:15.767961Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43803"
+    },
+    "url:https://www.trumpstruth.org/statuses/43807": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43807",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/725/306/393/031/838/original/eea31f02d07d1120.mp4\">View video</a></p>",
+      "published": "Fri, 04 Dec 2026 00:54:25 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T00:56:07.956663Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43807"
+    },
+    "url:https://www.trumpstruth.org/statuses/43806": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43806",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117725309521373392</span></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/725/310/055/613/771/original/316f112c35e41543.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43807\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/725/306/393/031/838/original/eea31f02d07d1120.mp4\">View video</a></p></blockquote>",
+      "published": "Fri, 04 Dec 2026 00:54:40 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-04T00:56:07.956492Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43806"
     }
   }
 }
