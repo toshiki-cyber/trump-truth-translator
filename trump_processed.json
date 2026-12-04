@@ -40773,18 +40773,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43800",
       "source_text": "<p>The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making all forms of false and libelous statements before the Senate Banking Committee. It’s amazing how these people can say anything they want, despite a horrible past! President DONALD J. TRUMP</p>",
       "published": "Thu, 03 Dec 2026 18:34:39 +0000",
-      "retry_count": 6,
-      "updated_at": "2026-12-03T23:16:23.189653Z",
+      "retry_count": 7,
+      "updated_at": "2026-12-04T02:01:25.218199Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43800",
       "first_seen": "2026-12-03T18:46:22.158112Z",
-      "no_media_confirmations": 8,
+      "no_media_confirmations": 9,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making a",
       "truth_social_id": "117723816229184111",
       "source_fingerprint": "fp:The man who tried to run over his then wife with his car, almost succeeding, Raphael Warnock, the Senator from Georgia, a State I won BIG, is making a",
       "media_identity": "attachment:117723816229184111:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-04T01:56:23.189663Z"
+      "next_retry_at": "2026-12-04T07:21:25.218209Z"
     },
     "truth:117724883736686390": {
       "post_status": "RETRY",
