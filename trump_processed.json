@@ -40406,8 +40406,8 @@
       "status_url": "https://www.trumpstruth.org/statuses/43741",
       "source_text": "<p>“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING, and the mainstream media can’t hide it anymore!”</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19073/f3126168187311d0-167b3e4e83b6.jpg\">View image</a></p>",
       "published": "Thu, 26 Nov 2026 12:38:16 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-05T21:15:51.230623Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-05T21:25:55.175841Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43741",
       "source_fingerprint": "fp:“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING",
       "media_identity": "attachment:117682778730108467:f3126168187311d0.jpg",
@@ -40415,7 +40415,7 @@
       "fingerprint": "fp:“U.S. Q3 GDP just got revised UP to a massive +4.3% — shattering expert predictions and nearly DOUBLING Q2’s 2.2% growth! The Trump Economy is ROARING",
       "truth_social_id": "117682778730108467",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-05T21:20:51.230634Z"
+      "next_retry_at": "2026-12-05T21:35:55.175849Z"
     },
     "truth:117683175541431490": {
       "post_status": "RETRY",
@@ -41091,7 +41091,7 @@
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-05T21:20:36.897741Z",
+      "updated_at": "2026-12-05T21:25:36.016257Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 105,
@@ -41320,6 +41320,36 @@
       "retry_count": 0,
       "updated_at": "2026-12-05T21:10:29.470745Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43833"
+    },
+    "truth:117735792581848976": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43834",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19134/48372428057f3725-8136206c8952.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 21:20:24 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-05T21:25:36.013265Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43834"
+    },
+    "truth:117735794220559275": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43835",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19135/7dedc4ac6932ced7-26883e71a162.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 21:20:49 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-05T21:25:36.013092Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43835"
+    },
+    "truth:117735801673599326": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43836",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19136/c9311bbc165cce6c-a6f04a94af86.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 21:22:42 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-05T21:25:36.012913Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43836"
     }
   }
 }
