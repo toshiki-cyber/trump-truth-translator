@@ -40554,18 +40554,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43772",
       "source_text": "<p>FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, because Super Intelligence will always win out over Artificial Intelligence. It is a far more accurate name — It’s SUPER, not Artificial! President DONALD J. TRUMP</p>",
       "published": "Sat, 28 Nov 2026 19:02:41 +0000",
-      "retry_count": 33,
-      "updated_at": "2026-12-05T14:50:58.303050Z",
+      "retry_count": 34,
+      "updated_at": "2026-12-05T20:55:53.018146Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43772",
       "first_seen": "2026-11-28T19:15:24.716129Z",
-      "no_media_confirmations": 35,
+      "no_media_confirmations": 36,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, be",
       "truth_social_id": "117695614932536229",
       "source_fingerprint": "fp:FoxNews and The Wall Street Journal never use Super Intelligence (SI). They go out of their way to use Artificial Intelligence (AI), but that’s OK, be",
       "media_identity": "attachment:117695614932536229:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-05T20:50:58.303061Z"
+      "next_retry_at": "2026-12-06T02:55:53.018157Z"
     },
     "truth:117695616171059915": {
       "post_status": "RETRY",
@@ -41091,7 +41091,7 @@
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-05T20:50:34.036470Z",
+      "updated_at": "2026-12-05T20:55:35.559784Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 104,
@@ -41250,6 +41250,26 @@
       "media_identity": "attachment:117731767306603958:",
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-12-05T21:20:54.556520Z"
+    },
+    "truth:117735686269185590": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43827",
+      "source_text": "<p>Just a short while ago, Nidal Malik Hasan, the vicious murderer in the tragic and infamous 2009 Fort Hood massacre, was executed by firing squad at Fort Hood, Texas. This was an Act of Justice for the 13 beautiful souls who Hasan murdered, including a pregnant woman and her baby, and the 30 others so terribly injured, on that horrible day. So much grief and pain, so many families ripped apart by this terrorist’s monstrous actions. Under my leadership, the United States will never be a safe haven for terrorists who brutally murder and attack innocent Americans. God Bless the victims, and their loved ones, and God Bless the United States of America. President DONALD J. TRUMP</p>",
+      "published": "Sat, 05 Dec 2026 20:53:21 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-05T20:55:35.558256Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43827"
+    },
+    "truth:117735691468187190": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43828",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19128/a6426db577955e10-e61bd375c7a3.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 20:54:41 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-05T20:55:35.558114Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43828"
     }
   }
 }
