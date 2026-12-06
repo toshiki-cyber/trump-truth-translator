@@ -41449,13 +41449,13 @@
       "next_retry_at": "2026-12-04T00:56:08.427805Z"
     },
     "truth:117727781789223548": {
-      "post_status": "RETRY",
-      "media_state": "NO_MEDIA",
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43810",
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-06T12:15:48.335843Z",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:20:44.788825Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 163,
@@ -41635,14 +41635,183 @@
       "next_retry_at": "2026-12-06T17:25:38.711676Z"
     },
     "truth:117735822548837377": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/43837",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/735/822/313/405/737/original/d2d90c76976df9c0.jpeg\">View image</a></p>",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg\">View image</a></p>",
       "published": "Sat, 05 Dec 2026 21:28:01 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-05T21:30:35.880263Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43837"
+      "retry_count": 1,
+      "updated_at": "2026-12-06T12:20:54.638681Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43837",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+      "media_identity": "attachment:117735822548837377:d2d90c76976df9c0.jpeg",
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+      "truth_social_id": "117735822548837377",
+      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n3xaph4dv2sg",
+          "cid": "bafyreidtgsfnphuzq72foye3mlme3kx32j27m5wogzgtddthdjiovjhno4"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n3xaph4dv2sg",
+          "cid": "bafyreidtgsfnphuzq72foye3mlme3kx32j27m5wogzgtddthdjiovjhno4"
+        },
+        "next_index": 1,
+        "last_rkey": "3n3xaph4dv2sg",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+          "createdAt": "2026-12-06T12:20:47.801054Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 0,
+                "byteEnd": 100
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreihoowbjyvhpu7dup4kqkd6zni7hhrwrlttyrrpr7cdnxsaizk5vym"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 765139
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1278,
+                  "height": 1622
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n3xaph4dv2sg",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+          "createdAt": "2026-12-06T12:20:47.801054Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 0,
+                "byteEnd": 100
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreihoowbjyvhpu7dup4kqkd6zni7hhrwrlttyrrpr7cdnxsaizk5vym"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 765139
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1278,
+                  "height": 1622
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n3xaph4dv2sg",
+            "rkey": "3n3xaph4dv2sg"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n3xaph4dv2sg",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n3xaph4dv2sg",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
+        "createdAt": "2026-12-06T12:20:47.801054Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 0,
+              "byteEnd": 100
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreihoowbjyvhpu7dup4kqkd6zni7hhrwrlttyrrpr7cdnxsaizk5vym"
+                },
+                "mimeType": "image/jpeg",
+                "size": 765139
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1278,
+                "height": 1622
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n3xaph4dv2sg",
+          "rkey": "3n3xaph4dv2sg"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-06T12:25:54.638701Z"
     },
     "truth:117735897549301846": {
       "post_status": "DISCOVERED",
@@ -41673,6 +41842,16 @@
       "retry_count": 0,
       "updated_at": "2026-12-05T22:55:42.042119Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43840"
+    },
+    "truth:117739312180960606": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43841",
+      "source_text": "<p>Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: <a href=\"https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">justthenews.com/accountability</span><span class=\"invisible\">/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during</span></a></p>",
+      "published": "Sun, 06 Dec 2026 12:15:28 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:20:44.786958Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43841"
     }
   }
 }
