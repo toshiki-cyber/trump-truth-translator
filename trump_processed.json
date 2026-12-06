@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117253628890078139",
-    "https://www.trumpstruth.org/statuses/41689",
-    "truth:117253911992549646",
     "https://www.trumpstruth.org/statuses/41690",
     "fp:The $5,000 Trump Dividend, given to all Adults in the United States due to the fact that our Country is taking in Trillions of Dollars of Economic Dev",
     "truth:117253978301857789",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43836",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19137/d2d90c76976df9c0-9278bb571e60.jpg",
     "truth:117735822548837377",
-    "https://www.trumpstruth.org/statuses/43837"
+    "https://www.trumpstruth.org/statuses/43837",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg",
+    "truth:117735897549301846",
+    "https://www.trumpstruth.org/statuses/43838"
   ],
   "posts": {
-    "truth:117537121035858474": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43078",
-      "source_text": "<p>Greg Steube is a tremendous Representative for the Great People of Florida's 17th Congressional District!<br /> <br />A Former Captain of the U.S. Army JAG Corps, Greg knows the Wisdom and Courage that is required to Defend our Country, Support our Incredible Military/Veterans, and Champion PEACE THROUGH STRENGTH. In Congress, Greg is working hard to Keep our Border SECURE, Stop Migrant Crime, Ensure LAW AND ORDER, Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion Small Business, Unleash American Energy DOMINANCE, and Defend our always under siege Second Amendment.<br /> <br />Greg Steube has my Complete and Total Endorsement for Re-Election! GET OUT AND VOTE FOR GREG — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/florida/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/florida/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Sat, 31 Oct 2026 19:15:36 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-01T03:55:40.228418Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43078",
-      "first_seen": "2026-11-01T02:55:50.672053Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Greg Steube is a tremendous Representative for the Great People of Florida's 17th Congressional District!\n \nA Former Captain of the U.S. Army JAG Corp",
-      "truth_social_id": "117537121035858474",
-      "source_fingerprint": "fp:Greg Steube is a tremendous Representative for the Great People of Florida's 17th Congressional District!\n \nA Former Captain of the U.S. Army JAG Corp",
-      "media_identity": "attachment:117537121035858474:",
-      "translation": "グレッグ・スチューブはフロリダ州第17下院地区の偉大な人民のための傑出した下院議員である！\n\n米陸軍法務官団の元大尉であるグレッグは、我が国を防衛し、我々の素晴らしい軍と退役軍人を支援し、力による平和を支唱するために必要な叡智と勇気を知っている。議会において、グレッグは国境を厳重に守り、移民犯罪を阻止し、法と秩序を確保し、経済を成長させ、税と規制を削減し、米国製を推進し、小企業を支唱し、アメリカンエネルギーの支配力を解放し、常に危機にさらされている修正第2条を防衛するために懸命に働いている。\n\nグレッグ・スチューブは再選に向けて、私の完全かつ絶対的な支持を得ている！投票に行ってグレッグに投票しろ——彼は決してお前たちを失望させない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/florida/"
-    },
     "truth:117537122369135230": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -17804,6 +17786,22 @@
           "rkey": "3n3xaph4dv2sg"
         }
       ]
+    },
+    "truth:117735897549301846": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43838",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 21:47:05 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:50:36.845397Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43838",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg",
+      "media_identity": "attachment:117735897549301846:8e81ab03e07d9cf4.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg",
+      "truth_social_id": "117735897549301846",
+      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg"
     },
     "truth:117553803718572465": {
       "post_status": "DISCOVERED",
@@ -41501,13 +41499,13 @@
       "next_retry_at": "2026-12-04T00:56:08.427805Z"
     },
     "truth:117727781789223548": {
-      "post_status": "RETRY",
-      "media_state": "NO_MEDIA",
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43810",
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-06T12:45:48.809141Z",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:50:34.864334Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 165,
@@ -41686,16 +41684,6 @@
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-12-06T17:25:38.711676Z"
     },
-    "truth:117735897549301846": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43838",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg\">View image</a></p>",
-      "published": "Sat, 05 Dec 2026 21:47:05 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-05T21:50:33.921478Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43838"
-    },
     "truth:117735968946697810": {
       "post_status": "DISCOVERED",
       "media_state": "PENDING",
@@ -41725,6 +41713,26 @@
       "retry_count": 0,
       "updated_at": "2026-12-06T12:20:44.786958Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43841"
+    },
+    "truth:117739446411961249": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43843",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/739/445/377/993/665/original/f5f1b7454ef56a79.mp4\">View video</a></p>",
+      "published": "Sun, 06 Dec 2026 12:49:37 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:50:34.861079Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43843"
+    },
+    "truth:117739447077034674": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43842",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117739446411961249</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19141/56f0b2881890d421-13415b491b68.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43843\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/739/445/377/993/665/original/f5f1b7454ef56a79.mp4\">View video</a></p></blockquote>",
+      "published": "Sun, 06 Dec 2026 12:49:47 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T12:50:34.860896Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43842"
     }
   }
 }
