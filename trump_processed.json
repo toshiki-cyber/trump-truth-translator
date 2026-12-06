@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/41690",
-    "fp:The $5,000 Trump Dividend, given to all Adults in the United States due to the fact that our Country is taking in Trillions of Dollars of Economic Dev",
-    "truth:117253978301857789",
     "https://www.trumpstruth.org/statuses/41692",
     "fp:‘Sold-out crowd’ in Dallas energized for midterms as Vance, Trump speak at Republican convention: \nhttps://heartlandernews.com/sold-out-crowd-in-dalla",
     "truth:117254232381900675",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43837",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg",
     "truth:117735897549301846",
-    "https://www.trumpstruth.org/statuses/43838"
+    "https://www.trumpstruth.org/statuses/43838",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg",
+    "truth:117735968946697810",
+    "https://www.trumpstruth.org/statuses/43839"
   ],
   "posts": {
-    "truth:117537122369135230": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43076",
-      "source_text": "<p>Congresswoman Laurel Lee is an incredible Representative of Florida's 15th Congressional District!<br /> <br />Laurel served as Florida's Secretary of State for three years, and delivered strong results for families, and businesses. In Congress, Laurel is fighting tirelessly to Grow our Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Unleash American Energy DOMINANCE, Keep our Border SECURE, Champion Innovation, Strengthen our Great Military/Veterans, and Protect our always under siege Second Amendment.<br /> <br />Laurel Lee has my Complete and Total Endorsement for Re-Election! GET OUT AND VOTE FOR LAUREL — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/florida/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/florida/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Sat, 31 Oct 2026 19:15:57 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-01T04:00:36.205672Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43076",
-      "first_seen": "2026-11-01T02:55:51.233503Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congresswoman Laurel Lee is an incredible Representative of Florida's 15th Congressional District!\n \nLaurel served as Florida's Secretary of State for",
-      "truth_social_id": "117537122369135230",
-      "source_fingerprint": "fp:Congresswoman Laurel Lee is an incredible Representative of Florida's 15th Congressional District!\n \nLaurel served as Florida's Secretary of State for",
-      "media_identity": "attachment:117537122369135230:",
-      "translation": "ローレル・リー下院議員はフロリダ州15区の素晴らしい代表者だ！\n\nローレルはフロリダ州務長官として3年間務め、家族と企業のために強い成果を上げた。議会では、ローレルは経済成長、減税・規制撤廃、メイド・イン・ザ・USA推進、アメリカンエネルギー優位性の解放、国境の厳格な防衛、イノベーション推進、偉大なる軍隊とベテランの強化、常に攻撃にさらされている修正第2条の保護のために、不懈の努力で戦っている。\n\nローレル・リーは再選に向けて私の完全で全面的な支持を得ている。投票に行ってローレルに投票しろ――彼女は絶対にお前たちを失望させない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/florida/"
-    },
     "truth:117537123032964543": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -17802,6 +17784,22 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg",
       "truth_social_id": "117735897549301846",
       "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19138/8e81ab03e07d9cf4-87f39114b6cb.jpg"
+    },
+    "truth:117735968946697810": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43839",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg\">View image</a></p>",
+      "published": "Sat, 05 Dec 2026 22:05:15 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T13:05:41.819963Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43839",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg",
+      "media_identity": "attachment:117735968946697810:a33eac23b69382ea-0aef76bb614d.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg",
+      "truth_social_id": "117735968946697810",
+      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg"
     },
     "truth:117553803718572465": {
       "post_status": "DISCOVERED",
@@ -41199,22 +41197,22 @@
     },
     "truth:117713602284926155": {
       "post_status": "RETRY",
-      "media_state": "NO_MEDIA",
+      "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43791",
       "source_text": "<p>Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “Permitting Reform” is a Big Deal, and so good for our Country. Investment will pour in and, literally, millions of High Level Jobs will be created. Many are saying that this is the Most Significant Bipartisan Victory in decades! President DONALD J. TRUMP</p>",
       "published": "Tue, 01 Dec 2026 23:17:07 +0000",
-      "retry_count": 23,
-      "updated_at": "2026-12-06T07:00:52.679180Z",
+      "retry_count": 24,
+      "updated_at": "2026-12-06T13:05:40.849349Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43791",
       "first_seen": "2026-12-01T23:40:28.933288Z",
       "no_media_confirmations": 25,
-      "failure_reason": "Claude翻訳失敗",
+      "failure_reason": "Truth Social API取得失敗: 429 Client Error: Too Many Requests for url: https://truthsocial.com/api/v1/statuses/117713602284926155",
       "fingerprint": "fp:Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “P",
       "truth_social_id": "117713602284926155",
       "source_fingerprint": "fp:Congratulations to both Republicans and Democrats for your Great Wisdom in passing the very Bipartisan American Affordability and Jobs Act of 2026. “P",
       "media_identity": "attachment:117713602284926155:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-06T13:00:52.679191Z"
+      "next_retry_at": "2026-12-06T19:05:40.849377Z"
     },
     "truth:117714915643228448": {
       "post_status": "RETRY",
@@ -41499,23 +41497,23 @@
       "next_retry_at": "2026-12-04T00:56:08.427805Z"
     },
     "truth:117727781789223548": {
-      "post_status": "DISCOVERED",
+      "post_status": "RETRY",
       "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43810",
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-06T13:00:41.150193Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-06T13:05:40.913404Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 165,
-      "failure_reason": "Claude翻訳失敗",
+      "failure_reason": "Truth Social API取得失敗: 429 Client Error: Too Many Requests for url: https://truthsocial.com/api/v1/statuses/117727781789223548",
       "fingerprint": "fp:A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy ",
       "truth_social_id": "117727781789223548",
       "source_fingerprint": "fp:A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy ",
       "media_identity": "attachment:117727781789223548:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-06T12:50:48.809152Z"
+      "next_retry_at": "2026-12-06T13:10:40.913426Z"
     },
     "truth:117727820817813779": {
       "post_status": "RETRY",
@@ -41683,16 +41681,6 @@
       "media_identity": "attachment:117735686269185590:",
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-12-06T17:25:38.711676Z"
-    },
-    "truth:117735968946697810": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43839",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19139/a33eac23b69382ea-0aef76bb614d.jpg\">View image</a></p>",
-      "published": "Sat, 05 Dec 2026 22:05:15 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-05T22:10:34.022990Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43839"
     },
     "truth:117736151830056367": {
       "post_status": "DISCOVERED",
