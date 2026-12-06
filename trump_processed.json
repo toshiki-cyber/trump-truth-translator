@@ -41082,18 +41082,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43784",
       "source_text": "<p>Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feijoo, a strong Conservative, on this very big and important win! President DONALD J. TRUMP</p>",
       "published": "Mon, 30 Nov 2026 03:19:39 +0000",
-      "retry_count": 32,
-      "updated_at": "2026-12-06T17:35:48.568981Z",
+      "retry_count": 33,
+      "updated_at": "2026-12-06T23:40:54.368657Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43784",
       "first_seen": "2026-11-30T03:20:56.376588Z",
-      "no_media_confirmations": 34,
+      "no_media_confirmations": 35,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feij",
       "truth_social_id": "117703231401820060",
       "source_fingerprint": "fp:Spain has a chance to be great again. Liberal “leadership” under Sanchez, a DISASTER, has been soundly defeated. Congratulations to Alberto Núñez Feij",
       "media_identity": "attachment:117703231401820060:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-06T23:35:48.568992Z"
+      "next_retry_at": "2026-12-07T05:40:54.368668Z"
     },
     "truth:117706045684725927": {
       "post_status": "RETRY",
@@ -41489,7 +41489,7 @@
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-06T23:35:44.077660Z",
+      "updated_at": "2026-12-06T23:40:36.003159Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 218,
@@ -41854,6 +41854,26 @@
       "retry_count": 0,
       "updated_at": "2026-12-06T21:30:37.094422Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43862"
+    },
+    "truth:117742000205634833": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43864",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/742/000/071/484/336/original/9849c01a1425d437.mp4\">View video</a></p>",
+      "published": "Sun, 06 Dec 2026 23:39:04 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T23:40:35.998928Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43864"
+    },
+    "truth:117742000808309149": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43863",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117742000205634833</span></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/742/000/703/339/955/original/1f849b3db7e549c4.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43864\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/742/000/071/484/336/original/9849c01a1425d437.mp4\">View video</a></p></blockquote>",
+      "published": "Sun, 06 Dec 2026 23:39:14 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T23:40:35.998784Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43863"
     }
   }
 }
