@@ -41483,13 +41483,13 @@
       "next_retry_at": "2026-12-04T00:56:08.427805Z"
     },
     "truth:117727781789223548": {
-      "post_status": "RETRY",
-      "media_state": "NO_MEDIA",
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43810",
       "source_text": "<p>A quote from the great Bill O’Reilly: “The immigration situation in America was the fault of the Democratic Party, and it was the worst public policy since slavery. Biden would never admit it, but he should, because it harmed so many people. If you compare the casualty count of ICE to the damage done by foreign criminals here, it’s not even close. Yet you will never hear that from the (FAKE NEWS!) media. Family, after family, after family, losing children, losing spouses, but you will never hear that from the media. The families never get air time, or stories. So that is (The Border) a big positive on President Trump’s resume, but he will never get credit for it. The HATE TRUMP MOVEMENT used a successful policy (Strongest Border in USA history!), closing down the Biden Border, against President Trump. What a bizarre world we live in here in this Country. We really do live in a bizarre world!”</p>",
       "published": "Fri, 04 Dec 2026 11:23:09 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-06T20:00:53.799007Z",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T20:05:41.464627Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43813",
       "first_seen": "2026-12-04T11:25:46.103280Z",
       "no_media_confirmations": 199,
@@ -41562,18 +41562,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/43820",
       "source_text": "<p>John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar fine, plus the forfeiture of all Retirement Benefits. He did not serve our Country well and, when you don’t, this is what should happen! President DONALD J. TRUMP</p>",
       "published": "Fri, 04 Dec 2026 18:41:19 +0000",
-      "retry_count": 11,
-      "updated_at": "2026-12-06T14:00:49.465463Z",
+      "retry_count": 12,
+      "updated_at": "2026-12-06T20:05:59.418790Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43820",
       "first_seen": "2026-12-04T18:45:49.129285Z",
-      "no_media_confirmations": 12,
+      "no_media_confirmations": 13,
       "failure_reason": "Claude翻訳失敗",
       "fingerprint": "fp:John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar ",
       "truth_social_id": "117729504743355303",
       "source_fingerprint": "fp:John Bolton, a total sleazebag, has been sentenced to 6 months in prison for his numerous improprieties, and is remanded to pay a 2.25 Million Dollar ",
       "media_identity": "attachment:117729504743355303:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-06T20:00:49.465475Z"
+      "next_retry_at": "2026-12-07T02:05:59.418802Z"
     },
     "truth:117729725990745132": {
       "post_status": "RETRY",
@@ -41825,6 +41825,26 @@
       "retry_count": 0,
       "updated_at": "2026-12-06T20:00:36.187299Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43858"
+    },
+    "truth:117741136572533672": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43861",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19159/af9b0f26bd6354b8-8f4ae1432263.mp4\">View video</a></p>",
+      "published": "Sun, 06 Dec 2026 19:59:26 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T20:05:41.461568Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43861"
+    },
+    "truth:117741138564623591": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43860",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672</span>Floyd is great, and likes TRUMP — A lot!</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19158/dc619d30476db420-8fe8f1e5adc1.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43861\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19159/af9b0f26bd6354b8-8f4ae1432263.mp4\">View video</a></p></blockquote>",
+      "published": "Sun, 06 Dec 2026 19:59:57 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-06T20:05:41.461446Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43860"
     }
   }
 }
