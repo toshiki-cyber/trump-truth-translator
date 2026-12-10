@@ -45,7 +45,7 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
 
     @patch("trump_truth_translator.verify_published_embed", return_value=(True, None))
     @patch("trump_truth_translator.post_to_bluesky", return_value="at://posted")
-    @patch("trump_truth_translator.translate_with_claude")
+    @patch("trump_truth_translator.translate_text")
     @patch(
         "trump_truth_translator.bsky_login",
         return_value=("did:example", "token", "did:web:pds.example"),
@@ -240,22 +240,33 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         self.assertIn('git pull --rebase origin main', workflow)
         self.assertLess(workflow.index(sync), workflow.index(run))
 
-    @patch("trump_truth_translator.anthropic.DefaultHttpxClient")
-    @patch("trump_truth_translator.anthropic.Anthropic")
-    def test_translation_uses_sdk_compatible_http_client(
-        self, mock_anthropic, mock_default_http_client
-    ):
-        sdk_http_client = mock_default_http_client.return_value
-        mock_anthropic.return_value.messages.create.return_value = MagicMock(
-            content=[MagicMock(text="テスト訳")]
+    @patch("trump_truth_translator.translate_with_google", return_value="グーグル訳")
+    @patch("trump_truth_translator.translate_with_gemini", return_value=None)
+    def test_translation_falls_back_to_google_without_urls(self, mock_gemini, mock_google):
+        result = translator.translate_text("Read this https://example.com/a now")
+
+        self.assertEqual(result, "グーグル訳")
+        self.assertIn("[URL_0]", mock_gemini.call_args.args[0])
+        mock_google.assert_called_once_with("Read this  now")
+
+    @patch("trump_truth_translator.translate_with_google", return_value=None)
+    @patch("trump_truth_translator.translate_with_gemini", return_value="RATE_LIMITED")
+    def test_translation_reports_rate_limit_when_all_fail(self, mock_gemini, mock_google):
+        self.assertEqual(translator.translate_text("Test"), "RATE_LIMITED")
+
+    @patch("trump_truth_translator.GEMINI_API_KEY", "key")
+    @patch("trump_truth_translator.requests.post")
+    def test_gemini_parses_candidate_text(self, mock_post):
+        mock_post.return_value = MagicMock(
+            status_code=200,
+            json=MagicMock(return_value={
+                "candidates": [{"content": {"parts": [{"text": " テスト訳 "}]}}]
+            }),
         )
 
-        translator.translate_with_claude("Test")
-
-        mock_default_http_client.assert_called_once_with(proxy=None)
-        mock_anthropic.assert_called_once_with(
-            api_key=translator.ANTHROPIC_API_KEY,
-            http_client=sdk_http_client,
+        self.assertEqual(translator.translate_with_gemini("prompt"), "テスト訳")
+        self.assertEqual(
+            mock_post.call_args.kwargs["headers"], {"x-goog-api-key": "key"}
         )
 
     def test_production_legacy_fixture_keeps_existing_mirror_ids(self):
@@ -491,7 +502,7 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
             patch("trump_truth_translator.resolve_post_media", return_value=media) as resolve,
             patch("trump_truth_translator.bsky_login", return_value=("did:x", "token", "did:web:pds")),
             patch("trump_truth_translator.prepare_video_for_bsky", side_effect=translator.InvalidMediaError("moov atomなし")),
-            patch("trump_truth_translator.translate_with_claude", return_value="日本語訳") as claude,
+            patch("trump_truth_translator.translate_text", return_value="日本語訳") as claude,
             patch("trump_truth_translator.post_to_bluesky", return_value="at://posted") as post,
             patch("trump_truth_translator.verify_published_embed", return_value=(True, None)),
         ):
@@ -829,7 +840,7 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
 
     @patch("trump_truth_translator.verify_published_embed", return_value=(True, None))
     @patch("trump_truth_translator.post_to_bluesky", return_value="at://posted")
-    @patch("trump_truth_translator.translate_with_claude", return_value="日本語訳")
+    @patch("trump_truth_translator.translate_text", return_value="日本語訳")
     @patch(
         "trump_truth_translator.bsky_login",
         return_value=("did:example", "token", "did:web:pds.example"),
@@ -891,7 +902,7 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
 
     @patch("trump_truth_translator.verify_published_embed", return_value=(True, None))
     @patch("trump_truth_translator.post_to_bluesky", return_value="at://posted")
-    @patch("trump_truth_translator.translate_with_claude", return_value="日本語訳")
+    @patch("trump_truth_translator.translate_text", return_value="日本語訳")
     @patch("trump_truth_translator.upload_video_to_bsky", side_effect=RuntimeError("upload failed"))
     @patch("trump_truth_translator.prepare_video_for_bsky", return_value=(b"video", "video/mp4"))
     @patch("trump_truth_translator.bsky_login", return_value=("did:x", "token", "did:web:pds"))
@@ -1053,7 +1064,7 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         "trump_truth_translator.bsky_login",
         return_value=("did:example", "token", "did:web:pds.example"),
     )
-    @patch("trump_truth_translator.translate_with_claude", return_value="日本語訳")
+    @patch("trump_truth_translator.translate_text", return_value="日本語訳")
     @patch("trump_truth_translator.save_processed")
     @patch("trump_truth_translator.get_ts_post_id", return_value=None)
     @patch("trump_truth_translator.load_processed", return_value=[])
@@ -1190,22 +1201,12 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "InvalidRequest"):
             translator.post_to_bluesky(["テスト投稿"], "did:example", "token")
 
-    @patch("trump_truth_translator.anthropic.Anthropic")
-    def test_translation_prompt_preserves_meaning_and_marks_attached_media(
-        self, mock_anthropic
-    ):
-        client = mock_anthropic.return_value
-        client.messages.create.return_value = MagicMock(
-            content=[MagicMock(text="テスト訳")]
-        )
-
-        result = translator.translate_with_claude(
+    def test_translation_prompt_preserves_meaning_and_marks_attached_media(self):
+        prompt = translator.build_translation_prompt(
             "The Triumphal Arch, prior to affixing the magnificent Statues and Artwork!",
             has_media=True,
         )
 
-        self.assertEqual(result, "テスト訳")
-        prompt = client.messages.create.call_args.kwargs["messages"][0]["content"]
         self.assertIn("因果、功績、責任、主体、確信度、評価、強調", prompt)
         self.assertIn("画像または動画が添付", prompt)
         self.assertIn("断片・キャプション調", prompt)
