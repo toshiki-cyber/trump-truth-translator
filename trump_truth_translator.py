@@ -16,6 +16,7 @@ import difflib
 import hashlib
 from enum import Enum
 from bs4 import BeautifulSoup
+from email.utils import parsedate_to_datetime
 from datetime import datetime, timezone, timedelta
 from PIL import Image, ImageOps
 from urllib.parse import urlparse, urljoin
@@ -44,6 +45,8 @@ LOG_FILE = os.path.join(SCRIPT_DIR, "trump_translator.log")
 
 JST = timezone(timedelta(hours=9))
 BSKY_MAX_LENGTH = 300  # Blueskyの文字数上限（grapheme単位）
+# これより古い未解決投稿はRSS圏外から自動復元しない（手動実行では投稿可能）
+RESTORE_MAX_AGE_DAYS = int(os.environ.get("RESTORE_MAX_AGE_DAYS", "7"))
 BSKY_IMAGE_SAFE_SIZE = 950_000  # 公式上限の変動に備え、1MB未満に収める
 KNOWN_REEVALUATE_IDS = {
     'https://www.trumpstruth.org/statuses/40727',
@@ -81,7 +84,7 @@ def should_force_known_reevaluation(history, feed_post_id):
         if state.get('feed_post_id') == feed_post_id and state not in states
     )
     return any(
-        state.get('post_status') not in ('POSTED', 'BLOCKED')
+        state.get('post_status') not in ('POSTED', 'BLOCKED', 'ABANDONED')
         for state in states
     )
 
@@ -268,23 +271,46 @@ def record_failure(history, post_id, stage, reason, **updates):
     posts[post_id] = state
 
 
-def pending_entries_from_history(history, existing_ids):
+def published_at(value):
+    try:
+        parsed = parsedate_to_datetime(value)
+    except (TypeError, ValueError):
+        try:
+            parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        except (AttributeError, ValueError):
+            return None
+    return parsed if parsed.tzinfo else parsed.replace(tzinfo=timezone.utc)
+
+
+def pending_entries_from_history(history, existing_ids, now=None):
     """RSS圏外の未解決投稿を保存済みsource情報から再構成する。"""
     if not isinstance(history, dict):
         return []
+    now = now or datetime.now(timezone.utc)
+    completed = set(processed_entries(history))
     entries = []
     for post_id, state in history.get('posts', {}).items():
         status = state.get('post_status')
-        if post_id in existing_ids or status in ('POSTED', 'POST_VERIFY_PENDING'):
+        if post_id in existing_ids or status in ('POSTED', 'POST_VERIFY_PENDING', 'ABANDONED'):
             continue
         if status == 'BLOCKED':
             updated = state.get('updated_at')
-            if not updated or datetime.now(timezone.utc) - datetime.fromisoformat(
+            if not updated or now - datetime.fromisoformat(
                 updated.replace('Z', '+00:00')
             ) < timedelta(hours=24):
                 continue
         if not state.get('status_url'):
             continue
+        published = published_at(state.get('published'))
+        if published and now - published > timedelta(days=RESTORE_MAX_AGE_DAYS):
+            continue
+        # 別IDで処理済みの重複はメインループで黙ってスキップされ、復元枠を占有し続けるため除外
+        if status != 'BLOCKED' and not should_force_known_reevaluation(history, post_id):
+            raw_text = BeautifulSoup(
+                state.get('source_text', ''), 'html.parser'
+            ).get_text(separator='\n').strip()
+            if post_id in completed or (raw_text and text_fingerprint(raw_text) in completed):
+                continue
         entries.append({
             'id': post_id,
             'link': state['status_url'],
@@ -336,6 +362,8 @@ def retry_due(history, post_id, now=None, media_identity=None, manual=False):
     state = history['posts'][post_id]
     if manual:
         return state.get('post_status') != 'POSTED'
+    if state.get('post_status') == 'ABANDONED':
+        return False
     if state.get('post_status') == 'BLOCKED':
         return bool(media_identity and media_identity != state.get('media_identity'))
     next_retry = state.get('next_retry_at')
