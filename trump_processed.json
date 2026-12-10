@@ -42487,6 +42487,22 @@
       "published": "Wed, 09 Dec 2026 23:58:10 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-10T18:25:19.658477Z"
+    },
+    "truth:117763600257404139": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43930",
+      "source_text": "<p>The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would lower Rates, they would save 660 Billion Dollars for each point, open the Housing Market, and allow our Country to start making serious money — and immediately use that money to pay down debt. It’s almost as though they want to see our Country do badly, but that couldn’t be possible, could it? It’s all so simple. We should pay the lowest Interest Rate of any country in the World because, without us, those countries would not be elite, they would be bankrupt! President DONALD J. TRUMP</p>",
+      "published": "Thu, 10 Dec 2026 19:12:15 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-10T19:15:19.353057Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43930",
+      "first_seen": "2026-12-10T19:15:19.353016Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:The Federal Reserve Board just drove down the Stock Market 1500 points, or 2.3 Trillion Dollars. Their Interest Rate Policy is INSANE! If they would l",
+      "next_retry_at": "2026-12-10T19:20:19.353067Z",
+      "truth_social_id": "117763600257404139"
     }
   }
 }
