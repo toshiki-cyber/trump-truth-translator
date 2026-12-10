@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117227242849038794",
-    "truth:117283156339074391",
-    "https://www.trumpstruth.org/statuses/41753",
     "truth:117283767428386257",
     "https://www.trumpstruth.org/statuses/41754",
     "truth:117284047193618070",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43913",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19189/0c0a3c5733b44084-7d2029ef2267.jpg",
     "truth:117752168457844108",
-    "https://www.trumpstruth.org/statuses/43910"
+    "https://www.trumpstruth.org/statuses/43910",
+    "fp:Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you w",
+    "truth:117731380684105690",
+    "https://www.trumpstruth.org/statuses/43823"
   ],
   "posts": {
-    "truth:117548719266862471": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43195",
-      "source_text": "<p>Congressman Russell Fry is an America First Patriot, who is doing an incredible job representing South Carolina's 7th Congressional District!<br /> <br />A MAGA Warrior, who has been with us from the very beginning, Russell is working hard to Grow our Economy, Cut Taxes and Regulations, Advance American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our Border SECURE, Support our Great Military/Veterans, and Protect our always under siege Second Amendment.<br /> <br />Russell Fry has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR RUSSELL — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/south-carolina/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">swampthevoteusa.com/south-caro</span><span class=\"invisible\">lina/</span></a></p>",
-      "published": "Mon, 02 Nov 2026 20:25:11 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-02T21:20:36.131348Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43195",
-      "first_seen": "2026-11-02T20:55:35.675951Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Russell Fry is an America First Patriot, who is doing an incredible job representing South Carolina's 7th Congressional District!\n \nA MAGA",
-      "truth_social_id": "117548719266862471",
-      "source_fingerprint": "fp:Congressman Russell Fry is an America First Patriot, who is doing an incredible job representing South Carolina's 7th Congressional District!\n \nA MAGA",
-      "media_identity": "attachment:117548719266862471:",
-      "translation": "ラッセル・フライ下院議員はアメリカ・ファースト主義者の愛国者で、サウスカロライナ州第7下院選挙区を素晴らしく代表する仕事をしている！\n\n最初からずっと我々と共にいるMAGA戦士ラッセルは、経済を成長させ、税金と規制を削減し、アメリカン・エネルギーの支配的地位を前進させ、アメリカ製を推進し、我々の国境を確保し、偉大な軍隊と退役軍人を支援し、常に脅威にさらされている修正第2条を守るために一生懸命働いている。\n\nラッセル・フライ下院議員は再選に向けて、私の完全かつ全面的な支持を得ている。今すぐ投票に行ってラッセルに投票してくれ—彼は決してお前たちを失望させないだろう！ドナルド・J・トランプ大統領\n\nhttps://swampthevoteusa.com/south-carolina/"
-    },
     "truth:117548726413357011": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -18118,6 +18100,24 @@
           "rkey": "3n46iypffbkol"
         }
       ]
+    },
+    "truth:117731380684105690": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/43823",
+      "source_text": "<p>Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you will be extremely proud of your decision. President DONALD J. TRUMP</p>",
+      "published": "Sat, 05 Dec 2026 02:38:23 +0000",
+      "retry_count": 25,
+      "updated_at": "2026-12-10T16:45:35.702411Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43823",
+      "first_seen": "2026-12-05T08:40:43.089792Z",
+      "no_media_confirmations": 26,
+      "failure_reason": null,
+      "fingerprint": "fp:Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you w",
+      "truth_social_id": "117731380684105690",
+      "source_fingerprint": "fp:Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you w",
+      "media_identity": "attachment:117731380684105690:",
+      "translation": "ケネディ・センターの建設と改修を進めることを許可してくれたクリストファー・クーパー裁判官に感謝する。非常に立派だ！ 完成すれば、自身の決定を極めて誇らしく思うことだろう。\nドナルド・J・トランプ大統領"
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -41958,25 +41958,6 @@
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-12-10T17:45:41.492920Z"
     },
-    "truth:117731380684105690": {
-      "post_status": "RETRY",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43823",
-      "source_text": "<p>Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you will be extremely proud of your decision. President DONALD J. TRUMP</p>",
-      "published": "Sat, 05 Dec 2026 02:38:23 +0000",
-      "retry_count": 25,
-      "updated_at": "2026-12-10T10:40:49.195467Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43823",
-      "first_seen": "2026-12-05T08:40:43.089792Z",
-      "no_media_confirmations": 25,
-      "failure_reason": "Claude翻訳失敗",
-      "fingerprint": "fp:Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you w",
-      "truth_social_id": "117731380684105690",
-      "source_fingerprint": "fp:Thank you to Judge Christopher Cooper for allowing construction and renovation of The Kennedy Center to proceed. Very honorable! When completed, you w",
-      "media_identity": "attachment:117731380684105690:",
-      "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-10T16:40:49.195478Z"
-    },
     "truth:117731648885154683": {
       "post_status": "RETRY",
       "media_state": "NO_MEDIA",
@@ -42290,7 +42271,7 @@
       "source_text": "<p>We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT</p>",
       "published": "Wed, 09 Dec 2026 23:58:10 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-10T16:40:16.696466Z",
+      "updated_at": "2026-12-10T16:45:17.785186Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43928"
     },
     "truth:117761703060337795": {
