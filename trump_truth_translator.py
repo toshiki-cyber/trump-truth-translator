@@ -22,7 +22,11 @@ from urllib.parse import urlparse, urljoin
 
 # --- API Keys ---
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
+GEMINI_MODELS = [
+    m.strip() for m in
+    os.environ.get("GEMINI_MODELS", "gemini-flash-latest,gemini-flash-lite-latest").split(",")
+    if m.strip()
+]
 
 # --- Bluesky ---
 BSKY_HANDLE = os.environ.get("BSKY_HANDLE", "trump-ts-jp.bsky.social")
@@ -1282,7 +1286,6 @@ def translate_with_gemini(prompt):
     if not GEMINI_API_KEY:
         log("GEMINI_API_KEY未設定のためGeminiをスキップ")
         return None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -1300,32 +1303,35 @@ def translate_with_gemini(prompt):
         ],
     }
     rate_limited = False
-    for attempt in range(3):
-        try:
-            resp = requests.post(
-                url, json=body, headers={"x-goog-api-key": GEMINI_API_KEY},
-                proxies=NO_PROXY, timeout=60
-            )
-            if resp.status_code == 429:
-                rate_limited = True
-                log(f"Gemini API レート制限 (試行{attempt + 1}/3): {resp.text[:200]}")
-            elif resp.status_code >= 500:
-                log(f"Gemini API サーバーエラー (試行{attempt + 1}/3): {resp.status_code}")
-            else:
-                resp.raise_for_status()
+    for model in GEMINI_MODELS:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(2):
+            try:
+                resp = requests.post(
+                    url, json=body, headers={"x-goog-api-key": GEMINI_API_KEY},
+                    proxies=NO_PROXY, timeout=60
+                )
+            except Exception as e:
+                log(f"Gemini API 通信エラー ({model}, 試行{attempt + 1}/2): {e}")
+                time.sleep(5)
+                continue
+            if resp.status_code == 200:
                 data = resp.json()
                 parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
                 text = "".join(part.get("text", "") for part in parts).strip()
                 if text:
                     return text
-                log(f"Gemini API 空応答: {json.dumps(data, ensure_ascii=False)[:200]}")
+                log(f"Gemini API 空応答 ({model}): {json.dumps(data, ensure_ascii=False)[:200]}")
                 return None
-        except Exception as e:
-            log(f"Gemini API エラー (試行{attempt + 1}/3): {e}")
-            if isinstance(e, requests.HTTPError):
+            log(f"Gemini API エラー ({model}, 試行{attempt + 1}/2): {resp.status_code} {resp.text[:200]}")
+            if resp.status_code == 429:
+                rate_limited = True
+                break
+            if resp.status_code < 500:
+                if resp.status_code == 404:
+                    break
                 return None
-        if attempt < 2:
-            time.sleep(5 * (attempt + 1))
+            time.sleep(5)
     return "RATE_LIMITED" if rate_limited else None
 
 
