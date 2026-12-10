@@ -14,7 +14,6 @@ import certifi
 import time
 import difflib
 import hashlib
-import anthropic
 from enum import Enum
 from bs4 import BeautifulSoup
 from datetime import datetime, timezone, timedelta
@@ -22,7 +21,8 @@ from PIL import Image, ImageOps
 from urllib.parse import urlparse, urljoin
 
 # --- API Keys ---
-ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "")
+GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
 
 # --- Bluesky ---
 BSKY_HANDLE = os.environ.get("BSKY_HANDLE", "trump-ts-jp.bsky.social")
@@ -1254,25 +1254,14 @@ def make_external_embed(url, did, token):
     return {'$type': 'app.bsky.embed.external', 'external': external}
 
 
-def translate_with_claude(text, has_media=False):
-    # URLをプレースホルダーに置換して翻訳後に復元
-    urls = re.findall(r'https?://\S+', text)
-    text_for_translation = text
-    for i, url in enumerate(urls):
-        text_for_translation = text_for_translation.replace(url, f'[URL_{i}]', 1)
-
-    # SDK同梱の互換クライアントを使い、httpx/httpx2の世代差を吸収する
-    client = anthropic.Anthropic(
-        api_key=ANTHROPIC_API_KEY,
-        http_client=anthropic.DefaultHttpxClient(proxy=None)
-    )
+def build_translation_prompt(text_for_translation, has_media=False):
     media_context = ""
     if has_media:
         media_context = (
             "\nこの投稿には画像または動画が添付されている。原文がキャプション・見出し・"
             "文の断片なら、説明的な完結文を補わず、断片・キャプション調を維持すること。"
         )
-    prompt = (
+    return (
         "以下はトランプ大統領のTruth Social投稿です。日本語に翻訳してください。\n"
         "ルール：\n"
         "- 自然な日本語にする\n"
@@ -1286,22 +1275,97 @@ def translate_with_claude(text, has_media=False):
         f"{media_context}\n\n"
         f"【原文】\n{text_for_translation}"
     )
+
+
+def translate_with_gemini(prompt):
+    """Gemini APIで翻訳する。成功時は訳文、レート制限は"RATE_LIMITED"、その他失敗はNone"""
+    if not GEMINI_API_KEY:
+        log("GEMINI_API_KEY未設定のためGeminiをスキップ")
+        return None
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    body = {
+        "contents": [{"role": "user", "parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "temperature": 0.3,
+            "maxOutputTokens": 2048,
+            "thinkingConfig": {"thinkingBudget": 0},
+        },
+        "safetySettings": [
+            {"category": c, "threshold": "BLOCK_NONE"}
+            for c in (
+                "HARM_CATEGORY_HARASSMENT",
+                "HARM_CATEGORY_HATE_SPEECH",
+                "HARM_CATEGORY_SEXUALLY_EXPLICIT",
+                "HARM_CATEGORY_DANGEROUS_CONTENT",
+            )
+        ],
+    }
+    rate_limited = False
     for attempt in range(3):
         try:
-            response = client.messages.create(
-                model="claude-haiku-4-5-20251001",
-                max_tokens=1024,
-                messages=[{"role": "user", "content": prompt}]
+            resp = requests.post(
+                url, json=body, headers={"x-goog-api-key": GEMINI_API_KEY},
+                proxies=NO_PROXY, timeout=60
             )
-            return response.content[0].text.strip()
+            if resp.status_code == 429:
+                rate_limited = True
+                log(f"Gemini API レート制限 (試行{attempt + 1}/3): {resp.text[:200]}")
+            elif resp.status_code >= 500:
+                log(f"Gemini API サーバーエラー (試行{attempt + 1}/3): {resp.status_code}")
+            else:
+                resp.raise_for_status()
+                data = resp.json()
+                parts = (data.get("candidates") or [{}])[0].get("content", {}).get("parts", [])
+                text = "".join(part.get("text", "") for part in parts).strip()
+                if text:
+                    return text
+                log(f"Gemini API 空応答: {json.dumps(data, ensure_ascii=False)[:200]}")
+                return None
         except Exception as e:
-            error_str = str(e)
-            log(f"Claude API エラー (試行{attempt + 1}/3): {error_str}")
-            if "429" in error_str or "overloaded" in error_str.lower():
-                return "RATE_LIMITED"
-            if attempt < 2:
-                time.sleep(5 * (attempt + 1))
-    return None
+            log(f"Gemini API エラー (試行{attempt + 1}/3): {e}")
+            if isinstance(e, requests.HTTPError):
+                return None
+        if attempt < 2:
+            time.sleep(5 * (attempt + 1))
+    return "RATE_LIMITED" if rate_limited else None
+
+
+def translate_with_google(text):
+    """キー不要のGoogle翻訳（非公式エンドポイント）。Gemini失敗時のフォールバック"""
+    try:
+        resp = requests.get(
+            "https://translate.googleapis.com/translate_a/single",
+            params={"client": "gtx", "sl": "en", "tl": "ja", "dt": "t", "q": text},
+            headers={"User-Agent": "Mozilla/5.0"},
+            proxies=NO_PROXY, timeout=30
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        result = "".join(seg[0] for seg in data[0] if seg and seg[0]).strip()
+        return result or None
+    except Exception as e:
+        log(f"Google翻訳エラー: {e}")
+        return None
+
+
+def translate_text(text, has_media=False):
+    # URLをプレースホルダーに置換して翻訳後に復元
+    urls = re.findall(r'https?://\S+', text)
+    text_for_translation = text
+    for i, url in enumerate(urls):
+        text_for_translation = text_for_translation.replace(url, f'[URL_{i}]', 1)
+
+    result = translate_with_gemini(build_translation_prompt(text_for_translation, has_media))
+    if result and result != "RATE_LIMITED":
+        return result
+
+    # Google翻訳はプレースホルダーを崩しやすいのでURLを除いて渡す（restore_urlsが末尾に補う）
+    text_without_urls = re.sub(r'https?://\S+', '', text).strip()
+    fallback = translate_with_google(text_without_urls)
+    if fallback:
+        log("Gemini失敗のためGoogle翻訳で代替")
+        return fallback
+    return result
 
 
 def restore_urls(translated, urls):
@@ -2032,7 +2096,7 @@ def main():
             log("テキストなし（画像のみ/URLのみ/RTのみ）のため翻訳スキップ")
         else:
             has_media = bool(video_blob or image_blobs)
-            translation = translate_with_claude(post['text'], has_media=has_media)
+            translation = translate_text(post['text'], has_media=has_media)
             if translation and translation not in ("RATE_LIMITED",):
                 translation = restore_urls(translation, post_urls)
                 if not has_japanese(translation):
@@ -2044,7 +2108,7 @@ def main():
                     save_processed(processed)
                     continue
         if translation == "RATE_LIMITED":
-            log("Claude APIレート制限、残りの投稿は次回処理")
+            log("翻訳APIレート制限、残りの投稿は次回処理")
             # 未処理投稿のfpをprocessedから除去（次回リトライさせるため）
             pending_fps = {
                 p['fp'] for p in new_posts if p['id'] not in completed_entries
@@ -2054,7 +2118,7 @@ def main():
             ]
             record_failure(
                 processed, post['id'], 'TRANSLATION',
-                'Claude APIレート制限', truth_social_id=post.get('truth_social_id')
+                '翻訳APIレート制限', truth_social_id=post.get('truth_social_id')
             )
             save_processed(processed)
             return
@@ -2062,7 +2126,7 @@ def main():
             log("翻訳失敗、次回再試行")
             record_failure(
                 processed, post['id'], 'TRANSLATION',
-                'Claude翻訳失敗', truth_social_id=post.get('truth_social_id')
+                '翻訳失敗', truth_social_id=post.get('truth_social_id')
             )
             save_processed(processed)
             continue
