@@ -515,10 +515,11 @@ def split_for_posts(text):
 
 def normalize_urls(text):
     """RSSフィードで途中改行されたURLを修復し、https://のないURLにプロトコルを付加する"""
-    # URL内の改行を結合（次行がスペースなし・日本語なしならURL継続とみなす）
+    # URL内の改行を結合。次行全体がURL断片らしい1トークンの場合のみ（英単語の行頭を吸収しない）
     for _ in range(5):
         new = re.sub(
-            r'((?:https?://|(?:[a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}/)[^\s\n]*)\n([^\s\n぀-￿]+)',
+            r'((?:https?://|(?:[a-zA-Z0-9][-a-zA-Z0-9]*\.)+[a-zA-Z]{2,}/)\S*)\n'
+            r'(?!https?://)((?=\S*[/?=&%#_-]|\d)[^\s\u3040-\uffff]+)(?=\n|$)',
             r'\1\2',
             text
         )

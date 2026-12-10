@@ -1218,6 +1218,34 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         self.assertEqual(translator.translate_with_gemini("prompt"), "訳")
         self.assertIn("/models/lite:", mock_post.call_args.args[0])
 
+    def test_normalize_urls_keeps_following_words_and_urls_separate(self):
+        text = (
+            "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117741136572533672\n"
+            "Floyd is great!\n"
+            "https://example.com/a.png\n"
+            "Quoted\n"
+            "https://www.trumpstruth.org/statuses/43861\n"
+            "https://example.com/b.mp4"
+        )
+
+        self.assertEqual(translator.normalize_urls(text), text)
+
+    def test_normalize_urls_rejoins_url_broken_across_lines(self):
+        self.assertEqual(
+            translator.normalize_urls(
+                "See https://example.com/news/2025/some-\narticle-title\nGreat"
+            ),
+            "See https://example.com/news/2025/some-article-title\nGreat",
+        )
+        self.assertEqual(
+            translator.normalize_urls("https://truthsocial.com/statuses/1177411\n36572533672"),
+            "https://truthsocial.com/statuses/117741136572533672",
+        )
+        self.assertEqual(
+            translator.normalize_urls("Read whitehouse.gov/briefing-\nroom/x"),
+            "Read https://whitehouse.gov/briefing-room/x",
+        )
+
     def test_translation_prompt_preserves_meaning_and_marks_attached_media(self):
         prompt = translator.build_translation_prompt(
             "The Triumphal Arch, prior to affixing the magnificent Statues and Artwork!",
