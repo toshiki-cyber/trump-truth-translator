@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117271304188365611",
-    "https://www.trumpstruth.org/statuses/41722",
-    "fp:The claim that “AI is going to take over the World” is a Hoax, just like Global “Warming,” where everyone was going to be dead by now, RUSSIA, RUSSIA,",
     "truth:117271376102039451",
     "https://www.trumpstruth.org/statuses/41724",
     "fp:This is the first picture taken of the new Heliport Landing Zone on the South Lawn of the White House! It is magnificently made of carved granite in s",
@@ -5000,79 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43870",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19166/c3807cb5d4be1cd6-254a9fa7494d.jpghttps://truth-archive.us-iad-1.linodeobjects.com/a",
     "truth:117742511828851594",
-    "https://www.trumpstruth.org/statuses/43871"
+    "https://www.trumpstruth.org/statuses/43871",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
+    "truth:117742354982016285",
+    "https://www.trumpstruth.org/statuses/43869"
   ],
   "posts": {
-    "truth:117542377492851121": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43110",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg\">View image</a></p>",
-      "published": "Sun, 01 Nov 2026 17:32:24 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-01T19:00:40.568633Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43110",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg",
-      "media_identity": "attachment:117542377492851121:3d2d1ad238301e4a.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg",
-      "truth_social_id": "117542377492851121",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzbdot2kx2zp",
-      "expected_embed": "images",
-      "expected_images": 1,
-      "root_rkey": "3mzbdot2kx2zp",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg",
-        "createdAt": "2026-11-01T18:50:34.842634Z",
-        "langs": [
-          "ja"
-        ],
-        "facets": [
-          {
-            "$type": "app.bsky.richtext.facet",
-            "index": {
-              "$type": "app.bsky.richtext.facet#byteSlice",
-              "byteStart": 0,
-              "byteEnd": 100
-            },
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18813/3d2d1ad238301e4a-0cba0d549d29.jpg"
-              }
-            ]
-          }
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.images",
-          "images": [
-            {
-              "image": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreifsfolce5h6fvwoefkdi4ikwbzmcp3ni6dhkbvwrcmpsmrz7xayom"
-                },
-                "mimeType": "image/jpeg",
-                "size": 101255
-              },
-              "alt": "",
-              "aspectRatio": {
-                "width": 1255,
-                "height": 818
-              }
-            }
-          ]
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzbdot2kx2zp",
-          "rkey": "3mzbdot2kx2zp"
-        }
-      ]
-    },
     "truth:117542669978421205": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -17872,6 +17802,76 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19166/c3807cb5d4be1cd6-254a9fa7494d.jpghttps://truth-archive.us-iad-1.linodeobjects.com/a",
       "truth_social_id": "117742511828851594",
       "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19166/c3807cb5d4be1cd6-254a9fa7494d.jpghttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19167/489daae7c932825b-a145d27e83bc.jpghttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19168/8335302c60b406fa-7e96429564ee.jpghttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19169/ecf14e720f5bcb55-3fb2a05c17c7.jpg"
+    },
+    "truth:117742354982016285": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43869",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg\">View image</a></p>",
+      "published": "Mon, 07 Dec 2026 01:09:18 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-10T13:55:34.761711Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43869",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
+      "media_identity": "attachment:117742354982016285:8b008824666e6204.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
+      "truth_social_id": "117742354982016285",
+      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n425k2jlq2pr",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
+        "createdAt": "2026-12-10T13:45:29.587050Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 0,
+              "byteEnd": 100
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreidjke4572s7wyhumi6nbesiqzqh5eeybx42hq4rnrvfdbcnbkxtry"
+                },
+                "mimeType": "image/jpeg",
+                "size": 280931
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1260,
+                "height": 815
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
+          "rkey": "3n425k2jlq2pr"
+        }
+      ]
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -41913,185 +41913,6 @@
       "next_retry_at": "2026-12-10T14:00:21.784367Z",
       "truth_social_id": "117742103945835454"
     },
-    "truth:117742354982016285": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43869",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg\">View image</a></p>",
-      "published": "Mon, 07 Dec 2026 01:09:18 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-10T13:45:36.549254Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43869",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-      "media_identity": "attachment:117742354982016285:8b008824666e6204.jpg",
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-      "truth_social_id": "117742354982016285",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
-          "cid": "bafyreifnhlbohzj66xibupibr6nn2jfa7iqdf2hrsjkgd63vi6qwgtrube"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
-          "cid": "bafyreifnhlbohzj66xibupibr6nn2jfa7iqdf2hrsjkgd63vi6qwgtrube"
-        },
-        "next_index": 1,
-        "last_rkey": "3n425k2jlq2pr",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-          "createdAt": "2026-12-10T13:45:29.587050Z",
-          "langs": [
-            "ja"
-          ],
-          "facets": [
-            {
-              "$type": "app.bsky.richtext.facet",
-              "index": {
-                "$type": "app.bsky.richtext.facet#byteSlice",
-                "byteStart": 0,
-                "byteEnd": 100
-              },
-              "features": [
-                {
-                  "$type": "app.bsky.richtext.facet#link",
-                  "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg"
-                }
-              ]
-            }
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreidjke4572s7wyhumi6nbesiqzqh5eeybx42hq4rnrvfdbcnbkxtry"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 280931
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1260,
-                  "height": 815
-                }
-              }
-            ]
-          }
-        },
-        "root_rkey": "3n425k2jlq2pr",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-          "createdAt": "2026-12-10T13:45:29.587050Z",
-          "langs": [
-            "ja"
-          ],
-          "facets": [
-            {
-              "$type": "app.bsky.richtext.facet",
-              "index": {
-                "$type": "app.bsky.richtext.facet#byteSlice",
-                "byteStart": 0,
-                "byteEnd": 100
-              },
-              "features": [
-                {
-                  "$type": "app.bsky.richtext.facet#link",
-                  "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg"
-                }
-              ]
-            }
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreidjke4572s7wyhumi6nbesiqzqh5eeybx42hq4rnrvfdbcnbkxtry"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 280931
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1260,
-                  "height": 815
-                }
-              }
-            ]
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
-            "rkey": "3n425k2jlq2pr"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
-      "expected_embed": "images",
-      "expected_images": 1,
-      "root_rkey": "3n425k2jlq2pr",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg",
-        "createdAt": "2026-12-10T13:45:29.587050Z",
-        "langs": [
-          "ja"
-        ],
-        "facets": [
-          {
-            "$type": "app.bsky.richtext.facet",
-            "index": {
-              "$type": "app.bsky.richtext.facet#byteSlice",
-              "byteStart": 0,
-              "byteEnd": 100
-            },
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19164/8b008824666e6204-24d7edc3bc4c.jpg"
-              }
-            ]
-          }
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.images",
-          "images": [
-            {
-              "image": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreidjke4572s7wyhumi6nbesiqzqh5eeybx42hq4rnrvfdbcnbkxtry"
-                },
-                "mimeType": "image/jpeg",
-                "size": 280931
-              },
-              "alt": "",
-              "aspectRatio": {
-                "width": 1260,
-                "height": 815
-              }
-            }
-          ]
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n425k2jlq2pr",
-          "rkey": "3n425k2jlq2pr"
-        }
-      ],
-      "failure_stage": "VERIFY",
-      "next_retry_at": "2026-12-10T13:50:36.549267Z"
-    },
     "truth:117742518256650983": {
       "post_status": "DISCOVERED",
       "media_state": "PENDING",
@@ -42449,7 +42270,7 @@
       "source_text": "<p>We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT</p>",
       "published": "Wed, 09 Dec 2026 23:58:10 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-10T13:50:20.697206Z",
+      "updated_at": "2026-12-10T13:55:27.939875Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43928"
     },
     "truth:117761703060337795": {
