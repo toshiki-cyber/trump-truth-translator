@@ -1201,6 +1201,23 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, "InvalidRequest"):
             translator.post_to_bluesky(["テスト投稿"], "did:example", "token")
 
+    @patch("trump_truth_translator.time.sleep")
+    @patch("trump_truth_translator.GEMINI_MODELS", ["primary", "lite"])
+    @patch("trump_truth_translator.GEMINI_API_KEY", "key")
+    @patch("trump_truth_translator.requests.post")
+    def test_gemini_falls_back_to_next_model_on_server_error(self, mock_post, _sleep):
+        unavailable = MagicMock(status_code=503, text="overloaded")
+        ok = MagicMock(
+            status_code=200,
+            json=MagicMock(return_value={
+                "candidates": [{"content": {"parts": [{"text": "訳"}]}}]
+            }),
+        )
+        mock_post.side_effect = [unavailable, unavailable, ok]
+
+        self.assertEqual(translator.translate_with_gemini("prompt"), "訳")
+        self.assertIn("/models/lite:", mock_post.call_args.args[0])
+
     def test_translation_prompt_preserves_meaning_and_marks_attached_media(self):
         prompt = translator.build_translation_prompt(
             "The Triumphal Arch, prior to affixing the magnificent Statues and Artwork!",
