@@ -1,5 +1,6 @@
 import io
 import json
+from datetime import datetime, timezone
 import os
 import tempfile
 import unittest
@@ -613,6 +614,33 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
         entries = translator.pending_entries_from_history(history, {"rss-post"})
         self.assertEqual(entries[0]["id"], "old-post")
         self.assertEqual(entries[0]["description"], "old text")
+
+    def test_pending_history_skips_stale_abandoned_and_already_posted(self):
+        now = datetime(2026, 12, 10, tzinfo=timezone.utc)
+        history = translator.new_processing_history([])
+        base = {
+            "post_status": "RETRY", "media_state": "READY",
+            "status_url": "https://www.trumpstruth.org/statuses/1",
+            "published": "Wed, 09 Dec 2026 10:00:00 +0000",
+        }
+        history["posts"]["fresh"] = {**base, "source_text": "fresh text"}
+        history["posts"]["stale"] = {
+            **base, "source_text": "stale text",
+            "published": "Mon, 03 Aug 2026 10:00:00 +0000",
+        }
+        history["posts"]["abandoned"] = {
+            **base, "post_status": "ABANDONED", "source_text": "abandoned text",
+        }
+        history["posts"]["dup"] = {
+            **base, "post_status": "DISCOVERED", "source_text": "<p>posted text</p>",
+        }
+        history["processed"].append(translator.text_fingerprint("posted text"))
+
+        entries = translator.pending_entries_from_history(history, set(), now=now)
+
+        self.assertEqual([entry["id"] for entry in entries], ["fresh"])
+        self.assertFalse(translator.retry_due(history, "abandoned"))
+        self.assertTrue(translator.retry_due(history, "abandoned", manual=True))
 
     def test_media_failure_does_not_overwrite_media_state(self):
         history = translator.new_processing_history([])
