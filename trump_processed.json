@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117266581125200415",
-    "https://www.trumpstruth.org/statuses/41709",
-    "fp:The White House was in very bad condition, both inside and out. Frankly, it was a “dump!” Past Presidents did not take care of it. I love renovating i",
     "truth:117266699812092755",
     "https://www.trumpstruth.org/statuses/41711",
     "fp:The only control or “guardrails” that AI needs is a STRONG AND SMART (High IQ!) PRESIDENT, and the U.S.A. has that, in spades! The Trump Administratio",
@@ -5000,7 +4997,10 @@
     "https://www.trumpstruth.org/statuses/43861",
     "fp:Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: \nhttps://justthenews.com/accountability/political-ethics",
     "truth:117739312180960606",
-    "https://www.trumpstruth.org/statuses/43879"
+    "https://www.trumpstruth.org/statuses/43879",
+    "fp:I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary",
+    "truth:117731767306603958",
+    "https://www.trumpstruth.org/statuses/43881"
   ],
   "posts": {
     "truth:117541863279659655": {
@@ -17813,15 +17813,33 @@
         }
       ]
     },
-    "truth:117739312180960606": {
+    "truth:117731767306603958": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/43825",
+      "source_text": "<p>I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations. He also served with Distinction and Honor as a Green Beret. Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity. He will be starting on January 1, 2027, as Press Secretary. His replacement at the United Nations will be announced at an appropriate time. Congratulations Mike! President DONALD J. TRUMP</p>",
+      "published": "Sat, 05 Dec 2026 04:16:43 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-10T12:40:32.526604Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43881",
+      "first_seen": "2026-12-05T08:40:43.716340Z",
+      "no_media_confirmations": 340,
+      "failure_reason": null,
+      "fingerprint": "fp:I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary",
+      "truth_social_id": "117731767306603958",
+      "source_fingerprint": "fp:I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary",
+      "media_identity": "attachment:117731767306603958:",
+      "translation": "私は、著名な米国国連大使マイケル・ウォルツが、世界のどこでも最も名誉ある職の一つであるホワイトハウス報道官に就任することを発表できることを嬉しく思います。国連では、マイクと彼のチームは、国連が存在してきた 81 年間のどの政権よりも 1 年間で多くのことを成し遂げ、より多くの改革を推進するのに貢献してくれました。彼は国連予算から数十億ドルを削減し、世界舞台で信じられないほどの成功を収め、常にアメリカを第一に考えてきました。マイクはあらゆるレベルで傑出した人物であり、このような素晴らしい仕事をしたキャロライン・リービットや他の人々の足跡をたどって、彼が真に偉大な報道官となることに私は疑いの余地がありません。マイクは真に堅実な市民であり、成功したビジネスマンであり、信頼される愛国者であり、元下院議員であり、最初は国家安全保障担当補佐官として、次に国連大使としてトランプ政権の一員となるために辞任しました。彼はまた、グリーンベレーとして功績と名誉を与えられました。マイクは誰からも尊敬されており、あらゆる能力で素晴らしい仕事をしてくれました。同氏は2027年1月1日から報道官として就任する予定だ。国連における彼の後任は適切な時期に発表される予定である。おめでとうマイク！ドナルド・J・トランプ大統領"
+    },
+    "truth:117739312180960606": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43841",
       "source_text": "<p>Bombshell declassified memo puts Obama inside Crossfire Hurricane probe during 2016 election: <a href=\"https://justthenews.com/accountability/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">justthenews.com/accountability</span><span class=\"invisible\">/political-ethics/newly-declassified-memo-suggests-obama-involved-russia-probe-during</span></a></p>",
       "published": "Sun, 06 Dec 2026 12:15:28 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-10T12:35:25.039140Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43879",
+      "updated_at": "2026-12-10T12:40:19.187501Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43841",
       "first_seen": "2026-12-06T14:55:36.451629Z",
       "no_media_confirmations": 82,
       "failure_reason": null,
@@ -41690,25 +41708,6 @@
       "failure_stage": "TRANSLATION",
       "next_retry_at": "2026-12-10T17:35:42.210373Z"
     },
-    "truth:117731767306603958": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43825",
-      "source_text": "<p>I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere in the World. At the United Nations, Mike and his team have done more in one year, and helped us drive more Reforms, than any other Administration in the 81 years the UN has existed. He has cut BILLIONS of Dollars from the UN’s Budget, achieved incredible Success across the World Stage, and always put AMERICA FIRST! Mike has been outstanding at every level, and I have no doubt that he will be a truly great Press Secretary, following in the footsteps of Karoline Leavitt, and others, who have done such a wonderful job. Mike is a truly solid Citizen, a successful Businessman, a trusted PATRIOT, and former Congressman, who left to become part of the Trump Administration, first as National Security Advisor, and then as Ambassador to the United Nations. He also served with Distinction and Honor as a Green Beret. Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity. He will be starting on January 1, 2027, as Press Secretary. His replacement at the United Nations will be announced at an appropriate time. Congratulations Mike! President DONALD J. TRUMP</p>",
-      "published": "Sat, 05 Dec 2026 04:16:43 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-10T12:35:18.033386Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43881",
-      "first_seen": "2026-12-05T08:40:43.716340Z",
-      "no_media_confirmations": 339,
-      "failure_reason": "Claude翻訳失敗",
-      "fingerprint": "fp:I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary",
-      "truth_social_id": "117731767306603958",
-      "source_fingerprint": "fp:I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary",
-      "media_identity": "attachment:117731767306603958:",
-      "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-10T12:35:52.404040Z"
-    },
     "truth:117735686269185590": {
       "post_status": "RETRY",
       "media_state": "NO_MEDIA",
@@ -41751,7 +41750,7 @@
       "source_text": "<p>U.S. INTEREST RATES ARE FAR TOO HIGH! THE FEDERAL RESERVE IS AT FAULT! WE ARE PAYING HIGHER RATES THAN COUNTRIES THAT, WITHOUT OUR TRADE SUPPORT, WOULD BE BANKRUPT. THERE IS NO REAL INFLATION, THERE IS DEFLATION. THE HOUSING MARKET IS “DEAD” BECAUSE OF THE FED, WITH OTHER INDUSTRIES TO FOLLOW. WE DON’T NEED A LITTLE RATE CUT, WE NEED A GIANT ONE, SO THAT THE MONEY MADE CAN BE USED TO PAY DOWN DEBT, NOT MORE AND MORE INTEREST ACCUMULATION. THE FED MUST ACT QUICKLY. TIME IS OF THE ESSENCE! President DONALD J. TRUMP</p>",
       "published": "Sun, 06 Dec 2026 15:15:03 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-10T12:35:18.031747Z",
+      "updated_at": "2026-12-10T12:40:19.187039Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43878",
       "first_seen": "2026-12-06T19:00:36.211076Z",
       "no_media_confirmations": 11,
@@ -42367,7 +42366,7 @@
       "source_text": "<p>We’re in the process of winning the war with Iran and the Democrats are demanding that we bring home the troops, and quit. But we can’t do that because Iran can never have a Nuclear Weapon, and they won’t! President DJT</p>",
       "published": "Wed, 09 Dec 2026 23:58:10 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-10T12:35:18.022357Z",
+      "updated_at": "2026-12-10T12:40:19.179651Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43928"
     },
     "truth:117761703060337795": {
