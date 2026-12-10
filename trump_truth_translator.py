@@ -22,7 +22,7 @@ from urllib.parse import urlparse, urljoin
 
 # --- API Keys ---
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "")
-GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+GEMINI_MODEL = os.environ.get("GEMINI_MODEL", "gemini-flash-latest")
 
 # --- Bluesky ---
 BSKY_HANDLE = os.environ.get("BSKY_HANDLE", "trump-ts-jp.bsky.social")
@@ -1287,8 +1287,7 @@ def translate_with_gemini(prompt):
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
         "generationConfig": {
             "temperature": 0.3,
-            "maxOutputTokens": 2048,
-            "thinkingConfig": {"thinkingBudget": 0},
+            "maxOutputTokens": 8192,
         },
         "safetySettings": [
             {"category": c, "threshold": "BLOCK_NONE"}
