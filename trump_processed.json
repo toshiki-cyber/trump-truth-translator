@@ -42426,15 +42426,15 @@
       "status_url": "https://www.trumpstruth.org/statuses/43931",
       "source_text": "<p>THE FED IS KILLING THE MARKET!!! President DJT</p>",
       "published": "Fri, 11 Dec 2026 00:30:21 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-11T00:45:18.330660Z",
+      "retry_count": 3,
+      "updated_at": "2026-12-11T01:00:18.519080Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43931",
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:THE FED IS KILLING THE MARKET!!! President DJT",
-      "next_retry_at": "2026-12-11T00:55:18.330667Z",
+      "next_retry_at": "2026-12-11T01:20:18.519095Z",
       "truth_social_id": "117764851076599104",
       "first_seen": "2026-12-11T00:45:18.330624Z",
-      "no_media_confirmations": 1
+      "no_media_confirmations": 2
     }
   }
 }
