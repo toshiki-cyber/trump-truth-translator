@@ -459,6 +459,58 @@ def record_matches(existing, expected):
     return True
 
 
+MEDIA_URL_RE = re.compile(
+    r'https?://(?:truth-archive\.[\w.-]*linodeobjects\.com|static-assets(?:-\d+)?\.truthsocial\.com)/\S*'
+)
+QUOTED_TRUTH_RE = re.compile(
+    r'^RT:?\s*https?://truthsocial\.com/(?:users/[^/\s]+/statuses|@[^/\s]+(?:/posts)?)/(\d+)(?!\d)'
+)
+
+
+def extract_quoted_truth_id(text):
+    m = QUOTED_TRUTH_RE.match((text or '').lstrip())
+    return m.group(1) if m else None
+
+
+def clean_post_text(text, quoted=False):
+    """メディア保存先URLと引用表記を本文から除く。quoted時は引用元部分ごと除く（引用embedで表示）"""
+    cleaned = MEDIA_URL_RE.sub('', text or '')
+    marker = re.search(r'(?m)^Quoted\s*$', cleaned)
+    if quoted:
+        if marker:
+            cleaned = cleaned[:marker.start()]
+        cleaned = re.sub(r'^RT:?\s*https?://\S+', '', cleaned.lstrip())
+    elif marker:
+        cleaned = cleaned[:marker.start()] + cleaned[marker.end():]
+    cleaned = re.sub(r'[ \t\xa0]+\n', '\n', cleaned)
+    return re.sub(r'\n{3,}', '\n\n', cleaned).strip()
+
+
+def resolve_quote_ref(history, truth_id, did, token):
+    """引用元Truth投稿がBluesky投稿済みなら、そのrootの{uri, cid}を返す"""
+    if not isinstance(history, dict) or not truth_id:
+        return None
+    posts = history.get('posts', {})
+    candidates = [posts.get(f'truth:{truth_id}')] + [
+        state for state in posts.values()
+        if str(state.get('truth_social_id') or '') == truth_id
+    ]
+    for state in candidates:
+        if not state or state.get('post_status') != 'POSTED':
+            continue
+        rkey = state.get('root_rkey') or (state.get('root_uri') or '').rsplit('/', 1)[-1]
+        if not rkey:
+            continue
+        try:
+            existing = get_record(did, token, rkey)
+        except Exception as e:
+            log(f"引用元のBluesky投稿取得失敗（引用なしで投稿）: {e}")
+            return None
+        if isinstance(existing.get('uri'), str) and isinstance(existing.get('cid'), str):
+            return {'uri': existing['uri'], 'cid': existing['cid']}
+    return None
+
+
 def media_only_text(kind):
     """app.bsky.feed.postのtextは空文字でも文字列として有効。"""
     return ''
@@ -1024,8 +1076,11 @@ def upload_video_via_bsky_service(video_data, content_type, did, token, pds_audi
     # 返すことがある。blobがあれば冪等な成功として利用する。
     if job.get('blob'):
         return job['blob']
+    # 同じ動画の再送は409 already_existsでjobIdだけ返るので、既存ジョブからblobを取得する
+    already_exists = upload_resp.status_code == 409 and job.get('jobId')
     try:
-        upload_resp.raise_for_status()
+        if not already_exists:
+            upload_resp.raise_for_status()
     except requests.HTTPError as error:
         raise RuntimeError(
             f"Bluesky動画送信失敗 (HTTP {upload_resp.status_code}): {upload_resp.text[:500]}"
@@ -1099,6 +1154,49 @@ def validate_basic_mp4_structure(video_data, content_type, source_url=''):
         raise InvalidMediaError("MP4にmoov atomがないため再生できない")
     if not found_trak:
         raise InvalidMediaError("MP4のmoovにtrakがないため再生できない")
+
+
+def _iter_mp4_boxes(data, start, end):
+    offset = start
+    while offset + 8 <= end:
+        size = int.from_bytes(data[offset:offset + 4], 'big')
+        header = 8
+        if size == 1:
+            if offset + 16 > end:
+                return
+            size = int.from_bytes(data[offset + 8:offset + 16], 'big')
+            header = 16
+        elif size == 0:
+            size = end - offset
+        if size < header or offset + size > end:
+            return
+        yield data[offset + 4:offset + 8], offset + header, offset + size
+        offset += size
+
+
+def mp4_aspect_ratio(video_data):
+    """MP4の映像trackのtkhdから表示上の幅・高さを返す。取れなければNone"""
+    for box_type, body, end in _iter_mp4_boxes(video_data, 0, len(video_data)):
+        if box_type != b'moov':
+            continue
+        for trak_type, trak_body, trak_end in _iter_mp4_boxes(video_data, body, end):
+            if trak_type != b'trak':
+                continue
+            for child_type, child_body, child_end in _iter_mp4_boxes(video_data, trak_body, trak_end):
+                if child_type != b'tkhd' or child_end - child_body < 84:
+                    continue
+                width = int.from_bytes(video_data[child_end - 8:child_end - 4], 'big') >> 16
+                height = int.from_bytes(video_data[child_end - 4:child_end], 'big') >> 16
+                if not width or not height:
+                    continue
+                matrix = child_end - 44
+                a = int.from_bytes(video_data[matrix:matrix + 4], 'big', signed=True)
+                b = int.from_bytes(video_data[matrix + 4:matrix + 8], 'big', signed=True)
+                # 90度/270度回転（縦撮り動画）は表示上の幅と高さが入れ替わる
+                if a == 0 and b != 0:
+                    width, height = height, width
+                return {'width': width, 'height': height}
+    return None
 
 
 def validate_video_data(video_data, content_type, source_url=''):
@@ -1518,7 +1616,8 @@ def delete_or_mark_alert(state, did, token, records, reason):
 
 def post_to_bluesky(chunks, did, token, image_blobs=None, video_blob=None,
                     external_embed=None, checkpoint=None, source_id='',
-                    checkpoint_callback=None):
+                    checkpoint_callback=None, quote_ref=None,
+                    video_aspect_ratio=None):
     """Blueskyに投稿する。複数チャンクの場合はスレッドにする"""
     checkpoint = dict(checkpoint or {})
     root_ref = checkpoint.get('root_ref')
@@ -1543,22 +1642,34 @@ def post_to_bluesky(chunks, did, token, image_blobs=None, video_blob=None,
 
         # 最初の投稿にのみメディアを添付（動画 > リンクカード > 画像の優先順位）
         if i == 0:
+            media_embed = None
             if video_blob:
-                record['embed'] = {
+                media_embed = {
                     '$type': 'app.bsky.embed.video',
                     'video': video_blob,
                     'alt': ''
                 }
+                if video_aspect_ratio:
+                    media_embed['aspectRatio'] = video_aspect_ratio
             elif external_embed:
-                record['embed'] = external_embed
+                media_embed = external_embed
             elif image_blobs:
-                record['embed'] = {
+                media_embed = {
                     '$type': 'app.bsky.embed.images',
                     'images': [
                         {'image': blob, 'alt': '', 'aspectRatio': aspect_ratio}
                         for blob, aspect_ratio in image_blobs
                     ]
                 }
+            if quote_ref:
+                quote_embed = {'$type': 'app.bsky.embed.record', 'record': quote_ref}
+                media_embed = ({
+                    '$type': 'app.bsky.embed.recordWithMedia',
+                    'record': quote_embed,
+                    'media': media_embed,
+                } if media_embed else quote_embed)
+            if media_embed:
+                record['embed'] = media_embed
 
         # スレッド（リプライ）の場合
         if parent_ref is not None:
@@ -1652,6 +1763,9 @@ def verify_published_embed(post_uri, expected_kind, expected_images=0):
         return False, '公開APIに投稿が未反映'
     embed = posts[0].get('embed')
     embed_type = (embed or {}).get('$type', '')
+    if 'recordWithMedia' in embed_type:
+        embed = (embed or {}).get('media')
+        embed_type = (embed or {}).get('$type', '')
     if expected_kind == 'none':
         # 外部リンクカードは許容し、元メディアなしではembed確認を必須にしない。
         return True, None
@@ -2026,13 +2140,15 @@ def main():
         image_blobs = []
         media_upload_error = None
         prepared_video = None
+        video_aspect_ratio = None
         video_fallback_reason = None
         if checkpoint:
             log("投稿済みrootを再利用し、未投稿の返信から再開")
         elif post.get('video_url'):
             try:
                 prepared_video = prepare_video_for_bsky(post['video_url'])
-                log(f"動画基本構造確認成功: {str(post['video_url'])[:60]}")
+                video_aspect_ratio = mp4_aspect_ratio(prepared_video[0])
+                log(f"動画基本構造確認成功: {str(post['video_url'])[:60]} 縦横比={video_aspect_ratio}")
             except InvalidMediaError as e:
                 if can_fallback_video_to_text(post.get('text', '')):
                     video_fallback_reason = str(e)
@@ -2107,11 +2223,19 @@ def main():
             )
             save_processed(processed)
 
-        log(f"翻訳中: {post['text'][:80]}...")
+        quote_ref = None
+        quoted_truth_id = extract_quoted_truth_id(post['text'])
+        if quoted_truth_id and not checkpoint:
+            quote_ref = resolve_quote_ref(processed, quoted_truth_id, did, token)
+            if quote_ref:
+                log(f"引用元のBluesky投稿を引用: {quote_ref['uri']}")
+        post_text = clean_post_text(post['text'], quoted=bool(quote_ref))
+
+        log(f"翻訳中: {post_text[:80]}...")
 
         # URLとホワイトスペース（\xa0等Unicode空白含む）を除いた実質的なテキストがあるか確認
-        post_urls = re.findall(r'https?://\S+', post['text'])
-        meaningful_text = re.sub(r'https?://\S+', '', post['text'])
+        post_urls = re.findall(r'https?://\S+', post_text)
+        meaningful_text = re.sub(r'https?://\S+', '', post_text)
         # "RT:" などの短いプレフィックスも除外
         meaningful_text = re.sub(r'\bRT:\s*', '', meaningful_text)
         meaningful_text = re.sub(r'[\s\xa0]+', '', meaningful_text)
@@ -2120,7 +2244,7 @@ def main():
             if isinstance(processed, dict) else None
         )
         if cached_translation:
-            translation = cached_translation
+            translation = MEDIA_URL_RE.sub('', cached_translation).strip()
             log("保存済み翻訳を再利用")
         elif not meaningful_text:
             # テキストなし（画像のみ or URLのみ or RTのみ）→ 翻訳不要
@@ -2130,7 +2254,7 @@ def main():
             log("テキストなし（画像のみ/URLのみ/RTのみ）のため翻訳スキップ")
         else:
             has_media = bool(video_blob or image_blobs)
-            translation = translate_text(post['text'], has_media=has_media)
+            translation = translate_text(post_text, has_media=has_media)
             if translation and translation not in ("RATE_LIMITED",):
                 translation = restore_urls(translation, post_urls)
                 if not has_japanese(translation):
@@ -2195,7 +2319,7 @@ def main():
 
         # メディアはClaude呼び出し前にアップロード済み。
         external_embed = None
-        external_url = select_external_card_url(post['text'])
+        external_url = select_external_card_url(post_text)
         if not video_blob and not image_blobs and external_url and not has_source_media:
             try:
                 external_embed = make_external_embed(external_url, did, token)
@@ -2231,6 +2355,7 @@ def main():
                 chunks, did, token, image_blobs, video_blob, external_embed,
                 checkpoint=checkpoint, source_id=post['id'],
                 checkpoint_callback=persist_checkpoint,
+                quote_ref=quote_ref, video_aspect_ratio=video_aspect_ratio,
             )
             log(f"投稿成功 (URI: {post_uri})")
         except PartialThreadError as e:
