@@ -42455,6 +42455,22 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
+    },
+    "truth:117774979047142021": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43938",
+      "source_text": "<p>Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: <a href=\"https://www.nysun.com/article/breaking-news-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">nysun.com/article/breaking-new</span><span class=\"invisible\">s-the-trump-economy-is-booming-inflation-is-easing-and-his-mojo-is-as-strong-as-ever</span></a></p>",
+      "published": "Sat, 12 Dec 2026 19:26:02 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-12T19:31:10.404283Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43938",
+      "first_seen": "2026-12-12T19:31:10.404247Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Breaking News, the Trump Economy Is Booming, Inflation Is Easing, and His Mojo Is as Strong as Ever: \nhttps://www.nysun.com/article/breaking-news-the-",
+      "next_retry_at": "2026-12-12T19:36:10.404293Z",
+      "truth_social_id": "117774979047142021"
     }
   }
 }
