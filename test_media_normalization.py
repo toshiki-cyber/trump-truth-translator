@@ -1376,6 +1376,140 @@ class NormalizeImageForBlueskyTests(unittest.TestCase):
             auth_call.kwargs["params"]["lxm"], "com.atproto.repo.uploadBlob"
         )
 
+    QUOTE_POST_TEXT = (
+        "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117761703060337795\n"
+        "GLOBAL NEWS headline\n"
+        "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19195/a.png\n"
+        "Quoted \n"
+        "https://www.trumpstruth.org/statuses/43924\n"
+        "https://truth-archive.us-iad-1.linodeobjects.com/attachments/19196/b.mp4"
+    )
+
+    def test_extracts_quoted_truth_id(self):
+        self.assertEqual(
+            translator.extract_quoted_truth_id(self.QUOTE_POST_TEXT), "117761703060337795"
+        )
+        self.assertIsNone(translator.extract_quoted_truth_id("Plain text"))
+
+    def test_clean_post_text_drops_quote_section_when_quoted(self):
+        self.assertEqual(
+            translator.clean_post_text(self.QUOTE_POST_TEXT, quoted=True),
+            "GLOBAL NEWS headline",
+        )
+
+    def test_clean_post_text_keeps_links_but_drops_media_urls_when_not_quoted(self):
+        cleaned = translator.clean_post_text(self.QUOTE_POST_TEXT)
+        self.assertNotIn("linodeobjects", cleaned)
+        self.assertNotIn("Quoted", cleaned)
+        self.assertIn("https://www.trumpstruth.org/statuses/43924", cleaned)
+        self.assertEqual(
+            translator.clean_post_text(
+                "https://truth-archive.us-iad-1.linodeobjects.com/attachments/1/v.mp4"
+            ),
+            "",
+        )
+
+    @patch("trump_truth_translator.get_record", return_value={"uri": "at://a", "cid": "cid-a"})
+    def test_resolve_quote_ref_uses_posted_root(self, mock_get_record):
+        history = translator.new_processing_history([])
+        history["posts"]["truth:111"] = {"post_status": "POSTED", "root_rkey": "rk"}
+        self.assertEqual(
+            translator.resolve_quote_ref(history, "111", "did:x", "token"),
+            {"uri": "at://a", "cid": "cid-a"},
+        )
+        mock_get_record.assert_called_once_with("did:x", "token", "rk")
+        history["posts"]["truth:111"]["post_status"] = "RETRY"
+        self.assertIsNone(translator.resolve_quote_ref(history, "111", "did:x", "token"))
+
+    @staticmethod
+    def _box(kind, payload):
+        return (8 + len(payload)).to_bytes(4, "big") + kind + payload
+
+    def _mp4_with_tkhd(self, width, height, rotated=False):
+        matrix_values = [0, 0x10000, 0, -0x10000, 0, 0, 0, 0, 0x40000000] if rotated else [
+            0x10000, 0, 0, 0, 0x10000, 0, 0, 0, 0x40000000
+        ]
+        matrix = b"".join(v.to_bytes(4, "big", signed=True) for v in matrix_values)
+        tkhd = (
+            bytes(4) + bytes(20) + bytes(8) + bytes(8) + matrix
+            + (width << 16).to_bytes(4, "big") + (height << 16).to_bytes(4, "big")
+        )
+        audio = self._box(b"trak", self._box(b"tkhd", bytes(76) + bytes(8)))
+        video = self._box(b"trak", self._box(b"tkhd", tkhd))
+        return self._box(b"ftyp", b"isom0000") + self._box(b"moov", audio + video)
+
+    def test_mp4_aspect_ratio_reads_video_track_and_rotation(self):
+        self.assertEqual(
+            translator.mp4_aspect_ratio(self._mp4_with_tkhd(1280, 720)),
+            {"width": 1280, "height": 720},
+        )
+        self.assertEqual(
+            translator.mp4_aspect_ratio(self._mp4_with_tkhd(1920, 1080, rotated=True)),
+            {"width": 1080, "height": 1920},
+        )
+        self.assertIsNone(translator.mp4_aspect_ratio(b"not an mp4"))
+
+    @patch("trump_truth_translator.requests.post")
+    def test_quote_with_images_uses_record_with_media(self, mock_post):
+        mock_post.return_value.raise_for_status.return_value = None
+        mock_post.return_value.json.return_value = {"uri": "at://b", "cid": "cid-b"}
+
+        translator.post_to_bluesky(
+            ["本文"], "did:x", "token",
+            image_blobs=[({"$type": "blob"}, {"width": 2, "height": 1})],
+            source_id="truth:222", quote_ref={"uri": "at://a", "cid": "cid-a"},
+        )
+
+        embed = mock_post.call_args.kwargs["json"]["record"]["embed"]
+        self.assertEqual(embed["$type"], "app.bsky.embed.recordWithMedia")
+        self.assertEqual(embed["record"]["record"], {"uri": "at://a", "cid": "cid-a"})
+        self.assertEqual(embed["media"]["$type"], "app.bsky.embed.images")
+
+    @patch("trump_truth_translator.requests.post")
+    def test_video_embed_includes_aspect_ratio(self, mock_post):
+        mock_post.return_value.raise_for_status.return_value = None
+        mock_post.return_value.json.return_value = {"uri": "at://v", "cid": "cid-v"}
+
+        translator.post_to_bluesky(
+            [""], "did:x", "token", video_blob={"$type": "blob"},
+            source_id="truth:333", video_aspect_ratio={"width": 9, "height": 16},
+        )
+
+        embed = mock_post.call_args.kwargs["json"]["record"]["embed"]
+        self.assertEqual(embed["$type"], "app.bsky.embed.video")
+        self.assertEqual(embed["aspectRatio"], {"width": 9, "height": 16})
+
+    @patch("trump_truth_translator.requests.get")
+    def test_verify_images_inside_record_with_media(self, mock_get):
+        mock_get.return_value.raise_for_status.return_value = None
+        mock_get.return_value.json.return_value = {"posts": [{"embed": {
+            "$type": "app.bsky.embed.recordWithMedia#view",
+            "media": {"$type": "app.bsky.embed.images#view", "images": [{}]},
+        }}]}
+        ok, reason = translator.verify_published_embed("at://b", "images", 1)
+        self.assertTrue(ok, reason)
+
+    @patch("trump_truth_translator.time.sleep")
+    @patch("trump_truth_translator.requests.post")
+    @patch("trump_truth_translator.requests.get")
+    def test_video_already_exists_polls_existing_job(self, mock_get, mock_post, _sleep):
+        auth = MagicMock(); auth.raise_for_status.return_value = None
+        auth.json.return_value = {"token": "service-token"}
+        status = MagicMock(); status.raise_for_status.return_value = None
+        status.json.return_value = {"jobStatus": {"state": "JOB_STATE_COMPLETED", "blob": {"$type": "blob"}}}
+        mock_get.side_effect = [auth, status]
+        conflict = MagicMock(status_code=409)
+        conflict.json.return_value = {"error": "already_exists", "jobId": "job-1"}
+        conflict.raise_for_status.side_effect = requests.HTTPError("409")
+        mock_post.return_value = conflict
+
+        result = translator.upload_video_via_bsky_service(
+            b"video", "video/mp4", "did:x", "token", "did:web:pds"
+        )
+
+        self.assertEqual(result, {"$type": "blob"})
+        self.assertIn("jobId=job-1", mock_get.call_args.args[0])
+
     def test_extracts_pds_audience_from_login_did_document(self):
         session = {
             "did": "did:plc:user",
