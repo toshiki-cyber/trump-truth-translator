@@ -42637,14 +42637,225 @@
       "next_retry_at": "2026-12-13T01:21:34.455274Z"
     },
     "truth:117776350976512937": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/43942",
       "source_text": "<p>Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19205/8e2a7c7d03f0238c-386ce41bf974.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19206/9b6eebe999050194-b9d89763cca6.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19207/3106dace8bab2a98-8dbd2fb56f56.jpg\">View image</a></p>",
       "published": "Sun, 13 Dec 2026 01:14:56 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-13T01:16:06.443691Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43942"
+      "retry_count": 1,
+      "updated_at": "2026-12-13T01:21:42.199797Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43942",
+      "source_fingerprint": "fp:Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is be",
+      "media_identity": "attachment:117776350976512937:3106dace8bab2a98.jpg,8e2a7c7d03f0238c.jpg,9b6eebe999050194.jpg",
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "fingerprint": "fp:Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is be",
+      "truth_social_id": "117776350976512937",
+      "translation": "世界中のどこよりも最大で、最も安全で、最も壮大なボールルームとなる場所へ搬入され、組み立てられている柱。ホワイトハウスは再び輝きを取り戻している！ ドナルド・J・トランプ大統領",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4janne5ocas",
+          "cid": "bafyreics4ev2b5s45i3japzc27jy32cucfnboh2s5lfpxpbshyswhenczi"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4janne5ocas",
+          "cid": "bafyreics4ev2b5s45i3japzc27jy32cucfnboh2s5lfpxpbshyswhenczi"
+        },
+        "next_index": 1,
+        "last_rkey": "3n4janne5ocas",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "世界中のどこよりも最大で、最も安全で、最も壮大なボールルームとなる場所へ搬入され、組み立てられている柱。ホワイトハウスは再び輝きを取り戻している！ ドナルド・J・トランプ大統領",
+          "createdAt": "2026-12-13T01:21:35.239212Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreifgkzyn6ksmkjgkcmfqmyl7m6smfgkn3hczf4v4tkllym6u6msxei"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 290762
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 878,
+                  "height": 1170
+                }
+              },
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiaxyoxkcqchv4fxlhrkrzrqzh3f4hoh5vanyxjuwbjy73tu6w6jti"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 299640
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 815,
+                  "height": 1260
+                }
+              },
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreidchbkwxijvn6ydxxrfb4ol7o46zi65ks4wdiplfy5gs43go7o2ra"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 319929
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 877,
+                  "height": 1170
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n4janne5ocas",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "世界中のどこよりも最大で、最も安全で、最も壮大なボールルームとなる場所へ搬入され、組み立てられている柱。ホワイトハウスは再び輝きを取り戻している！ ドナルド・J・トランプ大統領",
+          "createdAt": "2026-12-13T01:21:35.239212Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreifgkzyn6ksmkjgkcmfqmyl7m6smfgkn3hczf4v4tkllym6u6msxei"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 290762
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 878,
+                  "height": 1170
+                }
+              },
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiaxyoxkcqchv4fxlhrkrzrqzh3f4hoh5vanyxjuwbjy73tu6w6jti"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 299640
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 815,
+                  "height": 1260
+                }
+              },
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreidchbkwxijvn6ydxxrfb4ol7o46zi65ks4wdiplfy5gs43go7o2ra"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 319929
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 877,
+                  "height": 1170
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4janne5ocas",
+            "rkey": "3n4janne5ocas"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4janne5ocas",
+      "expected_embed": "images",
+      "expected_images": 3,
+      "root_rkey": "3n4janne5ocas",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "世界中のどこよりも最大で、最も安全で、最も壮大なボールルームとなる場所へ搬入され、組み立てられている柱。ホワイトハウスは再び輝きを取り戻している！ ドナルド・J・トランプ大統領",
+        "createdAt": "2026-12-13T01:21:35.239212Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreifgkzyn6ksmkjgkcmfqmyl7m6smfgkn3hczf4v4tkllym6u6msxei"
+                },
+                "mimeType": "image/jpeg",
+                "size": 290762
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 878,
+                "height": 1170
+              }
+            },
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiaxyoxkcqchv4fxlhrkrzrqzh3f4hoh5vanyxjuwbjy73tu6w6jti"
+                },
+                "mimeType": "image/jpeg",
+                "size": 299640
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 815,
+                "height": 1260
+              }
+            },
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreidchbkwxijvn6ydxxrfb4ol7o46zi65ks4wdiplfy5gs43go7o2ra"
+                },
+                "mimeType": "image/jpeg",
+                "size": 319929
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 877,
+                "height": 1170
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4janne5ocas",
+          "rkey": "3n4janne5ocas"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-13T01:26:42.199813Z"
     }
   }
 }
