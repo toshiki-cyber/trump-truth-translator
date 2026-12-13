@@ -42766,6 +42766,23 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
+    },
+    "truth:117780710360663376": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43950",
+      "source_text": "<p>Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19215/441930add56556ef-4e7391f2519d.jpg\">View image</a></p>",
+      "published": "Sun, 13 Dec 2026 19:43:35 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-13T19:46:22.069982Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43950",
+      "source_fingerprint": "fp:Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachmen",
+      "media_identity": "attachment:117780710360663376:441930add56556ef.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/780/710/029/273/810/small/441930add56556ef.jpg",
+      "fingerprint": "fp:Standing on the new Heliport at the White House — People love it! President DONALD J. TRUMP\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachmen",
+      "truth_social_id": "117780710360663376",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-13T19:51:22.069995Z"
     }
   }
 }
