@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/41833",
-    "fp:As expected, Fake News CNN, Politico (Pay back the 8 Million Dollar contribution made by the U.S. Government to keep them afloat!), and MSNOW (formerl",
-    "truth:117310724294153031",
     "https://www.trumpstruth.org/statuses/41836",
     "fp:While in New York City, I’m on the way to one of my favorite places in the World, Gracie Mansion. I spent lots of hours there over the years, with som",
     "truth:117310775870715938",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43942",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117776350976512937\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19209/7d743",
     "truth:117776436242262379",
-    "https://www.trumpstruth.org/statuses/43944"
+    "https://www.trumpstruth.org/statuses/43944",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4",
+    "truth:117776407512352810",
+    "https://www.trumpstruth.org/statuses/43943"
   ],
   "posts": {
-    "truth:117549324440914814": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43250",
-      "source_text": "<p>Congressman Roger Williams is a Tremendous Champion for the incredible people of Texas' 25th Congressional District!<br /> <br />As a very successful Businessman, and Chairman of the House Small Business Committee, Roger knows the America First Policies required to Grow our Economy, Create GREAT Jobs, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., and Unleash American Energy DOMINANCE. Roger is also fighting tirelessly to Keep our now very Secure Border, SECURE, Ensure LAW AND ORDER, Strengthen our Incredible Military/Veterans, and Defend our always under siege Second Amendment.<br /> <br />Roger Williams has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR ROGER — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/texas/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/texas/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Mon, 02 Nov 2026 22:59:06 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T02:30:37.046822Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43250",
-      "first_seen": "2026-11-03T00:55:41.047732Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Roger Williams is a Tremendous Champion for the incredible people of Texas' 25th Congressional District!\n \nAs a very successful Businessma",
-      "truth_social_id": "117549324440914814",
-      "source_fingerprint": "fp:Congressman Roger Williams is a Tremendous Champion for the incredible people of Texas' 25th Congressional District!\n \nAs a very successful Businessma",
-      "media_identity": "attachment:117549324440914814:",
-      "translation": "下院議員ロジャー・ウィリアムズはテキサス州第25選挙区の素晴らしい人々のための素晴らしいチャンピオンである!\n\n非常に成功したビジネスマンであり、下院中小企業委員会の委員長として、ロジャーはアメリカ・ファースト政策によって経済を成長させ、素晴らしい雇用を創出し、税金と規制を削減し、メイド・イン・ザ・USAを推進し、アメリカのエネルギー支配力を解放することの必要性を知っている。ロジャーはまた、現在非常に安全になった国境を安全に保ち、法と秩序を確保し、素晴らしい軍隊と退役軍人を強化し、常に攻撃を受けている修正第2条を守るために不疲労で戦っている。\n\nロジャー・ウィリアムズは再選に向けて私の完全かつ全面的な支持を得ている。ロジャーに投票するために投票に行け――彼は決してあなたを失望させない!ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/texas/"
-    },
     "truth:117549325547300107": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -18463,6 +18445,56 @@
       "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117776350976512937\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19209/7d743",
       "truth_social_id": "117776436242262379",
       "translation": ""
+    },
+    "truth:117776407512352810": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43943",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4\">View video</a></p>",
+      "published": "Sun, 13 Dec 2026 01:29:18 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-13T01:46:12.872746Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43943",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4",
+      "media_identity": "attachment:117776407512352810:397e14815eec830d-5c92fc14a8af.mp4",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4",
+      "truth_social_id": "117776407512352810",
+      "translation": "",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
+      "expected_embed": "video",
+      "expected_images": 0,
+      "root_rkey": "3n4jbhe2pukwq",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-13T01:36:23.288867Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.video",
+          "video": {
+            "$type": "blob",
+            "ref": {
+              "$link": "bafkreihhcnab7wigjx3m27n4mqtkwvybyzhov6v5c6qve2jzeaysur7cwa"
+            },
+            "mimeType": "video/mp4",
+            "size": 11957432
+          },
+          "alt": "",
+          "aspectRatio": {
+            "width": 1262,
+            "height": 706
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
+          "rkey": "3n4jbhe2pukwq"
+        }
+      ]
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -42604,125 +42636,6 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
-    },
-    "truth:117776407512352810": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43943",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4\">View video</a></p>",
-      "published": "Sun, 13 Dec 2026 01:29:18 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-13T01:36:30.672137Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43943",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4",
-      "media_identity": "attachment:117776407512352810:397e14815eec830d-5c92fc14a8af.mp4",
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19208/browser-safe.mp4",
-      "truth_social_id": "117776407512352810",
-      "translation": "",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
-          "cid": "bafyreibyyorffyr4xt3aps6wveysh5pk6rnrsn5mdzj5uourl3udqhilp4"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
-          "cid": "bafyreibyyorffyr4xt3aps6wveysh5pk6rnrsn5mdzj5uourl3udqhilp4"
-        },
-        "next_index": 1,
-        "last_rkey": "3n4jbhe2pukwq",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-13T01:36:23.288867Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.video",
-            "video": {
-              "$type": "blob",
-              "ref": {
-                "$link": "bafkreihhcnab7wigjx3m27n4mqtkwvybyzhov6v5c6qve2jzeaysur7cwa"
-              },
-              "mimeType": "video/mp4",
-              "size": 11957432
-            },
-            "alt": "",
-            "aspectRatio": {
-              "width": 1262,
-              "height": 706
-            }
-          }
-        },
-        "root_rkey": "3n4jbhe2pukwq",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-13T01:36:23.288867Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.video",
-            "video": {
-              "$type": "blob",
-              "ref": {
-                "$link": "bafkreihhcnab7wigjx3m27n4mqtkwvybyzhov6v5c6qve2jzeaysur7cwa"
-              },
-              "mimeType": "video/mp4",
-              "size": 11957432
-            },
-            "alt": "",
-            "aspectRatio": {
-              "width": 1262,
-              "height": 706
-            }
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
-            "rkey": "3n4jbhe2pukwq"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
-      "expected_embed": "video",
-      "expected_images": 0,
-      "root_rkey": "3n4jbhe2pukwq",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "",
-        "createdAt": "2026-12-13T01:36:23.288867Z",
-        "langs": [
-          "ja"
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.video",
-          "video": {
-            "$type": "blob",
-            "ref": {
-              "$link": "bafkreihhcnab7wigjx3m27n4mqtkwvybyzhov6v5c6qve2jzeaysur7cwa"
-            },
-            "mimeType": "video/mp4",
-            "size": 11957432
-          },
-          "alt": "",
-          "aspectRatio": {
-            "width": 1262,
-            "height": 706
-          }
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jbhe2pukwq",
-          "rkey": "3n4jbhe2pukwq"
-        }
-      ],
-      "failure_stage": "VERIFY",
-      "next_retry_at": "2026-12-13T01:41:30.672151Z"
     }
   }
 }
