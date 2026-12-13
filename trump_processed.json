@@ -42504,6 +42504,147 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
+    },
+    "truth:117776335454813809": {
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43941",
+      "source_text": "<p>Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really what people want? Jesse Jackson was a friend of mine, he didn’t like Obama, and Obama didn’t like him. Now Obama wants to take off the name, “Andrew Jackson,” one of the most cherished of American Icons, and put Jesse’s name up. I think we can do much better for Jesse than this. If Jesse were here, he wouldn’t want it, and neither should Obama! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19204/1160eb6cca077cad-be3229348551.png\">View image</a></p>",
+      "published": "Sun, 13 Dec 2026 01:10:59 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-13T01:16:34.455259Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43941",
+      "source_fingerprint": "fp:Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really ",
+      "media_identity": "attachment:117776335454813809:1160eb6cca077cad.png",
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "fingerprint": "fp:Andrew Jackson was a Great General (The Battle of New Orleans, and other Big Wins!), and a very good, and highly patriotic, President. Is this really ",
+      "truth_social_id": "117776335454813809",
+      "translation": "アンドリュー・ジャクソンは偉大な将軍（ニューオーリンズの戦い、その他にも大勝利の数々！）であり、非常に優秀で、極めて愛国的な大統領だった。人々が本当に望んでいるのはこれなのか？ ジェシー・ジャクソンは私の友人だった。彼はオバマが好きではなかったし、オバマも彼が好きではなかった。今、オバマはアメリカで最も大切にされている象徴の一つである「アンドリュー・ジャクソン」の名を外し、ジェシーの名を掲げたがっている。ジェシーのためなら、これよりも遥かに良いことができるはずだ。もしジェシーがここにいたら、こんなことは望まないだろうし、オバマも望むべきではない！ ドナルド・J・トランプ大統領",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jaglicnsmq",
+          "cid": "bafyreiatx4nb7ona675oxkgfyeyzfxqqhv6wl5p7oaqsqfwpmjptro4xqq"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jaglicnsmq",
+          "cid": "bafyreiatx4nb7ona675oxkgfyeyzfxqqhv6wl5p7oaqsqfwpmjptro4xqq"
+        },
+        "next_index": 1,
+        "last_rkey": "3n4jaglicnsmq",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "アンドリュー・ジャクソンは偉大な将軍（ニューオーリンズの戦い、その他にも大勝利の数々！）であり、非常に優秀で、極めて愛国的な大統領だった。人々が本当に望んでいるのはこれなのか？ ジェシー・ジャクソンは私の友人だった。彼はオバマが好きではなかったし、オバマも彼が好きではなかった。今、オバマはアメリカで最も大切にされている象徴の一つである「アンドリュー・ジャクソン」の名を外し、ジェシーの名を掲げたがっている。ジェシーのためなら、これよりも遥かに良いことができるはずだ。もしジェシーがここにいたら、こんなことは望まないだろうし、オバマも望むべきではない！ ドナルド・J・トランプ大統領",
+          "createdAt": "2026-12-13T01:16:27.680051Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiemc6vfjpzjvxua62yfmdqrb5fgt3rfg3qque3457mthhdgh2pg54"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 255191
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 888,
+                  "height": 1070
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n4jaglicnsmq",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "アンドリュー・ジャクソンは偉大な将軍（ニューオーリンズの戦い、その他にも大勝利の数々！）であり、非常に優秀で、極めて愛国的な大統領だった。人々が本当に望んでいるのはこれなのか？ ジェシー・ジャクソンは私の友人だった。彼はオバマが好きではなかったし、オバマも彼が好きではなかった。今、オバマはアメリカで最も大切にされている象徴の一つである「アンドリュー・ジャクソン」の名を外し、ジェシーの名を掲げたがっている。ジェシーのためなら、これよりも遥かに良いことができるはずだ。もしジェシーがここにいたら、こんなことは望まないだろうし、オバマも望むべきではない！ ドナルド・J・トランプ大統領",
+          "createdAt": "2026-12-13T01:16:27.680051Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiemc6vfjpzjvxua62yfmdqrb5fgt3rfg3qque3457mthhdgh2pg54"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 255191
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 888,
+                  "height": 1070
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jaglicnsmq",
+            "rkey": "3n4jaglicnsmq"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jaglicnsmq",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n4jaglicnsmq",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "アンドリュー・ジャクソンは偉大な将軍（ニューオーリンズの戦い、その他にも大勝利の数々！）であり、非常に優秀で、極めて愛国的な大統領だった。人々が本当に望んでいるのはこれなのか？ ジェシー・ジャクソンは私の友人だった。彼はオバマが好きではなかったし、オバマも彼が好きではなかった。今、オバマはアメリカで最も大切にされている象徴の一つである「アンドリュー・ジャクソン」の名を外し、ジェシーの名を掲げたがっている。ジェシーのためなら、これよりも遥かに良いことができるはずだ。もしジェシーがここにいたら、こんなことは望まないだろうし、オバマも望むべきではない！ ドナルド・J・トランプ大統領",
+        "createdAt": "2026-12-13T01:16:27.680051Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiemc6vfjpzjvxua62yfmdqrb5fgt3rfg3qque3457mthhdgh2pg54"
+                },
+                "mimeType": "image/jpeg",
+                "size": 255191
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 888,
+                "height": 1070
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4jaglicnsmq",
+          "rkey": "3n4jaglicnsmq"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-13T01:21:34.455274Z"
+    },
+    "truth:117776350976512937": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43942",
+      "source_text": "<p>Columns being delivered and assembled at what will be the Greatest, Safest, and Most Spectacular Ballroom anywhere in the World. The White House is beaming again! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19205/8e2a7c7d03f0238c-386ce41bf974.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19206/9b6eebe999050194-b9d89763cca6.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19207/3106dace8bab2a98-8dbd2fb56f56.jpg\">View image</a></p>",
+      "published": "Sun, 13 Dec 2026 01:14:56 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-13T01:16:06.443691Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43942"
     }
   }
 }
