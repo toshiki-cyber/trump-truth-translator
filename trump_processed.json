@@ -42844,6 +42844,23 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
+    },
+    "truth:117784359295187234": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43952",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19216/7e6a7124997aeb98-ca8451392787.jpg\">View image</a></p>",
+      "published": "Mon, 14 Dec 2026 11:11:33 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-14T11:15:52.342774Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43952",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19216/7e6a7124997aeb98-ca8451392787.jpg",
+      "media_identity": "attachment:117784359295187234:7e6a7124997aeb98.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/784/358/894/647/026/small/7e6a7124997aeb98.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19216/7e6a7124997aeb98-ca8451392787.jpg",
+      "truth_social_id": "117784359295187234",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-14T11:20:52.342790Z"
     }
   }
 }
