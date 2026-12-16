@@ -42859,6 +42859,43 @@
       "truth_social_id": "117797307534487678",
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2026-12-16T18:10:41.369682Z"
+    },
+    "truth:117797308751935436": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43957",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19220/8d19ac1de5c38033-90a58dbaf919.jpg\">View image</a></p>",
+      "published": "Wed, 16 Dec 2026 18:04:46 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-16T18:10:38.952496Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43957",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19220/8d19ac1de5c38033-90a58dbaf919.jpg",
+      "media_identity": "attachment:117797308751935436:8d19ac1de5c38033.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/797/308/535/078/263/small/8d19ac1de5c38033.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19220/8d19ac1de5c38033-90a58dbaf919.jpg",
+      "truth_social_id": "117797308751935436",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-16T18:15:38.952513Z"
+    },
+    "truth:117797312846883303": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43956",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19219/a2d77d2834738177-b367e81cfcbf.jpg\">View image</a></p>",
+      "published": "Wed, 16 Dec 2026 18:05:48 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-16T18:10:37.722378Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43956"
+    },
+    "truth:117797313372128770": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43955",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19218/766ee5cac76716ce-b997eeb9e7b8.jpg\">View image</a></p>",
+      "published": "Wed, 16 Dec 2026 18:05:56 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-16T18:10:37.722254Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43955"
     }
   }
 }
