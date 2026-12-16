@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117323148147220269",
-    "https://www.trumpstruth.org/statuses/41855",
-    "fp:The story that the White House, or me, want to affix my name to Ford’s Theatre, in Washington, D.C., where Abraham Lincoln was assassinated, is a ridi",
     "truth:117323155721195611",
     "https://www.trumpstruth.org/statuses/41854",
     "truth:117323511508375196",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43959",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
     "truth:117798242471807596",
-    "https://www.trumpstruth.org/statuses/43960"
+    "https://www.trumpstruth.org/statuses/43960",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4",
+    "truth:117798605415313916",
+    "https://www.trumpstruth.org/statuses/43962"
   ],
   "posts": {
-    "truth:117549368437362020": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43220",
-      "source_text": "<p>Congressman Lance Gooden is an America First Patriot, who is doing a fantastic job representing Texas' 5th Congressional District!<br /> <br />A MAGA Warrior, who has been with us from the very beginning, Lance is working hard to Grow our Economy, Cut Taxes and Regulations, Advance American Energy DOMINANCE, Promote MADE IN THE U.S.A., Keep our now very Secure Border, SECURE, Support our Military/Veterans, and Protect our always under siege Second Amendment.<br /> <br />Lance Gooden has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR LANCE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/texas/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/texas/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Mon, 02 Nov 2026 23:10:17 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T04:10:41.526011Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43220",
-      "first_seen": "2026-11-03T00:55:49.432670Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Lance Gooden is an America First Patriot, who is doing a fantastic job representing Texas' 5th Congressional District!\n \nA MAGA Warrior, w",
-      "truth_social_id": "117549368437362020",
-      "source_fingerprint": "fp:Congressman Lance Gooden is an America First Patriot, who is doing a fantastic job representing Texas' 5th Congressional District!\n \nA MAGA Warrior, w",
-      "media_identity": "attachment:117549368437362020:",
-      "translation": "ランス・グーデン下院議員はアメリカ・ファースト派の愛国者であり、テキサス州第5区民を素晴らしく代表する仕事をしている！\n\n最初からずっと我々と共にいるMAGA戦士であるランスは、経済成長、増税廃止・規制撤廃、アメリカンエネルギー優位性の確立、アメリカ製推進、現在非常に厳格な国境の維持、軍部・退役軍人の支援、そして常に標的にされている第2修正条項の保護のため懸命に取り組んでいる。\n\nランス・グーデンは再選に向けて私の完全で全面的な支持を得ている。投票に行ってランスに投票してくれ──彼は決してお前たちを失望させないだろう！大統領 ドナルド・J・トランプ\nhttps://swampthevoteusa.com/texas/"
-    },
     "truth:117549383558032243": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -18903,6 +18885,22 @@
           "rkey": "3n4sxqqjzuktf"
         }
       ]
+    },
+    "truth:117798605415313916": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43962",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4\">View video</a></p>",
+      "published": "Wed, 16 Dec 2026 23:34:31 +0000",
+      "updated_at": "2026-12-16T23:46:26.919655Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43962",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4",
+      "media_identity": "attachment:117798605415313916:426d5d8e3a559441-b6374b66edc6.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4",
+      "truth_social_id": "117798605415313916",
+      "failure_reason": null,
+      "retry_count": 0,
+      "translation": ""
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43044,22 +43042,6 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
-    },
-    "truth:117798605415313916": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43962",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/798/604/836/489/891/original/426d5d8e3a559441.mp4\">View video</a></p>",
-      "published": "Wed, 16 Dec 2026 23:34:31 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-16T23:40:40.242683Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43962",
-      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/798/604/836/489/891/original/426d5d8e3a559441.mp4",
-      "media_identity": "attachment:117798605415313916:426d5d8e3a559441.mp4",
-      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/798/604/836/489/891/original/426d5d8e3a559441.mp4",
-      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/798/604/836/489/891/original/426d5d8e3a559441.mp4",
-      "truth_social_id": "117798605415313916",
-      "next_retry_at": "2026-12-16T23:45:40.242701Z"
     },
     "truth:117798612861816816": {
       "post_status": "DISCOVERED",
