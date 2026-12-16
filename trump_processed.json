@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117322092055919832",
-    "https://www.trumpstruth.org/statuses/41853",
-    "fp:BIG DAY FOR BOEING AND AMERICAN MANUFACTURING! Today, Türkiye and Bangladesh announced purchases totaling 111 Boeing Airplanes—with options for 50 mor",
     "truth:117323148147220269",
     "https://www.trumpstruth.org/statuses/41855",
     "fp:The story that the White House, or me, want to affix my name to Ford’s Theatre, in Washington, D.C., where Abraham Lincoln was assassinated, is a ridi",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43958",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19222/fa12a05a68ae7055-30f0031c7b08.mp4",
     "truth:117797459354516285",
-    "https://www.trumpstruth.org/statuses/43959"
+    "https://www.trumpstruth.org/statuses/43959",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
+    "truth:117798242471807596",
+    "https://www.trumpstruth.org/statuses/43960"
   ],
   "posts": {
-    "truth:117549367431386833": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43221",
-      "source_text": "<p>Congressman Jake Ellzey is an America First Patriot who is doing an incredible job representing Texas' 6th Congressional District!<br /> <br />A former Navy fighter pilot and Combat Veteran, Jake knows the Wisdom and Courage required to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, he is working hard to Keep our now very Secure Border, SECURE, Stop Migrant Crime, Cut Taxes and Regulations, Unleash American Energy DOMINANCE, Promote MADE IN THE U.S.A., Grow our Economy, and Protect our always under siege Second Amendment.<br /> <br />Jake Ellzey has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JAKE — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/texas/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/texas/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Mon, 02 Nov 2026 23:10:02 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T04:05:39.501509Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43221",
-      "first_seen": "2026-11-03T00:55:48.893067Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Jake Ellzey is an America First Patriot who is doing an incredible job representing Texas' 6th Congressional District!\n \nA former Navy fig",
-      "truth_social_id": "117549367431386833",
-      "source_fingerprint": "fp:Congressman Jake Ellzey is an America First Patriot who is doing an incredible job representing Texas' 6th Congressional District!\n \nA former Navy fig",
-      "media_identity": "attachment:117549367431386833:",
-      "translation": "下院議員ジェイク・エルジーはアメリカ・ファースト愛国者であり、テキサス州第6選挙区を代表して素晴らしい仕事をしている。\n\n元海軍戦闘機パイロット、戦闘退役軍人であるジェイクは、我が国を防衛し、勇敢な軍人と退役軍人を支持し、「力による平和」を確保するために必要な知恵と勇気を知っている。議会では、今や極めて安全になった我が国の国境をセキュアに保ち、不法移民犯罪を止め、税制と規制を削減し、アメリカンエネルギーの優位性を解き放ち、アメリカ製を推進し、経済を成長させ、常に攻撃にさらされている修正第2条を守るために懸命に取り組んでいる。\n\nジェイク・エルジーは再選に対して、私の完全かつ絶対的な支持を得ている。ジェイクのために投票に行け——彼はお前たちを決して失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/texas/"
-    },
     "truth:117549368437362020": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -18865,6 +18847,60 @@
         {
           "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4smmmomh2ik",
           "rkey": "3n4smmmomh2ik"
+        }
+      ]
+    },
+    "truth:117798242471807596": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43960",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg\">View image</a></p>",
+      "published": "Wed, 16 Dec 2026 22:02:13 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-16T22:25:37.647943Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43960",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
+      "media_identity": "attachment:117798242471807596:830d6ffc035bf31e.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
+      "truth_social_id": "117798242471807596",
+      "translation": "",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n4sxqqjzuktf",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-16T22:15:39.135715Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreicqpllbbkkriw2henhgkuefhccs6cvm4rutize4iea6glvuruigo4"
+                },
+                "mimeType": "image/jpeg",
+                "size": 343883
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1260,
+                "height": 815
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
+          "rkey": "3n4sxqqjzuktf"
         }
       ]
     },
@@ -43008,137 +43044,6 @@
       "published": "Sat, 12 Dec 2026 15:31:28 +0000",
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
-    },
-    "truth:117798242471807596": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43960",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg\">View image</a></p>",
-      "published": "Wed, 16 Dec 2026 22:02:13 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-16T22:15:45.986660Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43960",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
-      "media_identity": "attachment:117798242471807596:830d6ffc035bf31e.jpg",
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19223/830d6ffc035bf31e-b8190d75695b.jpg",
-      "truth_social_id": "117798242471807596",
-      "failure_stage": "VERIFY",
-      "translation": "",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
-          "cid": "bafyreiber7xsoq3u6t6o2cnrkqik4sxcrtp5uyddw4aut7hawvwapepxwe"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
-          "cid": "bafyreiber7xsoq3u6t6o2cnrkqik4sxcrtp5uyddw4aut7hawvwapepxwe"
-        },
-        "next_index": 1,
-        "last_rkey": "3n4sxqqjzuktf",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-16T22:15:39.135715Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreicqpllbbkkriw2henhgkuefhccs6cvm4rutize4iea6glvuruigo4"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 343883
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1260,
-                  "height": 815
-                }
-              }
-            ]
-          }
-        },
-        "root_rkey": "3n4sxqqjzuktf",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-16T22:15:39.135715Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreicqpllbbkkriw2henhgkuefhccs6cvm4rutize4iea6glvuruigo4"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 343883
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1260,
-                  "height": 815
-                }
-              }
-            ]
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
-            "rkey": "3n4sxqqjzuktf"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
-      "expected_embed": "images",
-      "expected_images": 1,
-      "root_rkey": "3n4sxqqjzuktf",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "",
-        "createdAt": "2026-12-16T22:15:39.135715Z",
-        "langs": [
-          "ja"
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.images",
-          "images": [
-            {
-              "image": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreicqpllbbkkriw2henhgkuefhccs6cvm4rutize4iea6glvuruigo4"
-                },
-                "mimeType": "image/jpeg",
-                "size": 343883
-              },
-              "alt": "",
-              "aspectRatio": {
-                "width": 1260,
-                "height": 815
-              }
-            }
-          ]
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n4sxqqjzuktf",
-          "rkey": "3n4sxqqjzuktf"
-        }
-      ],
-      "next_retry_at": "2026-12-16T22:20:45.986673Z"
     }
   }
 }
