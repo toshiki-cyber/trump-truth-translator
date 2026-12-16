@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117323155721195611",
-    "https://www.trumpstruth.org/statuses/41854",
-    "truth:117323511508375196",
     "https://www.trumpstruth.org/statuses/41856",
     "truth:117325694783376982",
     "https://www.trumpstruth.org/statuses/41857",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43960",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4",
     "truth:117798605415313916",
-    "https://www.trumpstruth.org/statuses/43962"
+    "https://www.trumpstruth.org/statuses/43962",
+    "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19224/ea104",
+    "truth:117798612861816816",
+    "https://www.trumpstruth.org/statuses/43961"
   ],
   "posts": {
-    "truth:117549383558032243": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43235",
-      "source_text": "<p>Congressman Pat Fallon is a fantastic Representative for the wonderful People of Texas' 4th Congressional District!<br /> <br />An Air Force Veteran, successful Businessman, former National Championship Winning Notre Dame football player under the LEGENDARY Coach Lou Holtz, and now, as Congressman, Pat has a Proven Record of Success — He is a WARRIOR! In Congress, Pat is fighting hard to Grow the Economy, Cut Taxes and Regulations, Promote MADE IN THE U.S.A., Champion American Energy DOMINANCE, Keep our now very Secure Border, SECURE, Strengthen our Military/Veterans, Ensure LAW AND ORDER, Advance Election Integrity, and Protect our always under siege Second Amendment.<br /> <br />Pat Fallon has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR PAT — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/texas/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/texas/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Mon, 02 Nov 2026 23:14:08 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T04:15:41.524210Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43235",
-      "first_seen": "2026-11-03T00:55:50.223464Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Pat Fallon is a fantastic Representative for the wonderful People of Texas' 4th Congressional District!\n \nAn Air Force Veteran, successful",
-      "truth_social_id": "117549383558032243",
-      "source_fingerprint": "fp:Congressman Pat Fallon is a fantastic Representative for the wonderful People of Texas' 4th Congressional District!\n \nAn Air Force Veteran, successful",
-      "media_identity": "attachment:117549383558032243:",
-      "translation": "テキサス州第4選挙区の素晴らしい人々のための素晴らしい下院議員であるパット・ファロン下院議員！\n\n空軍退役軍人であり、成功したビジネスマンであり、伝説的なルー・ホルツコーチの下でノートルダム大学のナショナルチャンピオンシップを獲得したフットボール選手であり、そして現在は下院議員として、パットは実績のある成功の記録を持っている — 彼はウォーリアーだ！議会でパットは経済成長のために、減税と規制緩和のために、メイド・イン・ザ・USA推進のために、アメリカンエネルギーの支配を推し進めるために、今や極めて安全になった国境を安全に保つために、軍隊と退役軍人を強化するために、法と秩序を確保するために、選挙の完全性を推し進めるために、そして常に攻撃にさらされている修正第2条を守るために懸命に戦っている。\n\nパット・ファロンは再選に向けて私の完全かつ全面的な支持を得ている。パットに投票するために投票所へ行こう — 彼はあなたを決して失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/texas/"
-    },
     "truth:117549384265482007": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -18901,6 +18883,22 @@
       "failure_reason": null,
       "retry_count": 0,
       "translation": ""
+    },
+    "truth:117798612861816816": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43961",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19224/ea104038c8ed6e2a-77c3c327ce7a.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43962\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19225/426d5d8e3a559441-b6374b66edc6.mp4\">View video</a></p></blockquote>",
+      "published": "Wed, 16 Dec 2026 23:36:25 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-16T23:50:44.440960Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43961",
+      "source_fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19224/ea104",
+      "media_identity": "attachment:117798612861816816:ea104038c8ed6e2a.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19224/ea104",
+      "truth_social_id": "117798612861816816",
+      "translation": "https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916\nhttps://www.trumpstruth.org/statuses/43962"
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43043,15 +43041,25 @@
       "retry_count": 0,
       "updated_at": "2026-12-12T15:36:07.186999Z"
     },
-    "truth:117798612861816816": {
+    "truth:117798650705900310": {
       "post_status": "DISCOVERED",
       "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43961",
-      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798605415313916</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19224/ea104038c8ed6e2a-77c3c327ce7a.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43962\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/798/604/836/489/891/original/426d5d8e3a559441.mp4\">View video</a></p></blockquote>",
-      "published": "Wed, 16 Dec 2026 23:36:25 +0000",
+      "status_url": "https://www.trumpstruth.org/statuses/43963",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19226/364d9f58f14fc472-c3285a060d35.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19227/8d44bb356cf175aa-8060c37d3134.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19228/b25cd80d7bfa5e79-8721dc0d87dc.jpg\">View image</a></p>",
+      "published": "Wed, 16 Dec 2026 23:46:02 +0000",
       "retry_count": 0,
-      "updated_at": "2026-12-16T23:40:39.202940Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43961"
+      "updated_at": "2026-12-16T23:50:42.135282Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43963"
+    },
+    "truth:117798654165952652": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43964",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310</span>Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year.</p><p>Thank you to President Putin and President Zelenskyy for working with us to make this possible, and to Steve Witkoff and Jared Kushner, who were there today on my behalf to witness these emotional reunions.</p><p>There is no greater Christmas gift than bringing a loved one home. We will continue working tirelessly to bring more people home, stop the killing, and achieve a lasting PEACE! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19229/1078585c69d0892b-d4d936652b6d.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19230/a131cbb38cd240df-347a1bc44290.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19231/a8a96a9cb3e7b019-6a62f9f14fa5.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19232/f376047c3a438734-9220bc84fa22.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43963\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19226/364d9f58f14fc472-c3285a060d35.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19227/8d44bb356cf175aa-8060c37d3134.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19228/b25cd80d7bfa5e79-8721dc0d87dc.jpg\">View image</a></p></blockquote>",
+      "published": "Wed, 16 Dec 2026 23:46:55 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-16T23:50:42.135149Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43964"
     }
   }
 }
