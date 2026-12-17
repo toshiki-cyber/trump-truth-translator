@@ -43043,14 +43043,14 @@
       "status_url": "https://www.trumpstruth.org/statuses/43965",
       "source_text": "<p>The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in September, has been a resounding success. Working in conjunction with my Super Intelligence Force (SIF), Anthropic, Google, Meta, NVIDIA, OpenAI, and SpaceXSI, have been quickly and efficiently delivering on their Commitments to protect the interests, and improve the lives, of all Americans. This very critical coordination among the Super Intelligence Force and the Super Intelligence Companies, as well as with Consumers, Public Interest Groups, Critical Infrastructure Providers, and Religious Organizations, is ensuring that America continues to lead the World in Super Intelligence, which many say is bigger than the Industrial Revolution, and the Internet, while also ensuring that we are keeping the American People SAFE. Many others, including Great Companies and powerful Countries, have expressed a strong interest in also signing the Historic White House Accord and being a part of my Administration’s, and our Country’s, leadership in SI. After careful consideration, I am proud to announce that I have agreed to allow two great American Technology Companies, Amazon and Microsoft, to also sign the White House Accord and make the same Commitments to the American People that the other Signatories made with me at the White House. Together, we will take our Country to new highs. Thank you for your attention to this matter! President DONALD J. TRUMP</p>",
       "published": "Wed, 16 Dec 2026 23:49:13 +0000",
-      "retry_count": 3,
-      "updated_at": "2026-12-17T00:30:46.751415Z",
+      "retry_count": 4,
+      "updated_at": "2026-12-17T00:55:40.435710Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43965",
       "first_seen": "2026-12-17T00:05:46.847253Z",
-      "no_media_confirmations": 1,
-      "failure_reason": "Truth Social API取得失敗: 429 Client Error: Too Many Requests for url: https://truthsocial.com/api/v1/statuses/117798663181191821",
+      "no_media_confirmations": 2,
+      "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:The Historic White House Accord on Super Intelligence, which was signed by me and the leaders of the World’s most important Technology Companies in Se",
-      "next_retry_at": "2026-12-17T00:50:46.751434Z",
+      "next_retry_at": "2026-12-17T01:35:40.435729Z",
       "truth_social_id": "117798663181191821"
     }
   }
