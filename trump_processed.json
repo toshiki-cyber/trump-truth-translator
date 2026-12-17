@@ -43140,14 +43140,14 @@
       "status_url": "https://www.trumpstruth.org/statuses/43977",
       "source_text": "<p>The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow highly political State and local prosecutors, DAs, and even other unnamed “State and local officials,” to prosecute Federal Officials (including Senators and Congressmen!) simply for doing their jobs, and thus ruining their lives. That is a complete and total violation of the Constitution, including the Supremacy Clause, Due Process, and Separation of Powers. This Bill, as written, is an unconstitutional disaster, and I could not approve it, because it is my solemn duty to “preserve, protect, and defend the Constitution of the United States,” as I have truthfully and accurately stated in my Oath of Office during both of my Inaugurations. Why should Federal Officials and Officers allow themselves to be the subject of weaponized, unconstitutional, and political Witch Hunts, prosecutions, and ridicule from State and local prosecutors and politicians, which has never been allowed in the History of our Country before, and certainly should not be allowed now. As I have stated on numerous occasions and, despite the fact that millions of pages of documents have already been released by the Department of Justice during my Administration (but not by the Biden Administration), and are on full view, I would have no problem signing a Constitutional, appropriate, and proper Bill. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
       "published": "Thu, 17 Dec 2026 15:03:43 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-17T15:15:36.990616Z",
+      "retry_count": 3,
+      "updated_at": "2026-12-17T15:25:45.981890Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/43977",
       "first_seen": "2026-12-17T15:05:46.578043Z",
       "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "failure_reason": "Truth Social API取得失敗: 429 Client Error: Too Many Requests for url: https://truthsocial.com/api/v1/statuses/117802259126737635",
       "fingerprint": "fp:The Epstein Bill, which I had to veto in order to protect our system of Government and Justice, is patently UNCONSTITUTIONAL. The Bill would allow hig",
-      "next_retry_at": "2026-12-17T15:25:36.990633Z",
+      "next_retry_at": "2026-12-17T15:45:45.981917Z",
       "truth_social_id": "117802259126737635"
     }
   }
