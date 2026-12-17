@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117326000312372207",
-    "https://www.trumpstruth.org/statuses/41864",
-    "fp:I met President Xi at the plane (Airport!) yesterday and he looks strong, vibrant, and fit - Better than ever. Madam Xi, of course, BEAUTIFUL! Preside",
     "truth:117326000129865390",
     "https://www.trumpstruth.org/statuses/41865",
     "fp:Midterm Fact Check: Don’t believe the economic doomers: \nhttps://www.foxnews.com/video/6405515361112",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43966",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801589170955206\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19235/98343",
     "truth:117801590145855627",
-    "https://www.trumpstruth.org/statuses/43968"
+    "https://www.trumpstruth.org/statuses/43968",
+    "fp:RT \nhttps://truthsocial.com/@repjasonsmith\nWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.\nJoe Biden not onl",
+    "truth:117786088826220597",
+    "https://www.trumpstruth.org/statuses/43972"
   ],
   "posts": {
-    "truth:117549825907423870": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43278",
-      "source_text": "<p>TO THE GREAT PEOPLE OF LOUISIANA, I will be doing a TeleRally, LIVE, at 8:15pm ET — Answer your phones, and ENJOY! President DONALD J. TRUMP<br /><a href=\"https://swampthevoteusa.com/states/louisiana/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">swampthevoteusa.com/states/lou</span><span class=\"invisible\">isiana/</span></a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18837/5662b6be67ccbee4-de42046a384d.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 01:06:37 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-03T05:05:45.890096Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43278",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF LOUISIANA, I will be doing a TeleRally, LIVE, at 8:15pm ET — Answer your phones, and ENJOY! President DONALD J. TRUMP\nhttps://s",
-      "media_identity": "attachment:117549825907423870:5662b6be67ccbee4.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF LOUISIANA, I will be doing a TeleRally, LIVE, at 8:15pm ET — Answer your phones, and ENJOY! President DONALD J. TRUMP\nhttps://s",
-      "truth_social_id": "117549825907423870",
-      "translation": "ルイジアナの皆さんへ、私は8時15分（東部時間）にテレラリーをライブで行う。電話に出て、楽しんでくれ！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/states/louisiana/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18837/5662b6be67ccbee4-de42046a384d.jpg"
-    },
     "truth:117550235500967429": {
       "post_status": "POSTED",
       "media_state": "INVALID",
@@ -18895,6 +18879,22 @@
       "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117801589170955206\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19235/98343",
       "truth_social_id": "117801590145855627",
       "translation": "https://truthsocial.com/users/realDonaldTrump/statuses/117801589170955206\nhttps://www.trumpstruth.org/statuses/43969"
+    },
+    "truth:117786088826220597": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/43972",
+      "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@repjasonsmith\" rel=\"nofollow\">@<span>repjasonsmith</span></a></span>When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.</p><p>Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.</p><p>Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years!</p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/43973\">Rep. Jason Smith</a></p><blockquote><p>When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.</p><p>Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.</p><p>Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years!</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19239/6f968c942da6407b-2cbab537380f.png\">View image</a></p></blockquote>",
+      "published": "Thu, 17 Dec 2026 12:27:25 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-17T12:47:00.792663Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43972",
+      "source_fingerprint": "fp:RT \nhttps://truthsocial.com/@repjasonsmith\nWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.\nJoe Biden not onl",
+      "media_identity": "attachment:117786088826220597:6f968c942da6407b.png",
+      "failure_reason": null,
+      "fingerprint": "fp:RT \nhttps://truthsocial.com/@repjasonsmith\nWhen President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.\nJoe Biden not onl",
+      "truth_social_id": "117786088826220597",
+      "translation": "2020年にトランプ大統領が退任した時、我々は50億ドルの農産物貿易黒字を記録していた。\nジョー・バイデンはその黒字を台無しにしただけでなく、我々を農産物貿易赤字へと引きずり込んだ。\n今、トランプ大統領が獲得した数々の貿易協定のおかげで、アメリカは再びトップに返り咲き、長年ぶりとなる貿易黒字を計上している！\nリポスト\nhttps://www.trumpstruth.org/statuses/43973\n2020年にトランプ大統領が退任した時、我々は50億ドルの農産物貿易黒字を記録していた。\nジョー・バイデンはその黒字を台無しにしただけでなく、我々を農産物貿易赤字へと引きずり込んだ。\n今、トランプ大統領が獲得した数々の貿易協定のおかげで、アメリカは再びトップに返り咲き、長年ぶりとなる貿易黒字を計上している！"
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43291,24 +43291,20 @@
       "next_retry_at": "2026-12-17T12:45:47.669410Z"
     },
     "truth:117786170888087860": {
-      "post_status": "DISCOVERED",
+      "post_status": "RETRY",
       "media_state": "PENDING",
       "status_url": "https://www.trumpstruth.org/statuses/43974",
       "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@markaalford\" rel=\"nofollow\">@<span>markaalford</span></a></span>🚨 19 STRAIGHT MONTHS of ZERO releases at our border!</p><p>Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY.</p><p>This is what happens when you enforce the law and put America FIRST.</p><p>Promises made. Promises KEPT! 🇺🇸</p><p><a href=\"https://www.dhs.gov/news/2026/12/14/trump-administration-delivers-19-straight-months-zero-releases-border\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">dhs.gov/news/2026/12/14/trump-</span><span class=\"invisible\">administration-delivers-19-straight-months-zero-releases-border</span></a></p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/43975\">U.S. Congressman Mark Alford (MO-04)</a></p><blockquote><p>🚨 19 STRAIGHT MONTHS of ZERO releases at our border!</p><p>Thanks to President Trump and Republicans, we’ve recorded the LOWEST number of nationwide border encounters to start a fiscal year in American HISTORY.</p><p>This is what happens when you enforce the law and put America FIRST.</p><p>Promises made. Promises KEPT! 🇺🇸</p><p><a href=\"https://www.dhs.gov/news/2026/12/14/trump-administration-delivers-19-straight-months-zero-releases-border\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">dhs.gov/news/2026/12/14/trump-</span><span class=\"invisible\">administration-delivers-19-straight-months-zero-releases-border</span></a></p></blockquote>",
       "published": "Thu, 17 Dec 2026 12:26:59 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-17T12:30:37.140129Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43974"
-    },
-    "truth:117786088826220597": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43972",
-      "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@repjasonsmith\" rel=\"nofollow\">@<span>repjasonsmith</span></a></span>When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.</p><p>Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.</p><p>Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years!</p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/43973\">Rep. Jason Smith</a></p><blockquote><p>When President Trump left office in 2020, we had a $5 BILLION agricultural trade surplus.</p><p>Joe Biden not only killed the surplus, but walked us into an agricultural trade deficit.</p><p>Now, thanks to the numerous trade deals President Trump has secured, America is BACK on top, posting our first trade surplus in years!</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19239/6f968c942da6407b-2cbab537380f.png\">View image</a></p></blockquote>",
-      "published": "Thu, 17 Dec 2026 12:27:25 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-17T12:30:37.139981Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43972"
+      "retry_count": 1,
+      "updated_at": "2026-12-17T12:45:37.999873Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43974",
+      "first_seen": "2026-12-17T12:45:37.999829Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:RT \nhttps://truthsocial.com/@markaalford\n🚨 19 STRAIGHT MONTHS of ZERO releases at our border!\nThanks to President Trump and Republicans, we’ve recorde",
+      "next_retry_at": "2026-12-17T12:50:37.999883Z",
+      "truth_social_id": "117786170888087860"
     }
   }
 }
