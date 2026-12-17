@@ -43040,14 +43040,22 @@
       "updated_at": "2026-12-12T15:36:07.186999Z"
     },
     "truth:117798654165952652": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
+      "post_status": "RETRY",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/43964",
       "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310</span>Today was a beautiful day for thousands of families in Ukraine and Russia. Over the past two days, 2,004 prisoners of war have been returned home as part of the largest prisoner exchange since this terrible War began, with another 1,400 to follow before the end of the year.</p><p>Thank you to President Putin and President Zelenskyy for working with us to make this possible, and to Steve Witkoff and Jared Kushner, who were there today on my behalf to witness these emotional reunions.</p><p>There is no greater Christmas gift than bringing a loved one home. We will continue working tirelessly to bring more people home, stop the killing, and achieve a lasting PEACE! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19229/1078585c69d0892b-d4d936652b6d.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19230/a131cbb38cd240df-347a1bc44290.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19231/a8a96a9cb3e7b019-6a62f9f14fa5.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19232/f376047c3a438734-9220bc84fa22.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43963\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19226/364d9f58f14fc472-c3285a060d35.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19227/8d44bb356cf175aa-8060c37d3134.jpg\">View image</a></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19228/b25cd80d7bfa5e79-8721dc0d87dc.jpg\">View image</a></p></blockquote>",
       "published": "Wed, 16 Dec 2026 23:46:55 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-16T23:50:42.135149Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43964"
+      "retry_count": 1,
+      "updated_at": "2026-12-17T00:01:00.064364Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/43964",
+      "source_fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310\nToday was a beautiful day for thousands of families in Ukraine and Russi",
+      "media_identity": "attachment:117798654165952652:1078585c69d0892b.jpg,a131cbb38cd240df.jpg,a8a96a9cb3e7b019.jpg,f376047c3a438734.jpg",
+      "failure_reason": "Bluesky投稿失敗: Bluesky投稿失敗 (HTTP 429): {\"error\":\"RateLimitExceeded\",\"message\":\"RateLimitExceeded\"}",
+      "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310\nToday was a beautiful day for thousands of families in Ukraine and Russi",
+      "truth_social_id": "117798654165952652",
+      "translation": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117798650705900310\n本日はウクライナとロシアの数千の家族にとって素晴らしい一日となった。この恐ろしい戦争が始まって以来最大規模の捕虜交換の一環として、過去2日間で2,004人の捕虜が帰国し、年末までにさらに1,400人がそれに続く予定である。\n\nプーチン大統領とゼレンスキー大統領が我々と協力してこれを実現させてくれたこと、そして本วัน、私の代理としてこの感動的な再会に立ち会うために現地に赴いたスティーヴ・ウィトコフとジャレッド・クシュナーに感謝する。\n\n愛する者を家に連れて帰ることに勝るクリスマスプレゼントはない。我々は、さらに多くの人々を家に連れ戻し、殺戮を止め、永続的な平和を達成するために、引き続き精力的に取り組み続ける！ ドナルド・J・トランプ大統領\n\nhttps://www.trumpstruth.org/statuses/43963",
+      "failure_stage": "POST",
+      "next_retry_at": "2026-12-17T00:06:00.064382Z"
     },
     "truth:117798663181191821": {
       "post_status": "DISCOVERED",
