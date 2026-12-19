@@ -43382,32 +43382,6 @@
       "failure_stage": "POST",
       "next_retry_at": "2026-12-18T18:35:40.999159Z"
     },
-    "url:https://www.trumpstruth.org/statuses/43995": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43995",
-      "source_text": "<p>The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law Enforcement Agencies against me and my followers, threats to our Elections, COVID coverups, and Waste, Fraud and Abuse in our Government. It recently located some documents that are extremely sensitive that must see the light of day. There is also an important request pending at the National Archives about Barack Hussein Obama's role in masterminding the Russiagate Hoax. My very able Legal Team led by Will Scharf will be working over the holidays to get these declassified and ready for release in the next few weeks. As a result, I have asked John Solomon and his team to stay on the job until January 28, 2027, to properly finish the job it started. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
-      "published": "Sat, 19 Dec 2026 20:54:33 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-19T20:55:56.345343Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43995",
-      "failure_reason": "Truth Social投稿IDを取得できず、メディア有無が不明",
-      "fingerprint": "fp:The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law En",
-      "next_retry_at": "2026-12-19T21:00:56.345363Z"
-    },
-    "url:https://www.trumpstruth.org/statuses/43994": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/43994",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/814/964/502/965/969/original/722c39c6a88e4056.jpg\">View image</a></p>",
-      "published": "Sat, 19 Dec 2026 20:54:57 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-19T20:55:56.456764Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43994",
-      "failure_reason": "Truth Social投稿IDを取得できず、メディア有無が不明",
-      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/814/964/502/965/969/original/722c39c6a88e4056.jpg",
-      "next_retry_at": "2026-12-19T21:00:56.456783Z"
-    },
     "truth:117814965293166289": {
       "post_status": "RETRY",
       "media_state": "READY",
@@ -43424,6 +43398,32 @@
       "truth_social_id": "117814965293166289",
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2026-12-19T21:00:57.223122Z"
+    },
+    "truth:117814963326399133": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43995",
+      "source_text": "<p>The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law Enforcement Agencies against me and my followers, threats to our Elections, COVID coverups, and Waste, Fraud and Abuse in our Government. It recently located some documents that are extremely sensitive that must see the light of day. There is also an important request pending at the National Archives about Barack Hussein Obama's role in masterminding the Russiagate Hoax. My very able Legal Team led by Will Scharf will be working over the holidays to get these declassified and ready for release in the next few weeks. As a result, I have asked John Solomon and his team to stay on the job until January 28, 2027, to properly finish the job it started. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
+      "published": "Sat, 19 Dec 2026 20:54:33 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-19T20:55:56.345343Z",
+      "feed_post_id": "url:https://www.trumpstruth.org/statuses/43995",
+      "failure_reason": "Truth Social投稿IDを取得できず、メディア有無が不明",
+      "fingerprint": "fp:The White House Government Transparency Task Force continues to uncover stunning evidence proving the illegal Weaponization of Intelligence and Law En",
+      "next_retry_at": "2026-12-19T21:00:56.345363Z"
+    },
+    "truth:117814964865531168": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/43994",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/814/964/502/965/969/original/722c39c6a88e4056.jpg\">View image</a></p>",
+      "published": "Sat, 19 Dec 2026 20:54:57 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-19T20:55:56.456764Z",
+      "feed_post_id": "url:https://www.trumpstruth.org/statuses/43994",
+      "failure_reason": "Truth Social投稿IDを取得できず、メディア有無が不明",
+      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/814/964/502/965/969/original/722c39c6a88e4056.jpg",
+      "next_retry_at": "2026-12-19T21:00:56.456783Z"
     }
   }
 }
