@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/41918",
-    "truth:117336883864922392",
-    "https://www.trumpstruth.org/statuses/41917",
     "fp:Animal welfare groups praise Trump administration for more moves to reduce animal testing: \nhttps://justthenews.com/government/federal-agencies/animal",
     "truth:117336955762275361",
     "https://www.trumpstruth.org/statuses/41924",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44004",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19257/a000a6c898706483-24a342a70d7e.png\nhttps://truth-archive.us-iad-1.linodeobjects.com/",
     "truth:117820022867641190",
-    "https://www.trumpstruth.org/statuses/44007"
+    "https://www.trumpstruth.org/statuses/44007",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png",
+    "truth:117820317471515039",
+    "https://www.trumpstruth.org/statuses/44009"
   ],
   "posts": {
-    "truth:117552745222382205": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43338",
-      "source_text": "<p>TO THE GREAT PEOPLE OF VIRGINIA, GET OUT AND VOTE FOR:<br /> <br />– Rob Wittman for U.S. Congress (VA-01)<br />– Jen Kiggans for U.S. Congress (VA-02)<br />– John McGuire for U.S. Congress (VA-05)<br />– Ben Cline for U.S. Congress (VA-06)<br />– Morgan Griffith for U.S. Congress (VA-09)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/virginia/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18854/9a980ecad95fab76-4ada1852496d.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:29:03 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-03T15:20:45.652054Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43338",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF VIRGINIA, GET OUT AND VOTE FOR:\n \n– Rob Wittman for U.S. Congress (VA-01)\n– Jen Kiggans for U.S. Congress (VA-02)\n– John McGuir",
-      "media_identity": "attachment:117552745222382205:9a980ecad95fab76.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF VIRGINIA, GET OUT AND VOTE FOR:\n \n– Rob Wittman for U.S. Congress (VA-01)\n– Jen Kiggans for U.S. Congress (VA-02)\n– John McGuir",
-      "truth_social_id": "117552745222382205",
-      "translation": "素晴らしきバージニア州の人々へ、投票に行ってください：\n\n– ロブ・ウィットマン（バージニア州第1区下院議員候補）\n– ジェン・キギャンス（バージニア州第2区下院議員候補）\n– ジョン・マグワイア（バージニア州第5区下院議員候補）\n– ベン・クライン（バージニア州第6区下院議員候補）\n– モーガン・グリフィス（バージニア州第9区下院議員候補）\n\nこれらの素晴らしい愛国者たちは、私の完全で絶対的な支持を得ている。彼らは決してお前たちを失望させないだろう！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/virginia/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18854/9a980ecad95fab76-4ada1852496d.jpg"
-    },
     "truth:117552746635506211": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -19256,6 +19240,22 @@
       "source_fingerprint": "fp:We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, i",
       "media_identity": "attachment:117818580397816732:",
       "translation": "我々は選挙不正および外国の選挙干渉に関する報告書を期限内に提出した。それは包括的かつ極めて正確であり、現時点では一時的に機密指定されているが、適切な時期に機密解除される予定である。国家情報長官のジェイ・クレイトン、およびこの重要な報告書に携わったすべての人々に感謝する。また、ホワイトハウス政府透明性タスクフォースにも感謝する。その調査結果が広範にわたるため、彼らの活動期間は延長されている。この件に対する関心に感謝する。\nドナルド・J・トランプ大統領"
+    },
+    "truth:117820317471515039": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44009",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png\">View image</a></p>",
+      "published": "Sun, 20 Dec 2026 19:36:11 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-20T19:40:42.081521Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44009",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png",
+      "media_identity": "attachment:117820317471515039:0128812545b56c63.png",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png",
+      "truth_social_id": "117820317471515039",
+      "translation": ""
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43664,16 +43664,6 @@
         }
       ],
       "next_retry_at": "2026-12-20T19:44:41.026683Z"
-    },
-    "truth:117820317471515039": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44009",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png\">View image</a></p>",
-      "published": "Sun, 20 Dec 2026 19:36:11 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-20T19:39:32.542100Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44009"
     }
   }
 }
