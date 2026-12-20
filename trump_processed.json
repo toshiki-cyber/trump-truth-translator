@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:FAKE NEWS SHOULD NOT BE ALLOWED IN THE WHITE HOUSE!!! IT HAS GONE ON FAR TOO LONG, AT A TREMENDOUS COST TO OUR COUNTRY. President DJT",
-    "truth:117337317276437965",
-    "https://www.trumpstruth.org/statuses/41926",
     "truth:117337552716803527",
     "https://www.trumpstruth.org/statuses/41937",
     "truth:117337562138904273",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44010",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19264/cdc4928c1f6988e9-1a5376df56fb.jpg",
     "truth:117820720338818314",
-    "https://www.trumpstruth.org/statuses/44011"
+    "https://www.trumpstruth.org/statuses/44011",
+    "fp:I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (",
+    "truth:117820717798806306",
+    "https://www.trumpstruth.org/statuses/44012"
   ],
   "posts": {
-    "truth:117552752333470129": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43334",
-      "source_text": "<p>TO THE GREAT PEOPLE OF SOUTH DAKOTA, GET OUT AND VOTE FOR:<br /> <br />– Mike Rounds for U.S. Senate<br />– Larry Rhoden for Governor<br />– Marty Jackley for U.S. Congress<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/south-dakota/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18850/10667254aa766832-9141b776b06b.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:30:51 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-03T15:40:47.315027Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43334",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF SOUTH DAKOTA, GET OUT AND VOTE FOR:\n \n– Mike Rounds for U.S. Senate\n– Larry Rhoden for Governor\n– Marty Jackley for U.S. Congre",
-      "media_identity": "attachment:117552752333470129:10667254aa766832.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF SOUTH DAKOTA, GET OUT AND VOTE FOR:\n \n– Mike Rounds for U.S. Senate\n– Larry Rhoden for Governor\n– Marty Jackley for U.S. Congre",
-      "truth_social_id": "117552752333470129",
-      "translation": "南ダコタ州の偉大な国民の皆さんへ、投票に行ってください：\n\n– マイク・ラウンズ（米国上院議員）\n– ラリー・ローデン（州知事）\n– マーティ・ジャックリー（米国下院議員）\n\nこれらの素晴らしい愛国者たちは、私の完全かつ絶対的な支持を得ている — 彼らは決してあなたたちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/south-dakota/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18850/10667254aa766832-9141b776b06b.jpg"
-    },
     "truth:117552753900629339": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -19294,6 +19278,24 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19264/cdc4928c1f6988e9-1a5376df56fb.jpg",
       "truth_social_id": "117820720338818314",
       "translation": ""
+    },
+    "truth:117820717798806306": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44012",
+      "source_text": "<p>I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP</p>",
+      "published": "Sun, 20 Dec 2026 21:18:00 +0000",
+      "retry_count": 2,
+      "updated_at": "2026-12-20T21:37:57.351629Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44012",
+      "first_seen": "2026-12-20T21:20:40.831269Z",
+      "no_media_confirmations": 3,
+      "failure_reason": null,
+      "fingerprint": "fp:I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (",
+      "truth_social_id": "117820717798806306",
+      "source_fingerprint": "fp:I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (",
+      "media_identity": "attachment:117820717798806306:",
+      "translation": "あなたのお気に入りの大統領であるドナルド・J・トランプ（私だ！）を弾劾するために投票したすべての上下両院議員が、この瞬間をもって、アメリカ合衆国上院の歴史上最悪の議員の一人であるリサ・マーコウスキ（彼女に対してはまだ手をつけていないからにすぎず、それも2年後には実行される——私は他のどの大統領よりも、圧倒的に多くアラスカのために尽くしてきた！）を除いて、全員がもはや現職ではないことを発表できるのは嬉しい。その上院議員と下院議員には、リチャード・バー（ノースカロライナ州）、ビル・キャシディ（ルイジアナ州）、スーザン・コリンズ（メイン州）、ミット・ロムニー（ユタ州）、ベン・サッセ（ネブラスカ州）、パット・トゥーミー（ペンシルベニア州）、狂気のダース・レイチェルことリズ・チェイニー（ワイオミング州、彼女は記録的な大差で選挙に敗北した！）、アンソニー・ゴンザレス（オハイオ州）、ハイメ・エラーラ・ビュートラー（ワシントン州）、ジョン・カトコ（ニューヨーク州）、泣き虫アダム・キンジンガー（イリノイ州）、ピーター・メイヤー（ミシガン州）、ダン・ニューハウス（ワシントン州）、トム・ライス（サウスカロライナ州）、フレッド・アプトン（ミシガン州）、デビッド・ヴァラダオ（カリフォルニア州）が含まれている。さらに、偉大なケンタッキー州の元下院議員トーマス・マッシーは、私が予備選で支持したネイビー・シールズの英雄であるエド・ガルライン大尉に完敗した（マッシーは確実な10ポイント差で敗北した！）。彼らはアメリカ・ファーストを掲げず、MAGAを支持もせず、今やトランプの墓場に眠っており、永遠にそこに留まることになる！\n大統領 ドナルド・J・トランプ"
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43571,22 +43573,6 @@
       "translation": "",
       "failure_stage": "POST",
       "next_retry_at": "2026-12-20T18:40:43.901278Z"
-    },
-    "truth:117820717798806306": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44012",
-      "source_text": "<p>I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP</p>",
-      "published": "Sun, 20 Dec 2026 21:18:00 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-20T21:25:42.697959Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44012",
-      "first_seen": "2026-12-20T21:20:40.831269Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
-      "fingerprint": "fp:I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (",
-      "next_retry_at": "2026-12-20T21:35:42.697976Z",
-      "truth_social_id": "117820717798806306"
     }
   }
 }
