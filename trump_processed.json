@@ -43520,15 +43520,15 @@
       "status_url": "https://www.trumpstruth.org/statuses/44004",
       "source_text": "<p>We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
       "published": "Sun, 20 Dec 2026 12:14:25 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-20T12:25:42.885774Z",
+      "retry_count": 3,
+      "updated_at": "2026-12-20T12:45:42.620464Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44004",
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, i",
-      "next_retry_at": "2026-12-20T12:35:42.885784Z",
+      "next_retry_at": "2026-12-20T13:05:42.620481Z",
       "truth_social_id": "117818580397816732",
       "first_seen": "2026-12-20T12:25:42.885752Z",
-      "no_media_confirmations": 1
+      "no_media_confirmations": 2
     }
   }
 }
