@@ -43571,6 +43571,39 @@
       "translation": "",
       "failure_stage": "POST",
       "next_retry_at": "2026-12-20T18:40:43.901278Z"
+    },
+    "truth:117820717798806306": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44012",
+      "source_text": "<p>I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (ME!), with the exception of one of the Worst Senators in the History of the United States Senate, Lisa Murkowski (and that’s only because I haven’t had my shot at her yet, but that will take place in two years — I have done more for Alaska than any other President, by far!), IS NOW OUT OF OFFICE. Those Senators and Representatives include Richard Burr (North Carolina), Bill Cassidy (Louisiana), Susan Collins (Maine), Mitt Romney (Utah), Ben Sasse (Nebraska), Pat Toomey (Pennsylvania), Crazy Liz Cheney (Wyoming, who lost her race in Record Numbers!), Anthony Gonzalez (Ohio), Jaime Herrera Beutler (Washington), John Katko (New York), Cryin’ Adam Kinzinger (Illinois), Peter Meijer (Michigan), Dan Newhouse (Washington), Tom Rice (South Carolina), Fred Upton (Michigan), and David Valadao (California). Additionally, former Congressman Thomas Massie, of the Great Commonwealth of Kentucky, was soundly defeated by Captain Ed Gallrein, a Navy Seal Hero who I Endorsed in the Primaries (Massie lost by a solid 10 points!). They did not put America First, or support MAGA, and are now in THE TRUMP GRAVEYARD, and will  stay there for all of ETERNITY! President DONALD J. TRUMP</p>",
+      "published": "Sun, 20 Dec 2026 21:18:00 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T21:20:40.831301Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44012",
+      "first_seen": "2026-12-20T21:20:40.831269Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:I am pleased to announce that, as of this moment, every Senator and Congressman/woman, who voted to IMPEACH your favorite President, DONALD J. TRUMP (",
+      "next_retry_at": "2026-12-20T21:25:40.831308Z",
+      "truth_social_id": "117820717798806306"
+    },
+    "truth:117820720338818314": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44011",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19264/cdc4928c1f6988e9-1a5376df56fb.jpg\">View image</a></p>",
+      "published": "Sun, 20 Dec 2026 21:18:38 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T21:20:41.487423Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44011",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19264/cdc4928c1f6988e9-1a5376df56fb.jpg",
+      "media_identity": "attachment:117820720338818314:cdc4928c1f6988e9.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/820/720/061/938/387/small/cdc4928c1f6988e9.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19264/cdc4928c1f6988e9-1a5376df56fb.jpg",
+      "truth_social_id": "117820720338818314",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-20T21:25:41.487435Z"
     }
   }
 }
