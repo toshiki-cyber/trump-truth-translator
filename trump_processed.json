@@ -43481,6 +43481,36 @@
       ],
       "failure_stage": "POST",
       "next_retry_at": "2026-12-18T18:35:40.999159Z"
+    },
+    "truth:117809461017032199": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44002",
+      "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@Schoenlaw\" rel=\"nofollow\">@<span>Schoenlaw</span></a></span>What the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following:</p><p>1.  President Trump certainly understands the public clamor for more information.  He is the one (and the only one among several Presidents) who ordered the release of the files;<br />2.  The Bill Congress just passed over his veto has significant constitutional problems, most prominently, a separation of powers issue(s).  Under Article 2 of our Constitution and as explained in Dept. of the Navy v. Egan, it is for the Executive Branch to determine what material is classified.  This Bill would effectively strip that power and allowing limited protective orders is no remedy.  It allows any state official unfettered access and corresponding misuse for political purposes.  The Bill also risks undermining federal legislation.<br />3.  President Trump offered as an alternative, the Epstein Victims Bill of Rights, which would give tremendous access without the constitutional infirmities;<br />4.  Any suggestion that President Trump has at any time tried to hide anything or has any reason to want to do so is 100% wrong and solely politically motivated.  Not only is he the one who made Jeffrey Epstein persona non grata in his world, but as I have said before:  at the time when it would have helped Epstein the most in his own interests to implicate Donald J. Trump in any misconduct, Mr. Epstein unequivocally said that he had absolutely no evidence of misconduct by President Trump, fully recognizing that if he had, he good have used it to great advantage in the case against him!</p><p>I understand the emotions but this should not mean abandoning all sense of fairness and reason.  President Trump courageously invoked his veto power to protect the Constitution, the office of the President, and federal statutes, while offering a full-bodied remedy!!! <span class=\"h-card\"><a href=\"https://truthsocial.com/@realDonaldTrump\" rel=\"nofollow\">@<span>realDonaldTrump</span></a></span></p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/44003\">Schoenlaw</a></p><blockquote><p>What the mainstream media has missed for the most part in this heated discussion about Congress’s recent action on the Jeffrey Epstein files is at least the following:</p><p>1.  President Trump certainly understands the public clamor for more information.  He is the one (and the only one among several Presidents) who ordered the release of the files;<br />2.  The Bill Congress just passed over his veto has significant constitutional problems, most prominently, a separation of powers issue(s).  Under Article 2 of our Constitution and as explained in Dept. of the Navy v. Egan, it is for the Executive Branch to determine what material is classified.  This Bill would effectively strip that power and allowing limited protective orders is no remedy.  It allows any state official unfettered access and corresponding misuse for political purposes.  The Bill also risks undermining federal legislation.<br />3.  President Trump offered as an alternative, the Epstein Victims Bill of Rights, which would give tremendous access without the constitutional infirmities;<br />4.  Any suggestion that President Trump has at any time tried to hide anything or has any reason to want to do so is 100% wrong and solely politically motivated.  Not only is he the one who made Jeffrey Epstein persona non grata in his world, but as I have said before:  at the time when it would have helped Epstein the most in his own interests to implicate Donald J. Trump in any misconduct, Mr. Epstein unequivocally said that he had absolutely no evidence of misconduct by President Trump, fully recognizing that if he had, he good have used it to great advantage in the case against him!</p><p>I understand the emotions but this should not mean abandoning all sense of fairness and reason.  President Trump courageously invoked his veto power to protect the Constitution, the office of the President, and federal statutes, while offering a full-bodied remedy!!! <span class=\"h-card\"><a href=\"https://truthsocial.com/@realDonaldTrump\" rel=\"nofollow\">@<span>realDonaldTrump</span></a></span></p></blockquote>",
+      "published": "Sun, 20 Dec 2026 12:10:23 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T12:15:52.416421Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44002",
+      "first_seen": "2026-12-20T12:15:52.416385Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:RT \nhttps://truthsocial.com/@Schoenlaw\nWhat the mainstream media has missed for the most part in this heated discussion about Congress’s recent action",
+      "next_retry_at": "2026-12-20T12:20:52.416429Z",
+      "truth_social_id": "117809461017032199"
+    },
+    "truth:117818580397816732": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44004",
+      "source_text": "<p>We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, it is also, at this moment, temporarily classified, but will be declassified at the appropriate time. Thank you to Jay Clayton, the Director of National Intelligence, and all who worked on this important Report. Thank you also to the White House Government Transparency Task Force, whose time has been extended because their findings are extensive. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
+      "published": "Sun, 20 Dec 2026 12:14:25 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T12:15:52.498226Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44004",
+      "failure_reason": "Truth Social API取得失敗: 429 Client Error: Too Many Requests for url: https://truthsocial.com/api/v1/statuses/117818580397816732",
+      "fingerprint": "fp:We have submitted a Report on Election Fraud and Foreign Election Interference in a timely manner. It is both comprehensive and highly accurate and, i",
+      "next_retry_at": "2026-12-20T12:20:52.498249Z",
+      "truth_social_id": "117818580397816732"
     }
   }
 }
