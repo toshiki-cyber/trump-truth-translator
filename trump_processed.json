@@ -43593,6 +43593,22 @@
       "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/821/240/370/605/698/original/bab418e890a1d900.mp4",
       "truth_social_id": "117821240624064266",
       "next_retry_at": "2026-12-20T23:40:39.965521Z"
+    },
+    "truth:117821237654943339": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44016",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19266/25b6106e5118e1d1-126309644110.mp4\">View video</a></p>",
+      "published": "Sun, 20 Dec 2026 23:30:12 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-20T23:40:38.175689Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44016",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19266/25b6106e5118e1d1-126309644110.mp4",
+      "media_identity": "attachment:117821237654943339:25b6106e5118e1d1.mp4",
+      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/821/237/057/715/201/original/25b6106e5118e1d1.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19266/25b6106e5118e1d1-126309644110.mp4",
+      "truth_social_id": "117821237654943339",
+      "next_retry_at": "2026-12-20T23:45:38.175699Z"
     }
   }
 }
