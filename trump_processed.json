@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117336865039856065",
-    "https://www.trumpstruth.org/statuses/41916",
-    "fp:Justice Department charges four aliens in Pennsylvania with election fraud: \nhttps://justthenews.com/government/federal-agencies/justice-department-ch",
     "truth:117336867875974840",
     "https://www.trumpstruth.org/statuses/41914",
     "fp:Fantastic news for America!\nSCOTUS reinstates Trump's voter citizenship verification rules: \nhttps://justthenews.com/government/courts-law/scotus-rein",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/43999",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19254/25824a2e001331a3-a4b2ef21cfb4.mp4",
     "truth:117815559713358996",
-    "https://www.trumpstruth.org/statuses/44000"
+    "https://www.trumpstruth.org/statuses/44000",
+    "fp:Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen.",
+    "truth:117817060705627340",
+    "https://www.trumpstruth.org/statuses/44001"
   ],
   "posts": {
-    "truth:117552740281580802": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43341",
-      "source_text": "<p>TO THE GREAT PEOPLE OF WISCONSIN, GET OUT AND VOTE FOR:<br /> <br />– Tom Tiffany for Governor<br />– Bryan Steil for U.S. Congress (WI-01)<br />– Derrick Van Orden for U.S. Congress (WI-03)<br />– Scott Fitzgerald for U.S. Congress (WI-05)<br />– Glenn Grothman for U.S. Congress (WI-06)<br />– Michael Alfonso for U.S. Congress (WI-07)<br />– Tony Wied for U.S. Congress (WI-08)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/wisconsin/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18857/9b026a47d0fde417-a13670a02c77.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:27:47 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-03T14:55:43.856402Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43341",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF WISCONSIN, GET OUT AND VOTE FOR:\n \n– Tom Tiffany for Governor\n– Bryan Steil for U.S. Congress (WI-01)\n– Derrick Van Orden for U",
-      "media_identity": "attachment:117552740281580802:9b026a47d0fde417.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF WISCONSIN, GET OUT AND VOTE FOR:\n \n– Tom Tiffany for Governor\n– Bryan Steil for U.S. Congress (WI-01)\n– Derrick Van Orden for U",
-      "truth_social_id": "117552740281580802",
-      "translation": "ウィスコンシン州の素晴らしい国民へ、投票に行け：\n\n– トム・ティファニー（州知事）\n– ブライアン・スタイル（連邦下院議員、WI-01区）\n– デリック・ヴァン・オーデン（連邦下院議員、WI-03区）\n– スコット・フィッツジェラルド（連邦下院議員、WI-05区）\n– グレン・グロスマン（連邦下院議員、WI-06区）\n– マイケル・アルフォンソ（連邦下院議員、WI-07区）\n– トニー・ウィード（連邦下院議員、WI-08区）\n\nこの素晴らしい愛国者たちは、私の完全かつ全面的な支持を得ている。彼らはお前たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/wisconsin/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18857/9b026a47d0fde417-a13670a02c77.jpg"
-    },
     "truth:117552741927269604": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -19220,6 +19204,24 @@
           "rkey": "3n52ntpkzokfj"
         }
       ]
+    },
+    "truth:117817060705627340": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44001",
+      "source_text": "<p>Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen. Great show!!! President DJT</p>",
+      "published": "Sun, 20 Dec 2026 05:47:57 +0000",
+      "retry_count": 2,
+      "updated_at": "2026-12-20T06:16:53.958241Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44001",
+      "first_seen": "2026-12-20T05:50:55.812491Z",
+      "no_media_confirmations": 3,
+      "failure_reason": null,
+      "fingerprint": "fp:Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen.",
+      "truth_social_id": "117817060705627340",
+      "source_fingerprint": "fp:Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen.",
+      "media_identity": "attachment:117817060705627340:",
+      "translation": "今夜のマーク・レビンによるインタビューでのマシュー・コンティネッティは素晴らしかった。二人とも今何が起きているか、そしてさらに重要なことに、これから何が起きるかを本当によく理解している。素晴らしい番組だった！！！ DJT大統領"
     },
     "truth:117739312180960606": {
       "post_status": "DISCOVERED",
@@ -43479,22 +43481,6 @@
       ],
       "failure_stage": "POST",
       "next_retry_at": "2026-12-18T18:35:40.999159Z"
-    },
-    "truth:117817060705627340": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44001",
-      "source_text": "<p>Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen. Great show!!! President DJT</p>",
-      "published": "Sun, 20 Dec 2026 05:47:57 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-20T06:00:53.557839Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44001",
-      "first_seen": "2026-12-20T05:50:55.812491Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
-      "fingerprint": "fp:Matthew Continetti was great tonight in his interview with Mark Levin. They both really get what is happening and, more importantly, what will happen.",
-      "next_retry_at": "2026-12-20T06:10:53.557855Z",
-      "truth_social_id": "117817060705627340"
     }
   }
 }
