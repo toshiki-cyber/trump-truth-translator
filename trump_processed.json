@@ -43880,20 +43880,173 @@
       "next_retry_at": "2026-12-21T05:23:11.459726Z"
     },
     "truth:117822457137348739": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "NO_MEDIA",
       "status_url": "https://www.trumpstruth.org/statuses/44028",
       "source_text": "<p>Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade: <a href=\"https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">justthenews.com/government/dip</span><span class=\"invisible\">lomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid</span></a></p>",
       "published": "Mon, 21 Dec 2026 04:40:20 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-21T05:05:43.365064Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-21T05:23:10.222956Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44028",
       "first_seen": "2026-12-21T04:55:40.716557Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "no_media_confirmations": 3,
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
       "fingerprint": "fp:Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade: \nhttps://justthenews.com/government/diplomacy/gulf-",
-      "next_retry_at": "2026-12-21T05:15:43.365081Z",
-      "truth_social_id": "117822457137348739"
+      "truth_social_id": "117822457137348739",
+      "source_fingerprint": "fp:Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade: \nhttps://justthenews.com/government/diplomacy/gulf-",
+      "media_identity": "attachment:117822457137348739:",
+      "translation": "湾岸地域の石油輸出一掃が戦争前の水準に達し、効果的な米国の海上封鎖の中でイランのホルムズ海峡における影響力を鈍らせている：\nhttps://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55puccen2ao",
+          "cid": "bafyreidvljwws54zcmn7xpmunp3zl62bke2ckhifb3rhfo6d7vb73g6ku4"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55puccen2ao",
+          "cid": "bafyreidvljwws54zcmn7xpmunp3zl62bke2ckhifb3rhfo6d7vb73g6ku4"
+        },
+        "next_index": 1,
+        "last_rkey": "3n55puccen2ao",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "湾岸地域の石油輸出一掃が戦争前の水準に達し、効果的な米国の海上封鎖の中でイランのホルムズ海峡における影響力を鈍らせている：\nhttps://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+          "createdAt": "2026-12-21T05:23:03.664322Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 184,
+                "byteEnd": 300
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+              "title": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade",
+              "description": "Choking on their own choke point: Iran’s neighbors rebuilt their export routes around the Strait of Hormuz while a U.S. blockade of Iran's main portal has left Iran's own crude oil bottled up at home and its empty tankers adrift in Asia.",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreib5yksqphx35znmh2ikdnhjedmwnioapsc3u2eoh7x5hwohckhuia"
+                },
+                "mimeType": "image/jpeg",
+                "size": 144736
+              }
+            }
+          }
+        },
+        "root_rkey": "3n55puccen2ao",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "湾岸地域の石油輸出一掃が戦争前の水準に達し、効果的な米国の海上封鎖の中でイランのホルムズ海峡における影響力を鈍らせている：\nhttps://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+          "createdAt": "2026-12-21T05:23:03.664322Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 184,
+                "byteEnd": 300
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+              "title": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade",
+              "description": "Choking on their own choke point: Iran’s neighbors rebuilt their export routes around the Strait of Hormuz while a U.S. blockade of Iran's main portal has left Iran's own crude oil bottled up at home and its empty tankers adrift in Asia.",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreib5yksqphx35znmh2ikdnhjedmwnioapsc3u2eoh7x5hwohckhuia"
+                },
+                "mimeType": "image/jpeg",
+                "size": 144736
+              }
+            }
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55puccen2ao",
+            "rkey": "3n55puccen2ao"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55puccen2ao",
+      "expected_embed": "none",
+      "expected_images": 0,
+      "root_rkey": "3n55puccen2ao",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "湾岸地域の石油輸出一掃が戦争前の水準に達し、効果的な米国の海上封鎖の中でイランのホルムズ海峡における影響力を鈍らせている：\nhttps://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+        "createdAt": "2026-12-21T05:23:03.664322Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 184,
+              "byteEnd": 300
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "uri": "https://justthenews.com/government/diplomacy/gulf-oil-exports-hit-pre-war-levels-blunting-irans-hormuz-leverage-amid",
+            "title": "Gulf oil exports hit pre-war levels, blunting Iran's Hormuz leverage amid effective U.S. blockade",
+            "description": "Choking on their own choke point: Iran’s neighbors rebuilt their export routes around the Strait of Hormuz while a U.S. blockade of Iran's main portal has left Iran's own crude oil bottled up at home and its empty tankers adrift in Asia.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreib5yksqphx35znmh2ikdnhjedmwnioapsc3u2eoh7x5hwohckhuia"
+              },
+              "mimeType": "image/jpeg",
+              "size": 144736
+            }
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55puccen2ao",
+          "rkey": "3n55puccen2ao"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-21T05:28:10.222975Z"
     },
     "truth:117822458981289735": {
       "post_status": "RETRY",
