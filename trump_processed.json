@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/41948",
-    "fp:The American People elected me to deliver HISTORIC Economic Results, and now, I have a new responsibility, reporting our incredible results because th",
-    "truth:117338873310369293",
     "https://www.trumpstruth.org/statuses/41947",
     "fp:BIG DAY FOR AMERICAN AUTO WORKERS AND CAR BUYERS! I have just approved new Fuel Economy Standards that TERMINATE Sleepy Joe Biden and Pete Boot-EDGE-E",
     "truth:117338936999613227",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44020",
     "fp:Grassley accuses ex-Prosecutor Jack Smith of ‘stunning weaponization’ of Trump probes: \nhttps://justthenews.com/government/congress/grassley-releases-",
     "truth:117822319214473074",
-    "https://www.trumpstruth.org/statuses/44022"
+    "https://www.trumpstruth.org/statuses/44022",
+    "fp:Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: \nhttps://justthenews.com/politics-policy/elections/n",
+    "truth:117822321112677709",
+    "https://www.trumpstruth.org/statuses/44021"
   ],
   "posts": {
-    "truth:117552761425072324": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43329",
-      "source_text": "<p>TO THE GREAT PEOPLE OF NORTH DAKOTA, GET OUT AND VOTE FOR:<br /> <br />– Julie Fedorchak for U.S. Congress (ND-AL)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/north-dakota/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18845/a355b515f6c785c1-1483b03376f2.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:33:10 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-03T16:05:45.752279Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43329",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF NORTH DAKOTA, GET OUT AND VOTE FOR:\n \n– Julie Fedorchak for U.S. Congress (ND-AL)\n \nThese Great Patriots have my Complete and T",
-      "media_identity": "attachment:117552761425072324:a355b515f6c785c1.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF NORTH DAKOTA, GET OUT AND VOTE FOR:\n \n– Julie Fedorchak for U.S. Congress (ND-AL)\n \nThese Great Patriots have my Complete and T",
-      "truth_social_id": "117552761425072324",
-      "translation": "ノースダコタの素晴らしい国民の皆さんへ、投票に行ってください：\n\n– ジュリー・フェドルチャクを合衆国議会（ノースダコタ州第1区）に\n\nこれら素晴らしき愛国者たちは、私の完全かつ全面的な支持を得ている。彼らは君たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/north-dakota/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18845/a355b515f6c785c1-1483b03376f2.jpg"
-    },
     "truth:117552762882301089": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -19406,6 +19390,24 @@
       "source_fingerprint": "fp:Grassley accuses ex-Prosecutor Jack Smith of ‘stunning weaponization’ of Trump probes: \nhttps://justthenews.com/government/congress/grassley-releases-",
       "media_identity": "attachment:117822319214473074:",
       "translation": "グラスリー、トランプ捜査における元検察官ジャック・スミスの「驚くべき兵器化」を非難：\nhttps://justthenews.com/government/congress/grassley-releases-majority-staff-report-jack-smiths-criminal-prosecutions-trump"
+    },
+    "truth:117822321112677709": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44021",
+      "source_text": "<p>Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: <a href=\"https://justthenews.com/politics-policy/elections/nigerian-immigrant-had-access-georgia-election-machines-indicted\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">justthenews.com/politics-polic</span><span class=\"invisible\">y/elections/nigerian-immigrant-had-access-georgia-election-machines-indicted</span></a></p>",
+      "published": "Mon, 21 Dec 2026 04:05:44 +0000",
+      "retry_count": 2,
+      "updated_at": "2026-12-21T04:41:54.477479Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44021",
+      "first_seen": "2026-12-21T04:11:05.399190Z",
+      "no_media_confirmations": 3,
+      "failure_reason": null,
+      "fingerprint": "fp:Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: \nhttps://justthenews.com/politics-policy/elections/n",
+      "truth_social_id": "117822321112677709",
+      "source_fingerprint": "fp:Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: \nhttps://justthenews.com/politics-policy/elections/n",
+      "media_identity": "attachment:117822321112677709:",
+      "translation": "ナイジェリアからの移民がジョージア州の選挙機器にアクセス権を持っていたことが判明、現在帰化詐欺で起訴される：\nhttps://justthenews.com/politics-policy/elections/nigerian-immigrant-had-access-georgia-election-machines-indicted"
     },
     "truth:117820717798806306": {
       "post_status": "DISCOVERED",
@@ -43750,22 +43752,6 @@
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
     },
-    "truth:117822321112677709": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44021",
-      "source_text": "<p>Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: <a href=\"https://justthenews.com/politics-policy/elections/nigerian-immigrant-had-access-georgia-election-machines-indicted\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">justthenews.com/politics-polic</span><span class=\"invisible\">y/elections/nigerian-immigrant-had-access-georgia-election-machines-indicted</span></a></p>",
-      "published": "Mon, 21 Dec 2026 04:05:44 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-21T04:20:44.962145Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44021",
-      "first_seen": "2026-12-21T04:11:05.399190Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
-      "fingerprint": "fp:Nigerian immigrant had access to Georgia election machines, now indicted on naturalization fraud: \nhttps://justthenews.com/politics-policy/elections/n",
-      "next_retry_at": "2026-12-21T04:30:44.962166Z",
-      "truth_social_id": "117822321112677709"
-    },
     "truth:117822322719753464": {
       "post_status": "RETRY",
       "media_state": "PENDING",
@@ -43797,6 +43783,16 @@
       "fingerprint": "fp:Spy agency watchdog makes three ‘urgent concern’ referrals, including China election interference: \nhttps://justthenews.com/government/security/spy-ag",
       "next_retry_at": "2026-12-21T04:30:45.623420Z",
       "truth_social_id": "117822324235940751"
+    },
+    "truth:117822439769661172": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44025",
+      "source_text": "<p>We’ve had a great two years, numbers that are unprecedented, but totally unreported by the Fake News! President DJT</p>",
+      "published": "Mon, 21 Dec 2026 04:35:55 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-21T04:40:42.201356Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44025"
     }
   }
 }
