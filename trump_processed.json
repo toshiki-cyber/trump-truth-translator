@@ -43963,6 +43963,63 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19267/1eeb6df7cd7efa90-799d98cdd7d6.mp4",
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
+    },
+    "truth:117826653312463567": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44035",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19273/949d8a5e8ac883b4-523d684d1497.jpg\">View image</a></p>",
+      "published": "Mon, 21 Dec 2026 22:27:28 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-21T22:31:14.638880Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44035",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19273/949d8a5e8ac883b4-523d684d1497.jpg",
+      "media_identity": "attachment:117826653312463567:949d8a5e8ac883b4.jpeg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/826/653/083/293/510/small/949d8a5e8ac883b4.jpeg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19273/949d8a5e8ac883b4-523d684d1497.jpg",
+      "truth_social_id": "117826653312463567",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-21T22:36:14.638898Z"
+    },
+    "truth:117826653862075043": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44034",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19272/403a1e8ed2be97a3-505c69082c46.jpg\">View image</a></p>",
+      "published": "Mon, 21 Dec 2026 22:27:37 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-21T22:31:12.800769Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44034"
+    },
+    "truth:117826654274534270": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44033",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19271/6415a06e3b5298e0-c523208667fb.jpg\">View image</a></p>",
+      "published": "Mon, 21 Dec 2026 22:27:43 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-21T22:31:12.800635Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44033"
+    },
+    "truth:117826654720945523": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44032",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19270/bbe07e660e5de13f-c3eb1ab03204.jpg\">View image</a></p>",
+      "published": "Mon, 21 Dec 2026 22:27:50 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-21T22:31:12.800542Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44032"
+    },
+    "truth:117826655702262998": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44036",
+      "source_text": "<p>The Corinthian Column top being hoisted into position at the new White House Ballroom. Very exciting! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19274/794e2fd8b536b532-bd57f6c7d1c4.jpg\">View image</a></p>",
+      "published": "Mon, 21 Dec 2026 22:28:05 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-21T22:31:12.800449Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44036"
     }
   }
 }
