@@ -43663,6 +43663,227 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19267/1eeb6df7cd7efa90-799d98cdd7d6.mp4",
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
+    },
+    "truth:117822033297257042": {
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44020",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039</span>This is a big deal. Our Elections are rigged. Mail-In Votes, and much else, are out of control. Thank you to Jay Clayton! President DJT</p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/44009\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19262/0128812545b56c63-07675cca0e43.png\">View image</a></p></blockquote>",
+      "published": "Mon, 21 Dec 2026 02:52:32 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-21T02:57:03.378246Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44020",
+      "source_fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nThis is a big deal. Our Elections are rigged. Mail-In Votes, and much el",
+      "media_identity": "attachment:117822033297257042:0128812545b56c63-07675cca0e43.png",
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nThis is a big deal. Our Elections are rigged. Mail-In Votes, and much el",
+      "truth_social_id": "117822033297257042",
+      "translation": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nこれは一大事だ。我が国の選挙は不正に操作されている。郵便投票、そしてその他多くのことが制御不能に陥っている。ジェイ・クレイトンに感謝する！ ドナルド・J・トランプ大統領\n\nhttps://www.trumpstruth.org/statuses/44009",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55jtkmgoco4",
+          "cid": "bafyreieij3b2fcwkvd32fevcyiuglssrmucy6qbekprnjaqxgcfztjrrku"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55jtkmgoco4",
+          "cid": "bafyreieij3b2fcwkvd32fevcyiuglssrmucy6qbekprnjaqxgcfztjrrku"
+        },
+        "next_index": 1,
+        "last_rkey": "3n55jtkmgoco4",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nこれは一大事だ。我が国の選挙は不正に操作されている。郵便投票、そしてその他多くのことが制御不能に陥っている。ジェイ・クレイトンに感謝する！ ドナルド・J・トランプ大統領\n\nhttps://www.trumpstruth.org/statuses/44009",
+          "createdAt": "2026-12-21T02:56:56.900025Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 4,
+                "byteEnd": 77
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039"
+                }
+              ]
+            },
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 328,
+                "byteEnd": 370
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://www.trumpstruth.org/statuses/44009"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreieak2ynyhrt5ciugaccx4u42r7ucoazg2ttfegi4663ruwvfzdw2i"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 113371
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1548,
+                  "height": 546
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n55jtkmgoco4",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nこれは一大事だ。我が国の選挙は不正に操作されている。郵便投票、そしてその他多くのことが制御不能に陥っている。ジェイ・クレイトンに感謝する！ ドナルド・J・トランプ大統領\n\nhttps://www.trumpstruth.org/statuses/44009",
+          "createdAt": "2026-12-21T02:56:56.900025Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 4,
+                "byteEnd": 77
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039"
+                }
+              ]
+            },
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 328,
+                "byteEnd": 370
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://www.trumpstruth.org/statuses/44009"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreieak2ynyhrt5ciugaccx4u42r7ucoazg2ttfegi4663ruwvfzdw2i"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 113371
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1548,
+                  "height": 546
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55jtkmgoco4",
+            "rkey": "3n55jtkmgoco4"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55jtkmgoco4",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n55jtkmgoco4",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "RT: https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039\nこれは一大事だ。我が国の選挙は不正に操作されている。郵便投票、そしてその他多くのことが制御不能に陥っている。ジェイ・クレイトンに感謝する！ ドナルド・J・トランプ大統領\n\nhttps://www.trumpstruth.org/statuses/44009",
+        "createdAt": "2026-12-21T02:56:56.900025Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 4,
+              "byteEnd": 77
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://truthsocial.com/users/realDonaldTrump/statuses/117820317471515039"
+              }
+            ]
+          },
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 328,
+              "byteEnd": 370
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.trumpstruth.org/statuses/44009"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreieak2ynyhrt5ciugaccx4u42r7ucoazg2ttfegi4663ruwvfzdw2i"
+                },
+                "mimeType": "image/jpeg",
+                "size": 113371
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1548,
+                "height": 546
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n55jtkmgoco4",
+          "rkey": "3n55jtkmgoco4"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-21T03:02:03.378261Z"
     }
   }
 }
