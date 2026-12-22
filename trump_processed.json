@@ -44029,6 +44029,22 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19267/1eeb6df7cd7efa90-799d98cdd7d6.mp4",
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
+    },
+    "truth:117830967571222140": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44038",
+      "source_text": "<p>A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like the White House itself, which was in very poor condition when I arrived, 23 months ago, and has now been brought to a level of physical excellence that it has never seen before, not even at its creation in 1792. The Red Cross Building needs a lot of work, and is very expensive for the GSA to operate, especially since there is ZERO rental income produced. In that sense, it is considered a very big burden on our Government and American Taxpayers. The main purpose of the purchase would be to make it a part of the adjoining White House Complex and Facility in that the White House, in particular the West Wing, is extremely small, and desperately needs a large amount of additional space. By completing this Transaction, we would not have to alter the physical structure of the White House in any way, shape, or form. The Red Cross Building would be, by far, the best place to do this enlargement, in that it is directly opposite the Main Entrance to the White House. Such an expansion would be seamless, but a lot of work would have to be done on the Building itself. The Red Cross for me, however, would always be paramount to any decision that is made. I have been a fan and supporter for decades, and have held the Red Cross Ball at Mar-a-Lago, in Palm Beach, Florida, many times, raising record amounts of money. When this opportunity from the highly skilled professionals at the GSA presented itself, I suggested to my son, Eric Trump, that this would be a great thing to do for future Presidents, the White House, and our Country, itself! There could be no better place for this significant, and very badly needed, expansion. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
+      "published": "Tue, 22 Dec 2026 16:44:39 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-22T16:46:19.142100Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44038",
+      "first_seen": "2026-12-22T16:46:19.142046Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:A Contract has just been signed by the Trump Library/Museum for the purchase of the Red Cross Building directly adjacent to the White House. Much like",
+      "next_retry_at": "2026-12-22T16:51:19.142109Z",
+      "truth_social_id": "117830967571222140"
     }
   }
 }
