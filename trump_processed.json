@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/41985",
-    "truth:117344981384499824",
-    "https://www.trumpstruth.org/statuses/41984",
     "truth:117345053471706888",
     "https://www.trumpstruth.org/statuses/41991",
     "truth:117345154385217283",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44047",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833534367770731\nhttps://truth-archive.us-iad-1.linodeobjects.com/attachments/19282/c2920",
     "truth:117833535332919171",
-    "https://www.trumpstruth.org/statuses/44046"
+    "https://www.trumpstruth.org/statuses/44046",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19285/d45747b9ebfddd3e-c43d95d816e2.mp4",
+    "truth:117833542336820840",
+    "https://www.trumpstruth.org/statuses/44049"
   ],
   "posts": {
-    "truth:117552690758330911": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43379",
-      "source_text": "<p>Congressman Juan Ciscomani is a Tremendous Champion for Arizona’s 6th Congressional District!   <br /> <br />As a Member of the POWERFUL Appropriations Committee, Juan is fighting hard to Secure the Border, Stop Migrant Crime, Strengthen our Military/Vets, Support our Great Law Enforcement, and Protect our always under siege Second Amendment.</p><p>Juan’s opponent, JoAnna Mendoza, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. JoAnna Mendoza is Reckless, Radical, and Dangerous! </p><p>Juan Ciscomani has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JUAN — HE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP <a href=\"https://swampthevoteusa.com/arizona/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/arizona/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Tue, 03 Nov 2026 13:15:12 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T22:05:43.353811Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43379",
-      "first_seen": "2026-11-03T20:50:57.351963Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congressman Juan Ciscomani is a Tremendous Champion for Arizona’s 6th Congressional District!   \n \nAs a Member of the POWERFUL Appropriations Committe",
-      "truth_social_id": "117552690758330911",
-      "source_fingerprint": "fp:Congressman Juan Ciscomani is a Tremendous Champion for Arizona’s 6th Congressional District!   \n \nAs a Member of the POWERFUL Appropriations Committe",
-      "media_identity": "attachment:117552690758330911:",
-      "translation": "下院議員ファン・シスコマニはアリゾナ州第6選挙区の素晴らしい代表だ！\n\n権力のある歳出委員会の委員として、ファンは国境を守り、移民犯罪を阻止し、軍隊と退役軍人を強化し、優秀な法執行機関を支援し、常に脅かされている我々の素晴らしい第二修正条項を守るために懸命に戦っている。\n\nファンの対立候補であるジョアンナ・メンドーサは、チップに対する課税なし、残業に対する課税なし、社会保障に対する課税なしに反対する急進的左翼民主党員だ。そして、彼女と民主党員たちがもし権力を握ったら、これらすべてが廃止される。彼女は大幅な増税、国境開放、男性の女性スポーツ参加、子どもへのトランスジェンダー医療を望んでいる。ジョアンナ・メンドーサは無責任で、急進的で、危険だ！\n\nファン・シスコマニは私の完全かつ全面的な再選支持を得ている。投票に行ってファンに投票しろ――彼はお前たちを絶対に失望させない！ドナルド・J・トランプ大統領より\nhttps://swampthevoteusa.com/arizona/"
-    },
     "truth:117552691345803289": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -19921,6 +19903,22 @@
           "rkey": "3n5cnc3b66cf2"
         }
       ]
+    },
+    "truth:117833542336820840": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44049",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19285/d45747b9ebfddd3e-c43d95d816e2.mp4\">View video</a></p>",
+      "published": "Wed, 23 Dec 2026 03:39:27 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T04:41:41.312536Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44049",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19285/d45747b9ebfddd3e-c43d95d816e2.mp4",
+      "media_identity": "attachment:117833542336820840:d45747b9ebfddd3e-c43d95d816e2.mp4",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19285/d45747b9ebfddd3e-c43d95d816e2.mp4",
+      "truth_social_id": "117833542336820840",
+      "translation": ""
     },
     "truth:117820717798806306": {
       "post_status": "DISCOVERED",
@@ -44264,16 +44262,6 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19267/1eeb6df7cd7efa90-799d98cdd7d6.mp4",
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
-    },
-    "truth:117833542336820840": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44049",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/833/540/742/847/873/original/d45747b9ebfddd3e.mp4\">View video</a></p>",
-      "published": "Wed, 23 Dec 2026 03:39:27 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-23T03:41:11.572466Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44049"
     },
     "truth:117833543086869071": {
       "post_status": "DISCOVERED",
