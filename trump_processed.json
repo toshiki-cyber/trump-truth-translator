@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42021",
-    "truth:117355137125519227",
-    "https://www.trumpstruth.org/statuses/42022",
     "truth:117356337184173252",
     "https://www.trumpstruth.org/statuses/42024",
     "truth:117356435739432952",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44070",
     "fp:Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_a",
     "truth:117838297741606497",
-    "https://www.trumpstruth.org/statuses/44073"
+    "https://www.trumpstruth.org/statuses/44073",
+    "fp:The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December ",
+    "truth:117838237324657769",
+    "https://www.trumpstruth.org/statuses/44071"
   ],
   "posts": {
-    "truth:117552779865279715": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43473",
-      "source_text": "<p>TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR:<br /> <br />– Michele Tafoya for U.S. Senate<br />– Brad Finstad for U.S. Congress (MN-01)<br />– Tom Emmer for U.S. Congress (MN-06)<br />– Michelle Fischbach for U.S. Congress (MN-07)<br />– Pete Stauber for U.S. Congress (MN-08)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/minnesota/</p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/552/779/726/473/350/original/2c063aea9dd20c32.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:37:51 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-04T03:30:46.294567Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43473",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR:\n \n– Michele Tafoya for U.S. Senate\n– Brad Finstad for U.S. Congress (MN-01)\n– Tom Emmer for U.",
-      "media_identity": "attachment:117552779865279715:2c063aea9dd20c32.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF MINNESOTA, GET OUT AND VOTE FOR:\n \n– Michele Tafoya for U.S. Senate\n– Brad Finstad for U.S. Congress (MN-01)\n– Tom Emmer for U.",
-      "truth_social_id": "117552779865279715",
-      "translation": "ミネソタ州の素晴らしい国民の皆さんへ、投票に行ってください：\n\n– ミケーレ・タフォヤ（上院議員候補）\n– ブラッド・フィンスタッド（下院議員候補、ミネソタ州第1区）\n– トム・エマー（下院議員候補、ミネソタ州第6区）\n– ミシェル・フィシュバック（下院議員候補、ミネソタ州第7区）\n– ピート・スタウバー（下院議員候補、ミネソタ州第8区）\n\nこれらの偉大な愛国者たちは、私の完全かつ全面的な支持を得ている。彼らは決してお前たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/minnesota/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/552/779/726/473/350/original/2c063aea9dd20c32.jpg"
-    },
     "truth:117552781341844180": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20161,6 +20145,24 @@
       "fingerprint": "fp:Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_a",
       "truth_social_id": "117838297741606497",
       "translation": "ボーイングを買ってくれてありがとう — 偉大なアメリカ企業だ！ ドナルド・J・トランプ大統領"
+    },
+    "truth:117838237324657769": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44071",
+      "source_text": "<p>The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago.</p><p>Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine. Many families will also be celebrating Christmas together again with their loved ones who returned home last week in the largest prisoner exchange of the War. I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year’s and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END.</p><p>MERRY CHRISTMAS TO ALL! President DONALD J. TRUMP</p>",
+      "published": "Wed, 23 Dec 2026 23:33:26 +0000",
+      "retry_count": 2,
+      "updated_at": "2026-12-23T23:56:44.200774Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44071",
+      "first_seen": "2026-12-23T23:35:31.408423Z",
+      "no_media_confirmations": 3,
+      "failure_reason": null,
+      "fingerprint": "fp:The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December ",
+      "truth_social_id": "117838237324657769",
+      "source_fingerprint": "fp:The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December ",
+      "media_identity": "attachment:117838237324657769:",
+      "translation": "ロシアとウクライナの間のクリスマス停戦（私の要請により双方が合意したものだ！）が、今まさに発効し、12月26日まで継続する。この恐ろしい戦争が約5年前に始まって以来、これは初のクリスマス停戦であり、戦闘における最長の休戦期間となる。\n本日は、平和に向けた重要な前進であり、ロシアとウクライナの何百万もの家族にとって素晴らしいクリスマスの贈り物となる日である。多くの家族が、この戦争で最大規模となった捕虜交換により先週帰国した愛する人々と共に、再びクリスマスを祝うことにもなるだろう。私は双方がそのコミットメントを完全に遵守することを期待しており、今後の新年および正教会のクリスマス停戦に向けてこの前進をさらに発展させ、最終的にこの恐ろしい戦争を終結させることができることを希望する。\nすべての人にメリークリスマス！ ドナルド・J・トランプ大統領"
     },
     "truth:117820717798806306": {
       "post_status": "DISCOVERED",
@@ -44566,22 +44568,6 @@
       ],
       "failure_stage": "POST",
       "next_retry_at": "2026-12-23T23:11:16.187259Z"
-    },
-    "truth:117838237324657769": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44071",
-      "source_text": "<p>The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December 26th. This will be the FIRST Christmas Ceasefire, and the longest Holiday Pause in fighting, since this terrible War began nearly 5 years ago.</p><p>Today marks an important step forward toward PEACE, and a wonderful Christmas gift for millions of families in Russia and Ukraine. Many families will also be celebrating Christmas together again with their loved ones who returned home last week in the largest prisoner exchange of the War. I expect both sides to fully honor their commitments, and hope that we can build on this progress with the upcoming New Year’s and Orthodox Christmas Ceasefires and, ultimately, bring this terrible War to an END.</p><p>MERRY CHRISTMAS TO ALL! President DONALD J. TRUMP</p>",
-      "published": "Wed, 23 Dec 2026 23:33:26 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-23T23:40:47.961342Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44071",
-      "first_seen": "2026-12-23T23:35:31.408423Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
-      "fingerprint": "fp:The Christmas Ceasefire between Russia and Ukraine (which both sides agreed to upon my request!) is in effect NOW, and will continue through December ",
-      "next_retry_at": "2026-12-23T23:50:47.961357Z",
-      "truth_social_id": "117838237324657769"
     },
     "truth:117838247318597289": {
       "post_status": "RETRY",
