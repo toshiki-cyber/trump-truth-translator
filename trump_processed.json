@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117346090177597599",
-    "https://www.trumpstruth.org/statuses/42000",
-    "truth:117346763094750198",
     "https://www.trumpstruth.org/statuses/42001",
     "truth:117346769568699506",
     "https://www.trumpstruth.org/statuses/42007",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44052",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19291/ec61c1fc765cdc43-f7571d7f9faa.png",
     "truth:117833551787794857",
-    "https://www.trumpstruth.org/statuses/44055"
+    "https://www.trumpstruth.org/statuses/44055",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19290/d7ace4f931a9ae87-9c6da0425b46.png",
+    "truth:117833552994311369",
+    "https://www.trumpstruth.org/statuses/44054"
   ],
   "posts": {
-    "truth:117552658536926719": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43409",
-      "source_text": "<p>Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District!<br /> <br />A former Navy helicopter pilot, Jen knows how to Defend our Country, Support our Brave Military/Veterans, and Ensure PEACE THROUGH STRENGTH. In Congress, Jen is working hard to Grow the Economy, Cut Taxes and Regulations, Keep our Border SECURE, Unleash American Energy DOMINANCE, and Protect our always under siege Second Amendment.<br /> <br />Jen’s opponent, Elaine Luria, is a Radical Left Democrat who is opposed to NO TAX ON TIPS, NO TAX ON OVERTIME, and NO TAX ON SOCIAL SECURITY and, if she and the Dumocrats ever got in, all of these things will be terminated. She wants massive Tax Increases, Open Borders, Men playing in Women’s Sports, and Transgender Mutilization of your Children. Elaine Luria is Reckless, Radical, and Dangerous!<br /> <br />Jen Kiggans has my Complete and Total Endorsement for Re-Election. GET OUT AND VOTE FOR JEN — SHE WILL NEVER LET YOU DOWN! President DONALD J. TRUMP <a href=\"https://swampthevoteusa.com/virginia/\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span>swampthevoteusa.com/virginia/</span><span class=\"invisible\"></span></a></p>",
-      "published": "Tue, 03 Nov 2026 13:07:00 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-03T23:30:37.677680Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43409",
-      "first_seen": "2026-11-03T22:50:36.291332Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District!\n \nA former Navy helicopter pilot, Je",
-      "truth_social_id": "117552658536926719",
-      "source_fingerprint": "fp:Congresswoman Jen Kiggans is a Tremendous Advocate for the Great People of Virginia’s 2nd Congressional District!\n \nA former Navy helicopter pilot, Je",
-      "media_identity": "attachment:117552658536926719:",
-      "translation": "ジェン・キギャンス下院議員はバージニア州第2選挙区の偉大なる国民たちの優れた代弁者だ！\n\n元海軍ヘリコプター操縦士であるジェンは、我が国を防衛し、勇敢な軍人・退役軍人を支援し、強さによる平和を確保する方法を知っている。議会ではジェンは経済成長のために懸命に働き、税金と規制を削減し、国境をしっかり守り、アメリカのエネルギー支配を解放し、常に攻撃にさらされている憲法修正第2条を守っている。\n\nジェンの対立候補エレイン・ルーリアは、「チップに税金をかけない」「残業に税金をかけない」「社会保障に税金をかけない」に反対する左翼民主党の急進派だ。もし彼女と民主党員どもが権力を手にしたら、これらすべてが廃止されるだろう。彼女は大幅な増税、国境開放、女性スポーツへの男性参加、子どもへのトランスジェンダー改造を望んでいる。エレイン・ルーリアは無責任で、急進的で、危険だ！\n\nジェン・キギャンスは再選に向けて私の完全かつ全面的な支持を得ている。投票に行ってジェンに投票しろ。彼女はお前たちを絶対に失望させることはない！ドナルド・J・トランプ大統領\n\nhttps://swampthevoteusa.com/virginia/"
-    },
     "truth:117552659078748311": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -19906,6 +19888,22 @@
       "failure_reason": null,
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19291/ec61c1fc765cdc43-f7571d7f9faa.png",
       "truth_social_id": "117833551787794857",
+      "translation": ""
+    },
+    "truth:117833552994311369": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44054",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19290/d7ace4f931a9ae87-9c6da0425b46.png\">View image</a></p>",
+      "published": "Wed, 23 Dec 2026 03:42:09 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T05:16:19.719416Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44054",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19290/d7ace4f931a9ae87-9c6da0425b46.png",
+      "media_identity": "attachment:117833552994311369:d7ace4f931a9ae87.png",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19290/d7ace4f931a9ae87-9c6da0425b46.png",
+      "truth_social_id": "117833552994311369",
       "translation": ""
     },
     "truth:117820717798806306": {
@@ -44250,16 +44248,6 @@
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19267/1eeb6df7cd7efa90-799d98cdd7d6.mp4",
       "truth_social_id": "117821266067331382",
       "next_retry_at": "2026-12-21T00:00:45.885565Z"
-    },
-    "truth:117833552994311369": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44054",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19290/d7ace4f931a9ae87-9c6da0425b46.png\">View image</a></p>",
-      "published": "Wed, 23 Dec 2026 03:42:09 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-23T03:46:16.551345Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44054"
     },
     "truth:117833556974797771": {
       "post_status": "DISCOVERED",
