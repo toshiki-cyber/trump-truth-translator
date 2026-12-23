@@ -44085,15 +44085,61 @@
       "status_url": "https://www.trumpstruth.org/statuses/44041",
       "source_text": "<p>I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible work as the Executive Director of the National Energy Dominance Council by implementing my Agenda to unleash American Energy, and lower costs. Jarrod was key in securing massive Energy WINS for the American People, including Historic Permitting Reform Legislation, and Billions of Dollars in Energy Deals for the United States. As a result, America is WINNING again on Energy. Jarrod is a longtime communications professional who has been with me in both my First and Second Terms. I am confident he will effectively communicate the many Policy Successes my Administration has in store over the next two years. He will be fantastic. Congratulations Jarrod! President DONALD J. TRUMP</p>",
       "published": "Wed, 23 Dec 2026 03:26:14 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-23T03:31:15.189967Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-23T03:36:15.995906Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44041",
       "first_seen": "2026-12-23T03:31:15.189939Z",
-      "no_media_confirmations": 1,
+      "no_media_confirmations": 2,
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:I am pleased to announce that Jarrod Agen will serve as the White House Communications Director beginning in the New Year. Jarrod has done incredible ",
-      "next_retry_at": "2026-12-23T03:36:15.189975Z",
+      "next_retry_at": "2026-12-23T03:46:15.995921Z",
       "truth_social_id": "117833490386272386"
+    },
+    "truth:117833507048971527": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44043",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19279/7fb28f0d25399f4a-4f280e24e210.mp4\">View video</a></p>",
+      "published": "Wed, 23 Dec 2026 03:30:28 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-23T03:36:16.769386Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44043",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19279/7fb28f0d25399f4a-4f280e24e210.mp4",
+      "media_identity": "attachment:117833507048971527:7fb28f0d25399f4a.mp4",
+      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/833/506/062/135/285/original/7fb28f0d25399f4a.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19279/7fb28f0d25399f4a-4f280e24e210.mp4",
+      "truth_social_id": "117833507048971527",
+      "next_retry_at": "2026-12-23T03:41:16.769402Z"
+    },
+    "truth:117833508057837357": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44042",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833507048971527</span>Greg is GREAT. Jessica is a loser!!! President DJT</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19278/cee26afa54c5e827-1f8f19d5ba0b.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/44043\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19279/7fb28f0d25399f4a-4f280e24e210.mp4\">View video</a></p></blockquote>",
+      "published": "Wed, 23 Dec 2026 03:30:43 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T03:36:15.650224Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44042"
+    },
+    "truth:117833514099569933": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44045",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19281/043df828e831ca6e-65802373990d.mp4\">View video</a></p>",
+      "published": "Wed, 23 Dec 2026 03:32:16 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T03:36:15.650092Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44045"
+    },
+    "truth:117833516080612551": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44044",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117833514099569933</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19280/37497060c01be89b-010b7d76f024.png\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/44045\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19281/043df828e831ca6e-65802373990d.mp4\">View video</a></p></blockquote>",
+      "published": "Wed, 23 Dec 2026 03:32:46 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T03:36:15.649937Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44044"
     }
   }
 }
