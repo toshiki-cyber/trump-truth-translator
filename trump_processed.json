@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42019",
-    "fp:From a great journalist! President DJT",
-    "truth:117354335756073765",
     "https://www.trumpstruth.org/statuses/42021",
     "truth:117355137125519227",
     "https://www.trumpstruth.org/statuses/42022",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44069",
     "fp:President Donald J. Trump signs the Farm, Food, and National Security Act of 2026: \nhttps://www.youtube.com/watch?v=OM8uxnfCqwo",
     "truth:117837976506616897",
-    "https://www.trumpstruth.org/statuses/44070"
+    "https://www.trumpstruth.org/statuses/44070",
+    "fp:Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_a",
+    "truth:117838297741606497",
+    "https://www.trumpstruth.org/statuses/44073"
   ],
   "posts": {
-    "truth:117552778453242534": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43474",
-      "source_text": "<p>TO THE GREAT PEOPLE OF MISSISSIPPI, GET OUT AND VOTE FOR:<br /> <br />– Cindy Hyde-Smith for U.S. Senate<br />– Trent Kelly for U.S. Congress (MS-01)<br />– Michael Guest for U.S. Congress (MS-03)<br />– Mike Ezell for U.S. Congress (MS-04)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/mississippi/</p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/552/778/339/599/658/original/d2bfce23954afdf1.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:37:30 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-04T03:25:45.854700Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43474",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF MISSISSIPPI, GET OUT AND VOTE FOR:\n \n– Cindy Hyde-Smith for U.S. Senate\n– Trent Kelly for U.S. Congress (MS-01)\n– Michael Guest",
-      "media_identity": "attachment:117552778453242534:d2bfce23954afdf1.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF MISSISSIPPI, GET OUT AND VOTE FOR:\n \n– Cindy Hyde-Smith for U.S. Senate\n– Trent Kelly for U.S. Congress (MS-01)\n– Michael Guest",
-      "truth_social_id": "117552778453242534",
-      "translation": "ミシシッピの素晴らしい人民へ、投票に行ってください：\n\n– シンディ・ハイド＝スミス（上院議員）\n– トレント・ケリー（下院議員MS-01区）\n– マイケル・ゲスト（下院議員MS-03区）\n– マイク・エゼル（下院議員MS-04区）\n\nこれら素晴らしい愛国者たちは、私の完全かつ全面的な支持を得ている――彼らは決してお前たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/mississippi/https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/552/778/339/599/658/original/d2bfce23954afdf1.jpg"
-    },
     "truth:117552779865279715": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20161,6 +20145,22 @@
           "rkey": "3n5drgzpu7slh"
         }
       ]
+    },
+    "truth:117838297741606497": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44073",
+      "source_text": "<p>Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP</p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/838/295/466/845/989/original/d1cf448518fef246.png\">View image</a></p>",
+      "published": "Wed, 23 Dec 2026 23:48:48 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-23T23:51:37.216110Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44073",
+      "source_fingerprint": "fp:Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_a",
+      "media_identity": "attachment:117838297741606497:d1cf448518fef246.png",
+      "failure_reason": null,
+      "fingerprint": "fp:Thank you for buying Boeing — A Great American Company! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_a",
+      "truth_social_id": "117838297741606497",
+      "translation": "ボーイングを買ってくれてありがとう — 偉大なアメリカ企業だ！ ドナルド・J・トランプ大統領"
     },
     "truth:117820717798806306": {
       "post_status": "DISCOVERED",
@@ -44589,14 +44589,14 @@
       "status_url": "https://www.trumpstruth.org/statuses/44072",
       "source_text": "<p>The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in the World, and we would quickly reduce our Debt and Costs. President DONALD J. TRUMP</p>",
       "published": "Wed, 23 Dec 2026 23:35:59 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-23T23:40:48.140567Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-23T23:50:33.079135Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44072",
       "first_seen": "2026-12-23T23:40:48.140534Z",
-      "no_media_confirmations": 1,
+      "no_media_confirmations": 2,
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:The Biggest Problem we have isn’t China, it’s the Fed, and their ridiculous Interest Rate hikes! We should have the lowest Interest Rates anywhere in ",
-      "next_retry_at": "2026-12-23T23:45:48.140576Z",
+      "next_retry_at": "2026-12-24T00:00:33.079150Z",
       "truth_social_id": "117838247318597289"
     }
   }
