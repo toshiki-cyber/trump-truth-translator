@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42035",
-    "truth:117362507109086060",
-    "https://www.trumpstruth.org/statuses/42034",
     "fp:In New York, I met with Lee Jae Myung, the President of the Republic of Korea, and we agreed to launch 200 Billion Dollars of new Investments in AMERI",
     "truth:117362870737690439",
     "https://www.trumpstruth.org/statuses/42037",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44079",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19308/f47399f1bcded09e-72878c0e7916.jpg",
     "truth:117848048572416243",
-    "https://www.trumpstruth.org/statuses/44080"
+    "https://www.trumpstruth.org/statuses/44080",
+    "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+    "truth:117848052057978910",
+    "https://www.trumpstruth.org/statuses/44081"
   ],
   "posts": {
-    "truth:117552795061921562": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43464",
-      "source_text": "<p>TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR:<br /> <br />– Jim Risch for U.S. Senate<br />– Brad Little for Governor<br />– Scott Bedke for Lieutenant Governor<br />– Russ Fulcher for U.S. Congress (ID-01)<br />– Mike Simpson for U.S. Congress (ID-02)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/idaho/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18872/c3313b5d06cc4863-4aa50cc73acc.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:41:43 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-04T04:15:54.039886Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43464",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR:\n \n– Jim Risch for U.S. Senate\n– Brad Little for Governor\n– Scott Bedke for Lieutenant Governor\n– R",
-      "media_identity": "attachment:117552795061921562:c3313b5d06cc4863.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF IDAHO, GET OUT AND VOTE FOR:\n \n– Jim Risch for U.S. Senate\n– Brad Little for Governor\n– Scott Bedke for Lieutenant Governor\n– R",
-      "truth_social_id": "117552795061921562",
-      "translation": "アイダホの素晴らしい国民へ、以下の候補者に投票するため立ち上がれ：\n\n– ジム・リッシュ（U.S.上院議員）\n– ブラッド・リトル（州知事）\n– スコット・ベドゥク（副州知事）\n– ラス・フルチャー（U.S.下院議員ID-01区）\n– マイク・シンプソン（U.S.下院議員ID-02区）\n\nこれらの偉大な愛国者たちは私の完全かつ全面的な支持を受けている――彼らは決してお前たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/idaho/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18872/c3313b5d06cc4863-4aa50cc73acc.jpg"
-    },
     "truth:117552796496619021": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20315,6 +20299,74 @@
       "failure_reason": null,
       "retry_count": 0,
       "translation": ""
+    },
+    "truth:117848052057978910": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44081",
+      "source_text": "<p>Fed’s Warsh may not be able to avoid the Cook case much longer: <a href=\"https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cnbc.com/2026/12/13/lisa-cook-</span><span class=\"invisible\">white-house-hearing-kevin-warsh-fed.html</span></a></p>",
+      "published": "Fri, 25 Dec 2026 17:09:27 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-25T17:55:19.349820Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44081",
+      "first_seen": "2026-12-25T17:20:25.092236Z",
+      "no_media_confirmations": 4,
+      "failure_reason": null,
+      "fingerprint": "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "truth_social_id": "117848052057978910",
+      "source_fingerprint": "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "media_identity": "attachment:117848052057978910:",
+      "translation": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
+      "expected_embed": "none",
+      "expected_images": 0,
+      "root_rkey": "3n5j3ljg2ps6w",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+        "createdAt": "2026-12-25T17:47:05.397173Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 115,
+              "byteEnd": 197
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+            "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+            "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreifvlrs63aiqvhrtov6ozjjk2wikbkjijkizewyhsmscvcmdpetpzi"
+              },
+              "mimeType": "image/jpeg",
+              "size": 177582
+            }
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
+          "rkey": "3n5j3ljg2ps6w"
+        }
+      ]
     },
     "truth:117820717798806306": {
       "post_status": "DISCOVERED",
@@ -44720,175 +44772,6 @@
       ],
       "failure_stage": "POST",
       "next_retry_at": "2026-12-23T23:11:16.187259Z"
-    },
-    "truth:117848052057978910": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/44081",
-      "source_text": "<p>Fed’s Warsh may not be able to avoid the Cook case much longer: <a href=\"https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">cnbc.com/2026/12/13/lisa-cook-</span><span class=\"invisible\">white-house-hearing-kevin-warsh-fed.html</span></a></p>",
-      "published": "Fri, 25 Dec 2026 17:09:27 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-25T17:47:12.419497Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44081",
-      "first_seen": "2026-12-25T17:20:25.092236Z",
-      "no_media_confirmations": 3,
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "truth_social_id": "117848052057978910",
-      "source_fingerprint": "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "media_identity": "attachment:117848052057978910:",
-      "translation": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
-          "cid": "bafyreib3l4puotcoejn2fyyyffw6jz4ghy7cfefty5y5gxmpdc33zlmnlq"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
-          "cid": "bafyreib3l4puotcoejn2fyyyffw6jz4ghy7cfefty5y5gxmpdc33zlmnlq"
-        },
-        "next_index": 1,
-        "last_rkey": "3n5j3ljg2ps6w",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-          "createdAt": "2026-12-25T17:47:05.397173Z",
-          "langs": [
-            "ja"
-          ],
-          "facets": [
-            {
-              "$type": "app.bsky.richtext.facet",
-              "index": {
-                "$type": "app.bsky.richtext.facet#byteSlice",
-                "byteStart": 115,
-                "byteEnd": 197
-              },
-              "features": [
-                {
-                  "$type": "app.bsky.richtext.facet#link",
-                  "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
-                }
-              ]
-            }
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.external",
-            "external": {
-              "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-              "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-              "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-              "thumb": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreifvlrs63aiqvhrtov6ozjjk2wikbkjijkizewyhsmscvcmdpetpzi"
-                },
-                "mimeType": "image/jpeg",
-                "size": 177582
-              }
-            }
-          }
-        },
-        "root_rkey": "3n5j3ljg2ps6w",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-          "createdAt": "2026-12-25T17:47:05.397173Z",
-          "langs": [
-            "ja"
-          ],
-          "facets": [
-            {
-              "$type": "app.bsky.richtext.facet",
-              "index": {
-                "$type": "app.bsky.richtext.facet#byteSlice",
-                "byteStart": 115,
-                "byteEnd": 197
-              },
-              "features": [
-                {
-                  "$type": "app.bsky.richtext.facet#link",
-                  "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
-                }
-              ]
-            }
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.external",
-            "external": {
-              "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-              "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-              "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-              "thumb": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreifvlrs63aiqvhrtov6ozjjk2wikbkjijkizewyhsmscvcmdpetpzi"
-                },
-                "mimeType": "image/jpeg",
-                "size": 177582
-              }
-            }
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
-            "rkey": "3n5j3ljg2ps6w"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3n5j3ljg2ps6w",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "FRBのウォーシュは、クックの件をもうこれ以上避けることはできないかもしれない：\nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-        "createdAt": "2026-12-25T17:47:05.397173Z",
-        "langs": [
-          "ja"
-        ],
-        "facets": [
-          {
-            "$type": "app.bsky.richtext.facet",
-            "index": {
-              "$type": "app.bsky.richtext.facet#byteSlice",
-              "byteStart": 115,
-              "byteEnd": 197
-            },
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html"
-              }
-            ]
-          }
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.external",
-          "external": {
-            "uri": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-            "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-            "description": "The Lisa Cook case tested Jerome Powell. It's about to be Kevin Warsh's turn.",
-            "thumb": {
-              "$type": "blob",
-              "ref": {
-                "$link": "bafkreifvlrs63aiqvhrtov6ozjjk2wikbkjijkizewyhsmscvcmdpetpzi"
-              },
-              "mimeType": "image/jpeg",
-              "size": 177582
-            }
-          }
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5j3ljg2ps6w",
-          "rkey": "3n5j3ljg2ps6w"
-        }
-      ],
-      "failure_stage": "VERIFY",
-      "next_retry_at": "2026-12-25T17:52:12.419539Z"
     }
   }
 }
