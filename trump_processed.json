@@ -44774,20 +44774,20 @@
       "next_retry_at": "2026-12-23T23:11:16.187259Z"
     },
     "truth:117848364614888566": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
+      "post_status": "BLOCKED",
+      "media_state": "INVALID",
       "status_url": "https://www.trumpstruth.org/statuses/44084",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4\">View video</a></p>",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19309/79892f4ac6eb0630-bee7faa00d89.mp4\">View video</a></p>",
       "published": "Fri, 25 Dec 2026 18:28:57 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-25T18:35:18.499068Z",
+      "updated_at": "2026-12-25T18:40:35.152508Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44084",
-      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
-      "media_identity": "attachment:117848364614888566:79892f4ac6eb0630.mp4",
-      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
-      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19309/79892f4ac6eb0630-bee7faa00d89.mp4",
+      "media_identity": "attachment:117848364614888566:79892f4ac6eb0630-bee7faa00d89.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19309/79892f4ac6eb0630-bee7faa00d89.mp4",
       "truth_social_id": "117848364614888566",
-      "next_retry_at": "2026-12-25T18:40:18.499083Z"
+      "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
+      "retry_count": 1,
+      "next_retry_at": "2026-12-25T18:45:35.152522Z"
     }
   }
 }
