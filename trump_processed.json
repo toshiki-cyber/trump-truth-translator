@@ -44648,20 +44648,173 @@
       "next_retry_at": "2026-12-23T23:11:16.187259Z"
     },
     "truth:117846600589294507": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "NO_MEDIA",
       "status_url": "https://www.trumpstruth.org/statuses/44077",
       "source_text": "<p>Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: <a href=\"https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=dhtwitter&amp;utm_content=null&amp;id=138966597\" rel=\"nofollow\"><span class=\"invisible\">https://</span><span class=\"ellipsis\">abcnews.com/International/witk</span><span class=\"invisible\">off-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&amp;utm_medium=social&amp;utm_campaign=dhtwitter&amp;utm_content=null&amp;id=138966597</span></a></p>",
       "published": "Fri, 25 Dec 2026 11:00:20 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-25T11:15:19.164959Z",
+      "retry_count": 1,
+      "updated_at": "2026-12-25T11:27:39.387372Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44077",
       "first_seen": "2026-12-25T11:05:18.029480Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
+      "no_media_confirmations": 3,
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
       "fingerprint": "fp:Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: \nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prison",
-      "next_retry_at": "2026-12-25T11:25:19.164978Z",
-      "truth_social_id": "117846600589294507"
+      "truth_social_id": "117846600589294507",
+      "source_fingerprint": "fp:Witkoff, Kushner oversee Russia-Ukraine prisoner exchange: \nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prison",
+      "media_identity": "attachment:117846600589294507:",
+      "translation": "ウィトコフ、クシュナーがロシア・ウクライナ間の捕虜交換を監督：\nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5igxhrbf2r4",
+          "cid": "bafyreibcpotiauu5anynidiqtf66f6m4mz7u7tsjzq65i2upcbv7xskhfq"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5igxhrbf2r4",
+          "cid": "bafyreibcpotiauu5anynidiqtf66f6m4mz7u7tsjzq65i2upcbv7xskhfq"
+        },
+        "next_index": 1,
+        "last_rkey": "3n5igxhrbf2r4",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "ウィトコフ、クシュナーがロシア・ウクライナ間の捕虜交換を監督：\nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+          "createdAt": "2026-12-25T11:27:32.404711Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 94,
+                "byteEnd": 282
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+              "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+              "description": "Ukraine and Russia agreed to the largest exchange since the war began.",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiaprv5ahzsa4jqogp2bk3yeflm35zv5lm5ejnbazygxpyfknj5c7m"
+                },
+                "mimeType": "image/jpeg",
+                "size": 258396
+              }
+            }
+          }
+        },
+        "root_rkey": "3n5igxhrbf2r4",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "ウィトコフ、クシュナーがロシア・ウクライナ間の捕虜交換を監督：\nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+          "createdAt": "2026-12-25T11:27:32.404711Z",
+          "langs": [
+            "ja"
+          ],
+          "facets": [
+            {
+              "$type": "app.bsky.richtext.facet",
+              "index": {
+                "$type": "app.bsky.richtext.facet#byteSlice",
+                "byteStart": 94,
+                "byteEnd": 282
+              },
+              "features": [
+                {
+                  "$type": "app.bsky.richtext.facet#link",
+                  "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597"
+                }
+              ]
+            }
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.external",
+            "external": {
+              "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+              "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+              "description": "Ukraine and Russia agreed to the largest exchange since the war began.",
+              "thumb": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiaprv5ahzsa4jqogp2bk3yeflm35zv5lm5ejnbazygxpyfknj5c7m"
+                },
+                "mimeType": "image/jpeg",
+                "size": 258396
+              }
+            }
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5igxhrbf2r4",
+            "rkey": "3n5igxhrbf2r4"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5igxhrbf2r4",
+      "expected_embed": "none",
+      "expected_images": 0,
+      "root_rkey": "3n5igxhrbf2r4",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "ウィトコフ、クシュナーがロシア・ウクライナ間の捕虜交換を監督：\nhttps://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+        "createdAt": "2026-12-25T11:27:32.404711Z",
+        "langs": [
+          "ja"
+        ],
+        "facets": [
+          {
+            "$type": "app.bsky.richtext.facet",
+            "index": {
+              "$type": "app.bsky.richtext.facet#byteSlice",
+              "byteStart": 94,
+              "byteEnd": 282
+            },
+            "features": [
+              {
+                "$type": "app.bsky.richtext.facet#link",
+                "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597"
+              }
+            ]
+          }
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.external",
+          "external": {
+            "uri": "https://abcnews.com/International/witkoff-kushner-land-belarus-ahead-russia-ukraine-prisoner/story?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&id=138966597",
+            "title": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
+            "description": "Ukraine and Russia agreed to the largest exchange since the war began.",
+            "thumb": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiaprv5ahzsa4jqogp2bk3yeflm35zv5lm5ejnbazygxpyfknj5c7m"
+              },
+              "mimeType": "image/jpeg",
+              "size": 258396
+            }
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5igxhrbf2r4",
+          "rkey": "3n5igxhrbf2r4"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-25T11:32:39.387390Z"
     }
   }
 }
