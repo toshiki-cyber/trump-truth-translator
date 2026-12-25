@@ -44718,6 +44718,22 @@
       ],
       "failure_stage": "POST",
       "next_retry_at": "2026-12-23T23:11:16.187259Z"
+    },
+    "truth:117847642946250770": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44079",
+      "source_text": "<p>MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their brains are mixed up, confused, and sick. Our Country has the best Crime Stats in its History, especially with regard to Murder, where it’s at its Lowest Level since 1900 or, 126 years. In Blue States, like the subways of New York City, the crime infested streets of Chicago, and the out of control illegal immigrants in L.A., it is a problem that is getting worse, not better, but one that I can easily solve, quickly and effectively — a matter of weeks or months — The same as I have done in Washington, D.C., Memphis, Tennessee, and New Orleans, Louisiana. In D.C., Crime is down 90%, and only getting better. People can’t believe the change. Once closed and failed restaurants are now BOOMING, and the simple task of getting a restaurant reservation is not so easy any longer. That’s the way we want our Country to be — SAFE, SOUND, and SECURE! Our people are demanding that the “sickos” and barbarians be removed and, where appropriate, brought back to where they came from. They poured in during the last Administration’s Open Border fiasco, but now, they’re leaving, or being deported, in Record Numbers! We have no choice. The World is laughing at our Country no longer! It’s America — The Standard of the World, and our Nation must be SECURE, PROSPEROUS, and GREAT. Yes, like numerous other Presidents and Political Parties, we had an “off” Election, not nearly as bad as some but, remember, I wasn’t on the Ballot and, if I was, we would have won, just like we did with the House and Senate ALL THREE TIMES when I was on the Ballot. It is my Honor to be your President at this unprecedented time in American History — Prosperity Numbers are the Highest Ever, there are more people working today than at any time in America’s past, Wealth per person is the Highest and Best, and Poverty is at the Lowest Level, EVER RECORDED! America is Great Again but, we are in rarefied territory, and it will soon be GREATER THAN EVER BEFORE. MERRY CHRISTMAS! President DONALD J. TRUMP</p>",
+      "published": "Fri, 25 Dec 2026 15:25:25 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-25T15:30:17.274238Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44079",
+      "first_seen": "2026-12-25T15:30:17.274200Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:MERRY CHRISTMAS TO EVERYONE, except for those who rob, murder, and kill innocent people for no reason whatsoever other than, in a certain way, their b",
+      "next_retry_at": "2026-12-25T15:35:17.274246Z",
+      "truth_social_id": "117847642946250770"
     }
   }
 }
