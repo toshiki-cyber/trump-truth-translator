@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:In New York, I met with Lee Jae Myung, the President of the Republic of Korea, and we agreed to launch 200 Billion Dollars of new Investments in AMERI",
-    "truth:117362870737690439",
-    "https://www.trumpstruth.org/statuses/42037",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117363088922196903",
     "truth:117363089683591337",
     "https://www.trumpstruth.org/statuses/42047",
@@ -5000,7 +4997,10 @@
     "https://www.trumpstruth.org/statuses/44080",
     "fp:Fed’s Warsh may not be able to avoid the Cook case much longer: \nhttps://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
     "truth:117848052057978910",
-    "https://www.trumpstruth.org/statuses/44081"
+    "https://www.trumpstruth.org/statuses/44081",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg",
+    "truth:117849843840720612",
+    "https://www.trumpstruth.org/statuses/44085"
   ],
   "posts": {
     "truth:117552796496619021": {
@@ -20313,6 +20313,22 @@
           "rkey": "3n5j3ljg2ps6w"
         }
       ]
+    },
+    "truth:117849843840720612": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44085",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg\">View image</a></p>",
+      "published": "Sat, 26 Dec 2026 00:45:08 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-26T01:00:28.735675Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44085",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg",
+      "media_identity": "attachment:117849843840720612:d5e1f916deb9dff6.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg",
+      "truth_social_id": "117849843840720612",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -44788,23 +44804,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
-    },
-    "truth:117849843840720612": {
-      "post_status": "RETRY",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44085",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg\">View image</a></p>",
-      "published": "Sat, 26 Dec 2026 00:45:08 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-26T00:50:21.823441Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44085",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg",
-      "media_identity": "attachment:117849843840720612:d5e1f916deb9dff6.jpg",
-      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/849/843/407/951/676/small/d5e1f916deb9dff6.jpg",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19310/d5e1f916deb9dff6-4eacc5901db5.jpg",
-      "truth_social_id": "117849843840720612",
-      "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-26T00:55:21.823454Z"
     }
   }
 }
