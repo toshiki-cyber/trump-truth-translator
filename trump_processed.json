@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42043",
-    "fp:Team USA captain thanks Trump after massive Presidents Cup comeback: ‘He gets all the credit’: \nhttps://www.foxnews.com/outkick-sports/team-usa-captai",
-    "truth:117363252945698992",
     "https://www.trumpstruth.org/statuses/42042",
     "fp:Iran’s economy will have ‘nothing’ left ‘within two weeks,’ Scott Bessent warns: \nhttps://nypost.com/2026/09/27/us-news/irans-economy-will-have-nothin",
     "truth:117363254598194638",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44088",
     "fp:Iran says that their Nuclear Activity is “stronger than before.” What is that all about? President DJT",
     "truth:117859658060474633",
-    "https://www.trumpstruth.org/statuses/44089"
+    "https://www.trumpstruth.org/statuses/44089",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19313/d95a89e316287f3c-26d696908d9e.jpg",
+    "truth:117859999398720037",
+    "https://www.trumpstruth.org/statuses/44091"
   ],
   "posts": {
-    "truth:117552833526822724": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43460",
-      "source_text": "<p>TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR:<br /> <br />– Steve Hilton for Governor<br />– James Gallagher for U.S. Congress (CA-01)<br />– Tom McClintock for U.S. Congress (CA-05)<br />– Kevin Lincoln for U.S. Congress (CA-13)<br />– Vince Fong for U.S. Congress (CA-20)<br />– Jay Obernolte for U.S. Congress (CA-23)<br />– Jim Desmond for U.S. Congress (CA-48)<br /> <br />These Great Patriots have my Complete and Total Endorsement — They will never let you down! President DONALD J. TRUMP<br />swampthevoteusa.com/california/</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18868/52c28f7679fbe08b-cc47c82c2c82.jpg\">View image</a></p>",
-      "published": "Tue, 03 Nov 2026 13:51:30 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-04T04:35:41.519905Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43460",
-      "source_fingerprint": "fp:TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR:\n \n– Steve Hilton for Governor\n– James Gallagher for U.S. Congress (CA-01)\n– Tom McClintock fo",
-      "media_identity": "attachment:117552833526822724:52c28f7679fbe08b.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:TO THE GREAT PEOPLE OF CALIFORNIA, GET OUT AND VOTE FOR:\n \n– Steve Hilton for Governor\n– James Gallagher for U.S. Congress (CA-01)\n– Tom McClintock fo",
-      "truth_social_id": "117552833526822724",
-      "translation": "カリフォルニアの偉大なる人民へ、投票に行って以下の者に投票しよう：\n\n– スティーブ・ヒルトン（州知事）\n– ジェームス・ギャラガー（米国議会・カリフォルニア第1区）\n– トム・マクリントック（米国議会・カリフォルニア第5区）\n– ケビン・リンカーン（米国議会・カリフォルニア第13区）\n– ヴィンス・フォング（米国議会・カリフォルニア第20区）\n– ジェイ・オバーノルト（米国議会・カリフォルニア第23区）\n– ジム・デスモンド（米国議会・カリフォルニア第48区）\n\nこれらの偉大な愛国者たちは、私の完全かつ全面的な支持を得ている――彼らは決してお前たちを失望させることはない！ドナルド・J・トランプ大統領\nhttps://swampthevoteusa.com/california/https://truth-archive.us-iad-1.linodeobjects.com/attachments/18868/52c28f7679fbe08b-cc47c82c2c82.jpg"
-    },
     "truth:117552836387969672": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20453,6 +20437,22 @@
           "rkey": "3n5oajcy4rsyr"
         }
       ]
+    },
+    "truth:117859999398720037": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44091",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19313/d95a89e316287f3c-26d696908d9e.jpg\">View image</a></p>",
+      "published": "Sun, 27 Dec 2026 19:47:49 +0000",
+      "updated_at": "2026-12-27T20:00:21.625883Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44091",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19313/d95a89e316287f3c-26d696908d9e.jpg",
+      "media_identity": "attachment:117859999398720037:d95a89e316287f3c.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19313/d95a89e316287f3c-26d696908d9e.jpg",
+      "truth_social_id": "117859999398720037",
+      "failure_reason": null,
+      "retry_count": 0,
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -44928,23 +44928,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
-    },
-    "truth:117859999398720037": {
-      "post_status": "RETRY",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44091",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg\">View image</a></p>",
-      "published": "Sun, 27 Dec 2026 19:47:49 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-27T19:50:18.160411Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44091",
-      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg",
-      "media_identity": "attachment:117859999398720037:d95a89e316287f3c.jpg",
-      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/small/d95a89e316287f3c.jpg",
-      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg",
-      "truth_social_id": "117859999398720037",
-      "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-27T19:55:18.160427Z"
     },
     "truth:117859999775928727": {
       "post_status": "POST_VERIFY_PENDING",
