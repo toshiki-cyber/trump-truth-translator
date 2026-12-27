@@ -44928,6 +44928,33 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
+    },
+    "truth:117859999398720037": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44091",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg\">View image</a></p>",
+      "published": "Sun, 27 Dec 2026 19:47:49 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-27T19:50:18.160411Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44091",
+      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg",
+      "media_identity": "attachment:117859999398720037:d95a89e316287f3c.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/small/d95a89e316287f3c.jpg",
+      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/264/065/393/original/d95a89e316287f3c.jpg",
+      "truth_social_id": "117859999398720037",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-27T19:55:18.160427Z"
+    },
+    "truth:117859999775928727": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44090",
+      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/859/999/652/302/092/original/34ca94be2b0c1238.jpg\">View image</a></p>",
+      "published": "Sun, 27 Dec 2026 19:47:55 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-27T19:50:17.383277Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44090"
     }
   }
 }
