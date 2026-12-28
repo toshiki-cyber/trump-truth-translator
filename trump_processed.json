@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117366933918841897",
-    "https://www.trumpstruth.org/statuses/42067",
-    "truth:117367002060076063",
     "https://www.trumpstruth.org/statuses/42069",
     "truth:117367780569149238",
     "https://www.trumpstruth.org/statuses/42073",
@@ -5000,45 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44107",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19319/db46f720102a4519-401395a3828c.jpg",
     "truth:117862669715462754",
-    "https://www.trumpstruth.org/statuses/44102"
+    "https://www.trumpstruth.org/statuses/44102",
+    "fp:A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\nAt my direction, the United States Military and the United States Southern Command have launched a",
+    "truth:117862674195337436",
+    "https://www.trumpstruth.org/statuses/44108"
   ],
   "posts": {
-    "truth:117556309377726931": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43481",
-      "source_text": "<p>If Greg Abbott, the Governor of Texas, hadn’t become a RINO in the last six months of his Political Life, he wouldn’t have lost. He went back to his original formula, and it wasn’t pretty! President DONALD J. TRUMP</p>",
-      "published": "Wed, 04 Nov 2026 04:35:27 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-04T07:15:48.266795Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43481",
-      "first_seen": "2026-11-04T06:25:38.925463Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:If Greg Abbott, the Governor of Texas, hadn’t become a RINO in the last six months of his Political Life, he wouldn’t have lost. He went back to his o",
-      "truth_social_id": "117556309377726931",
-      "source_fingerprint": "fp:If Greg Abbott, the Governor of Texas, hadn’t become a RINO in the last six months of his Political Life, he wouldn’t have lost. He went back to his o",
-      "media_identity": "attachment:117556309377726931:",
-      "translation": "テキサス州知事グレッグ・アボットが政治人生の最後の6ヶ月間でRINOになっていなければ、彼は敗れていなかっただろう。彼は元の方針に戻ったが、それは見栄えの良いものではなかった！大統領ドナルド・J・トランプ",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzhjocnyo2gf",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3mzhjocnyo2gf",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "テキサス州知事グレッグ・アボットが政治人生の最後の6ヶ月間でRINOになっていなければ、彼は敗れていなかっただろう。彼は元の方針に戻ったが、それは見栄えの良いものではなかった！大統領ドナルド・J・トランプ",
-        "createdAt": "2026-11-04T07:15:42.002992Z",
-        "langs": [
-          "ja"
-        ]
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzhjocnyo2gf",
-          "rkey": "3mzhjocnyo2gf"
-        }
-      ]
-    },
     "truth:117556320287218255": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20665,6 +20629,22 @@
           "rkey": "3n5plcudazs4x"
         }
       ]
+    },
+    "truth:117862674195337436": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44108",
+      "source_text": "<p>A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES</p><p>At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19325/000211a438a563e4-a65fa307010c.jpg\">View image</a></p>",
+      "published": "Mon, 28 Dec 2026 07:08:03 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-28T08:36:23.123805Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44108",
+      "source_fingerprint": "fp:A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\nAt my direction, the United States Military and the United States Southern Command have launched a",
+      "media_identity": "attachment:117862674195337436:000211a438a563e4.jpeg",
+      "failure_reason": null,
+      "fingerprint": "fp:A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES\nAt my direction, the United States Military and the United States Southern Command have launched a",
+      "truth_social_id": "117862674195337436",
+      "translation": "アメリカ合衆国大統領からの声明\n私の指示のもと、アメリカ軍およびアメリカ南方軍は、キューバの攻撃型ドローンおよびミサイル計画を排除するため、同国に対して精密攻撃を実施した。その計画は重大なものである。われわれはハバナ港にある軍事施設および海軍造船所を破壊した。そこは、キューバ政権がアメリカ合衆国を直接脅かす可能性のある、水陸両用および空中用のさまざまな攻撃用ドローンを建造、組み立て、テストしていた場所である。これらは、アメリカ合衆国、われわれの船舶および航路、航空機などに対して潜在的に使用される可能性のあった、キューバの戦力増強における非常に強力な武器のほんの一部に過ぎない（写真は以下に掲載）。キューバに対するわれわれの攻撃は完全に成功し、多数存在したすべての攻撃用武器が排除され、破壊された。もしキューバが米国に対して何らかの攻撃的な動きに出るならば、より強力で過酷な攻撃が彼らに加えられることになろう。われわれは戦闘態勢を整え、いつでも実行できる状態にある！キューバは、報復や結果を招くことなく強力な武器を建造し備蓄することはできない。キューバ当局は武器に金を費やす代わりに、1959年1月1日からの68年間、地球上の他のどの国にもないほどに拷問され、投獄され、殺害され、飢え死にさせられ、苦しみを強いられてきた偉大な国民を救うことに注力すべきである。それはこれまでも、そして今もなお、存続を許してはならない残酷な独裁政権である。アメリカ合衆国は、キューバが自由で、喜びに満ち、成功を収める国となるよう支援する準備があり、その意志と能力を有している。この件にご留意いただき感謝する。大統領 ドナルド・J・トランプ"
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45140,16 +45120,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
-    },
-    "truth:117862674195337436": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44108",
-      "source_text": "<p>A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES</p><p>At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19325/000211a438a563e4-a65fa307010c.jpg\">View image</a></p>",
-      "published": "Mon, 28 Dec 2026 07:08:03 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-28T07:15:16.892917Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44108"
     }
   }
 }
