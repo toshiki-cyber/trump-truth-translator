@@ -44988,6 +44988,54 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
+    },
+    "truth:117862290112322521": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44096",
+      "source_text": "<p>Trump Hits 17 Major Accomplishments in 2026: <a href=\"https://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">newsmax.com/newsfront/donald-t</span><span class=\"invisible\">rump-congress-economy/2026/12/25/id/1280734/</span></a></p>",
+      "published": "Mon, 28 Dec 2026 05:30:23 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-28T05:35:16.825239Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44096",
+      "first_seen": "2026-12-28T05:35:16.825206Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Trump Hits 17 Major Accomplishments in 2026: \nhttps://www.newsmax.com/newsfront/donald-trump-congress-economy/2026/12/25/id/1280734/",
+      "next_retry_at": "2026-12-28T05:40:16.825248Z",
+      "truth_social_id": "117862290112322521"
+    },
+    "truth:117862291840347436": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44095",
+      "source_text": "<p>White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: <a href=\"https://www.newsmax.com/finance/streettalk/white-house-donald-trump-economy/2026/11/30/id/1277931/\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">newsmax.com/finance/streettalk</span><span class=\"invisible\">/white-house-donald-trump-economy/2026/11/30/id/1277931/</span></a></p>",
+      "published": "Mon, 28 Dec 2026 05:30:49 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-28T05:35:16.960935Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44095",
+      "first_seen": "2026-12-28T05:35:16.960905Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:White House: Trump Economy 'Roaring, Soaring' as Holiday Sales Break Records: \nhttps://www.newsmax.com/finance/streettalk/white-house-donald-trump-eco",
+      "next_retry_at": "2026-12-28T05:40:16.960943Z",
+      "truth_social_id": "117862291840347436"
+    },
+    "truth:117862293862756022": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44097",
+      "source_text": "<p>Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: <a href=\"https://www.newsmax.com/newsfront/trump-nytimes-defamation/2026/11/19/id/1276942/\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">newsmax.com/newsfront/trump-ny</span><span class=\"invisible\">times-defamation/2026/11/19/id/1276942/</span></a></p>",
+      "published": "Mon, 28 Dec 2026 05:31:20 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-28T05:35:17.131213Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44097",
+      "first_seen": "2026-12-28T05:35:17.131167Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Trump Scores Legal Victory Against New York Times, Judge Allows Key Defamation Claims to Proceed: \nhttps://www.newsmax.com/newsfront/trump-nytimes-def",
+      "next_retry_at": "2026-12-28T05:40:17.131220Z",
+      "truth_social_id": "117862293862756022"
     }
   }
 }
