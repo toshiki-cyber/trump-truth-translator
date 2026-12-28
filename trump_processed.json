@@ -45127,14 +45127,14 @@
       "status_url": "https://www.trumpstruth.org/statuses/44109",
       "source_text": "<p>Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT</p>",
       "published": "Mon, 28 Dec 2026 13:29:13 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-28T13:31:06.770067Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-28T13:41:05.866536Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44109",
       "first_seen": "2026-12-28T13:31:06.770030Z",
-      "no_media_confirmations": 1,
+      "no_media_confirmations": 2,
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:Press Conference at Mar-a-Lago, on CUBA, at 9:30! Thank you! President DJT",
-      "next_retry_at": "2026-12-28T13:36:06.770075Z",
+      "next_retry_at": "2026-12-28T13:51:05.866554Z",
       "truth_social_id": "117864172960691863"
     }
   }
