@@ -45122,20 +45122,123 @@
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
     },
     "truth:117864767166802159": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/44110",
       "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19326/d5016824fdc120d4-945a677b3db9.mp4\">View video</a></p>",
       "published": "Mon, 28 Dec 2026 16:00:20 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-28T16:05:49.828505Z",
+      "updated_at": "2026-12-28T16:16:22.654484Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44110",
       "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19326/d5016824fdc120d4-945a677b3db9.mp4",
-      "media_identity": "attachment:117864767166802159:d5016824fdc120d4.mp4",
-      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/766/977/637/968/original/d5016824fdc120d4.mp4",
+      "media_identity": "attachment:117864767166802159:d5016824fdc120d4-945a677b3db9.mp4",
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19326/d5016824fdc120d4-945a677b3db9.mp4",
       "truth_social_id": "117864767166802159",
-      "next_retry_at": "2026-12-28T16:10:49.828523Z"
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "retry_count": 1,
+      "translation": "",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5qj4ob4yk6m",
+          "cid": "bafyreihckoitdtww5vexo5yvjheuoghogkfoxlrudmxx5e2lhnu6zrcroe"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5qj4ob4yk6m",
+          "cid": "bafyreihckoitdtww5vexo5yvjheuoghogkfoxlrudmxx5e2lhnu6zrcroe"
+        },
+        "next_index": 1,
+        "last_rkey": "3n5qj4ob4yk6m",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-28T16:16:14.513197Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.video",
+            "video": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreid76jlmd6z2xl6sgjt4fcykpkz7d2xmemvpdyt2xb3oxfizz5df2q"
+              },
+              "mimeType": "video/mp4",
+              "size": 19257998
+            },
+            "alt": "",
+            "aspectRatio": {
+              "width": 720,
+              "height": 1278
+            }
+          }
+        },
+        "root_rkey": "3n5qj4ob4yk6m",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-28T16:16:14.513197Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.video",
+            "video": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreid76jlmd6z2xl6sgjt4fcykpkz7d2xmemvpdyt2xb3oxfizz5df2q"
+              },
+              "mimeType": "video/mp4",
+              "size": 19257998
+            },
+            "alt": "",
+            "aspectRatio": {
+              "width": 720,
+              "height": 1278
+            }
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5qj4ob4yk6m",
+            "rkey": "3n5qj4ob4yk6m"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5qj4ob4yk6m",
+      "expected_embed": "video",
+      "expected_images": 0,
+      "root_rkey": "3n5qj4ob4yk6m",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-28T16:16:14.513197Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.video",
+          "video": {
+            "$type": "blob",
+            "ref": {
+              "$link": "bafkreid76jlmd6z2xl6sgjt4fcykpkz7d2xmemvpdyt2xb3oxfizz5df2q"
+            },
+            "mimeType": "video/mp4",
+            "size": 19257998
+          },
+          "alt": "",
+          "aspectRatio": {
+            "width": 720,
+            "height": 1278
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5qj4ob4yk6m",
+          "rkey": "3n5qj4ob4yk6m"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-28T16:21:22.654502Z"
     }
   }
 }
