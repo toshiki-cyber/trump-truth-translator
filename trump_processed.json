@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42058",
-    "fp:Another leftist race narrative bites the dust: Mississippi hanging edition: \nhttps://justthenews.com/nation/another-radical-left-narrative-bites-dust-",
-    "truth:117363529555626519",
     "https://www.trumpstruth.org/statuses/42057",
     "fp:Media coverage of Trump's CNN ouster, Jack Smith spying on news outlets exposes double standard: \nhttps://justthenews.com/government/white-house/first",
     "truth:117363530938149737",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44097",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19317/3c8f8113cb3f4082-588b544a34ef.jpg",
     "truth:117862663724698314",
-    "https://www.trumpstruth.org/statuses/44100"
+    "https://www.trumpstruth.org/statuses/44100",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg",
+    "truth:117862662830350078",
+    "https://www.trumpstruth.org/statuses/44101"
   ],
   "posts": {
-    "truth:117553650492622207": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43450",
-      "source_text": "<p>The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and pretended it wasn't a joke when I said, I'm going to name it, \"TRUMP.\" Their dishonest, false headline states: \"Trump delivers final midterms speech to just 60 people at the renovated Reflecting Pool and threatens a major rename.\" It wasn't a \"Final Midterms Speech\" that only had 60 people, it was a NEWS CONFERENCE, nobody was invited, it was closed to the Public — Just Reporters. My Final Midterms Speech was the day before in lowa and Kansas, where we had 50,000 people. This just shows you how FAKE the News is. I said, very clearly, \"I'm joking.\" The Fake News is so corrupt! President DONALD J. TRUMP</p>",
-      "published": "Tue, 03 Nov 2026 17:19:16 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-04T05:30:49.208662Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43450",
-      "first_seen": "2026-11-04T05:00:35.961300Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and p",
-      "truth_social_id": "117553650492622207",
-      "source_fingerprint": "fp:The Daily Mail wrongly took my joke at a Presidential News Conference where the beautiful Lincoln Memorial Reflecting Pool was opened yesterday, and p",
-      "media_identity": "attachment:117553650492622207:",
-      "translation": "デイリー・メール紙は、昨日美しいリンカーン・メモリアル・リフレクティング・プールがオープンされた大統領記者会見での私の冗談を不正に取り上げ、私が「TRUMP」と名付けると言った冗談ではないふりをした。彼らの不誠実で虚偽の見出しは「トランプが改装されたリフレクティング・プールで中間選挙最終演説を60人にだけ行い、大規模な改名を脅す」と述べている。それは60人しかいなかった「中間選挙最終演説」ではなく、ニュース会見だった。誰も招待されず、公開されていなかった—ただ記者たちだけだった。私の中間選挙最終演説はその前の日、アイオワとカンザスで行われ、5万人がいた。これはメディアがいかに偽造しているかを示している。私は非常に明確に「冗談だ」と言った。偽造ニュースはこんなに腐敗している！ ドナルド・J・トランプ大統領"
-    },
     "truth:117553680973466314": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20487,6 +20469,60 @@
         {
           "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
           "rkey": "3n5pla55lisfs"
+        }
+      ]
+    },
+    "truth:117862662830350078": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44101",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg\">View image</a></p>",
+      "published": "Mon, 28 Dec 2026 07:05:10 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-28T07:30:50.243456Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44101",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg",
+      "media_identity": "attachment:117862662830350078:17811f3e7ab2c6be.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg",
+      "truth_social_id": "117862662830350078",
+      "translation": "",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n5pl7q54e2ya",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-28T07:21:05.345469Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreihaq4si23bwtlvngzpjxzukt2ycxq4t3egbc5vwppayvkmhazwgzm"
+                },
+                "mimeType": "image/jpeg",
+                "size": 145710
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1186,
+                "height": 865
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
+          "rkey": "3n5pl7q54e2ya"
         }
       ]
     },
@@ -44964,137 +45000,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 111.7MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/848/364/033/274/767/original/79892f4ac6eb0630.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-25T18:45:35.152522Z"
-    },
-    "truth:117862662830350078": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44101",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg\">View image</a></p>",
-      "published": "Mon, 28 Dec 2026 07:05:10 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-28T07:21:12.123250Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44101",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg",
-      "media_identity": "attachment:117862662830350078:17811f3e7ab2c6be.jpg",
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19318/17811f3e7ab2c6be-549097b76d38.jpg",
-      "truth_social_id": "117862662830350078",
-      "failure_stage": "VERIFY",
-      "translation": "",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
-          "cid": "bafyreihtqez4n3hfie2zba5za2sjh7relvjsloy2xpqzsmrxf4asqgm3km"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
-          "cid": "bafyreihtqez4n3hfie2zba5za2sjh7relvjsloy2xpqzsmrxf4asqgm3km"
-        },
-        "next_index": 1,
-        "last_rkey": "3n5pl7q54e2ya",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-28T07:21:05.345469Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreihaq4si23bwtlvngzpjxzukt2ycxq4t3egbc5vwppayvkmhazwgzm"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 145710
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1186,
-                  "height": 865
-                }
-              }
-            ]
-          }
-        },
-        "root_rkey": "3n5pl7q54e2ya",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2026-12-28T07:21:05.345469Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.images",
-            "images": [
-              {
-                "image": {
-                  "$type": "blob",
-                  "ref": {
-                    "$link": "bafkreihaq4si23bwtlvngzpjxzukt2ycxq4t3egbc5vwppayvkmhazwgzm"
-                  },
-                  "mimeType": "image/jpeg",
-                  "size": 145710
-                },
-                "alt": "",
-                "aspectRatio": {
-                  "width": 1186,
-                  "height": 865
-                }
-              }
-            ]
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
-            "rkey": "3n5pl7q54e2ya"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
-      "expected_embed": "images",
-      "expected_images": 1,
-      "root_rkey": "3n5pl7q54e2ya",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "",
-        "createdAt": "2026-12-28T07:21:05.345469Z",
-        "langs": [
-          "ja"
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.images",
-          "images": [
-            {
-              "image": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreihaq4si23bwtlvngzpjxzukt2ycxq4t3egbc5vwppayvkmhazwgzm"
-                },
-                "mimeType": "image/jpeg",
-                "size": 145710
-              },
-              "alt": "",
-              "aspectRatio": {
-                "width": 1186,
-                "height": 865
-              }
-            }
-          ]
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pl7q54e2ya",
-          "rkey": "3n5pl7q54e2ya"
-        }
-      ],
-      "next_retry_at": "2026-12-28T07:26:12.123264Z"
     },
     "truth:117862664364562305": {
       "post_status": "POST_VERIFY_PENDING",
