@@ -44965,14 +44965,135 @@
       "next_retry_at": "2026-12-28T07:15:21.942185Z"
     },
     "truth:117862663724698314": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
+      "post_status": "POST_VERIFY_PENDING",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/44100",
       "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19317/3c8f8113cb3f4082-588b544a34ef.jpg\">View image</a></p>",
       "published": "Mon, 28 Dec 2026 07:05:24 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-28T07:10:20.335237Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44100"
+      "retry_count": 1,
+      "updated_at": "2026-12-28T07:15:25.909517Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44100",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19317/3c8f8113cb3f4082-588b544a34ef.jpg",
+      "media_identity": "attachment:117862663724698314:3c8f8113cb3f4082.jpg",
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19317/3c8f8113cb3f4082-588b544a34ef.jpg",
+      "truth_social_id": "117862663724698314",
+      "translation": "",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
+          "cid": "bafyreidpu5wjioyailijdhjehlsyw2vciqhkjkmcpzucrngwg6zkb22d2u"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
+          "cid": "bafyreidpu5wjioyailijdhjehlsyw2vciqhkjkmcpzucrngwg6zkb22d2u"
+        },
+        "next_index": 1,
+        "last_rkey": "3n5pla55lisfs",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-28T07:15:18.909800Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreihyvbicwdb673b5lvmbgaqfl4nz4s6lzdlf2h3kntmix3t4rhxeri"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 179340
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1203,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n5pla55lisfs",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-28T07:15:18.909800Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreihyvbicwdb673b5lvmbgaqfl4nz4s6lzdlf2h3kntmix3t4rhxeri"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 179340
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 1203,
+                  "height": 854
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
+            "rkey": "3n5pla55lisfs"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n5pla55lisfs",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-28T07:15:18.909800Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreihyvbicwdb673b5lvmbgaqfl4nz4s6lzdlf2h3kntmix3t4rhxeri"
+                },
+                "mimeType": "image/jpeg",
+                "size": 179340
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 1203,
+                "height": 854
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5pla55lisfs",
+          "rkey": "3n5pla55lisfs"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-28T07:20:25.909533Z"
     },
     "truth:117862664364562305": {
       "post_status": "DISCOVERED",
@@ -45053,6 +45174,16 @@
       "retry_count": 0,
       "updated_at": "2026-12-28T07:10:20.334115Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44107"
+    },
+    "truth:117862674195337436": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44108",
+      "source_text": "<p>A STATEMENT FROM THE PRESIDENT OF THE UNITED STATES</p><p>At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cuba to eliminate its offensive drone and missile program, which program is significant. We have destroyed the Military Facility and Naval Shipyard in the Port of Havana, which is where the Cuban Regime has been building, assembling, and testing various attack drones, both amphibious and aerial, that could directly threaten the United States. These are just some of the very powerful weapons in the Cuba build-up which could have potentially been used against the United States of America, our ships and shipping lanes, aircraft, etc. (Pictures below). Our strike on Cuba was completely successful, and all offensive weapons, of which there were many, have been eliminated and destroyed. If Cuba makes any offensive moves against the U.S., a much more powerful and severe attack will be thrust upon them. We are locked and loaded and ready to go! Cuba cannot be building and storing up powerful weapons without retribution or consequences. Instead of spending money on weapons, Cuban officials should focus on helping their Great People who, for 68 years, January 1, 1959, have been tortured, imprisoned, killed, starved to death, and forced to suffer like those of few Nations on Earth. It was, and is, a brutal dictatorship that should not be allowed to stand. The United States is ready, willing, and able, to help Cuba be free, joyous, and successful. Thank you for your attention to this matter. President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19325/000211a438a563e4-a65fa307010c.jpg\">View image</a></p>",
+      "published": "Mon, 28 Dec 2026 07:08:03 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-28T07:15:16.892917Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44108"
     }
   }
 }
