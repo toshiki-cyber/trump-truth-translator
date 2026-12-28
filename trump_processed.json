@@ -44975,14 +44975,14 @@
       "status_url": "https://www.trumpstruth.org/statuses/44094",
       "source_text": "<p>The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP</p>",
       "published": "Mon, 28 Dec 2026 02:05:35 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-28T02:10:38.539487Z",
+      "retry_count": 2,
+      "updated_at": "2026-12-28T02:20:33.020907Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44094",
       "first_seen": "2026-12-28T02:10:38.539447Z",
-      "no_media_confirmations": 1,
+      "no_media_confirmations": 2,
       "failure_reason": "メディアなしの確認猶予中",
       "fingerprint": "fp:The Kennedy Center Honors is now airing on CBS. Watch it, it’s really a great Show! President DONALD J. TRUMP",
-      "next_retry_at": "2026-12-28T02:15:38.539496Z",
+      "next_retry_at": "2026-12-28T02:30:33.020925Z",
       "truth_social_id": "117861484835504835"
     }
   }
