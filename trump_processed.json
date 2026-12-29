@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:I’m almost there Oklahoma — 10 minutes! President DONALD J. TRUMP",
-    "truth:117368375016362939",
-    "https://www.trumpstruth.org/statuses/42076",
     "fp:Republicans in the Senate have to get moving on what I call the “No More Changing of Clocks Act,” officially known as The Sunshine Protection Act, a r",
     "truth:117369363664701946",
     "https://www.trumpstruth.org/statuses/42077",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44110",
     "fp:The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former Presiden",
     "truth:117865331131693890",
-    "https://www.trumpstruth.org/statuses/44111"
+    "https://www.trumpstruth.org/statuses/44111",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg",
+    "truth:117866982208571279",
+    "https://www.trumpstruth.org/statuses/44113"
   ],
   "posts": {
-    "truth:117559346773956882": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43486",
-      "source_text": "<p>Stock Market just hit another Record High — 91 Days in just a short period of time — Less than two years. Your 401(k)s are through the roof. Record Setting All! President DONALD J. TRUMP</p>",
-      "published": "Wed, 04 Nov 2026 17:27:54 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-04T19:10:43.698412Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43486",
-      "first_seen": "2026-11-04T18:55:36.534986Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:Stock Market just hit another Record High — 91 Days in just a short period of time — Less than two years. Your 401(k)s are through the roof. Record Se",
-      "truth_social_id": "117559346773956882",
-      "source_fingerprint": "fp:Stock Market just hit another Record High — 91 Days in just a short period of time — Less than two years. Your 401(k)s are through the roof. Record Se",
-      "media_identity": "attachment:117559346773956882:",
-      "translation": "株式市場がまたも最高記録を達成した―短期間でわずか91日間、2年未満の間だ―お前たちの401(k)は天井知らずだ。すべてが記録更新中だ！大統領ドナルド・J・トランプ"
-    },
     "truth:117560785494219046": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20679,6 +20661,22 @@
       "source_fingerprint": "fp:The attack on Cuba was very popular within the United States, especially among the Hispanic Community. Emmanuel Macron, soon to be the former Presiden",
       "media_identity": "attachment:117865331131693890:",
       "translation": "キューバへの攻撃は米国において非常に人気が高く、とりまヒスパニック系コミュニティの間ではなおさらであった。キューバとは全く関係がなく、これからも関係するはずのないフランスの次期前大統領エマニュエル・マクロンは、この攻撃に反対した。なぜフランスが、重要な米国の国益、このケースでは我々の国境から90マイル離れた場所に関して我々が行っていることを気にする必要があるのか？エマニュエルはキューバのことではなく、まさに今起きつつあるように見えるフランス革命に集中すべきだ。マイアミの街路では、キューバ系アメリカ人やあらゆるヒスパニック系の人々が、当然のことながら、喜びで踊り狂っているというのに！キューバの問題は、何年も前に他の大統領たちによって処理されるべきであったのだ。エマニュエルとは違って、私は仕事をやり遂げる。ウクライナでヨーロッパを支援することや、ホルムズ海峡を「開放」状態に保ち、それによってヨーロッパや世界の多くの地域が、戦争開始前に輸送されていた量よりも多くの石油を継続的に手に入れられるようにすることを含めてね！\nドナルド・J・トランプ大統領"
+    },
+    "truth:117866982208571279": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44113",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg\">View image</a></p>",
+      "published": "Tue, 29 Dec 2026 01:23:38 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-29T01:35:46.432778Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44113",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg",
+      "media_identity": "attachment:117866982208571279:c5510839321dfb7e.jpeg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg",
+      "truth_social_id": "117866982208571279",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45170,23 +45168,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 71.8MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
-    },
-    "truth:117866982208571279": {
-      "post_status": "RETRY",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44113",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg\">View image</a></p>",
-      "published": "Tue, 29 Dec 2026 01:23:38 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-29T01:26:01.339428Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44113",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg",
-      "media_identity": "attachment:117866982208571279:c5510839321dfb7e.jpeg",
-      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/866/944/954/333/173/small/c5510839321dfb7e.jpeg",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19328/c5510839321dfb7e-bef6d5c32ab9.jpg",
-      "truth_social_id": "117866982208571279",
-      "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-29T01:31:01.339443Z"
     }
   }
 }
