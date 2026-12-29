@@ -45168,6 +45168,32 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 71.8MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
+    },
+    "truth:117869486558353463": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44115",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4\">View video</a></p>",
+      "published": "Tue, 29 Dec 2026 12:00:32 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-29T12:05:49.924311Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44115",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4",
+      "media_identity": "attachment:117869486558353463:395adddc40c7c1e0.mp4",
+      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/869/025/585/914/595/original/395adddc40c7c1e0.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4",
+      "truth_social_id": "117869486558353463",
+      "next_retry_at": "2026-12-29T12:10:49.924331Z"
+    },
+    "truth:117869487473543002": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44114",
+      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117869486558353463</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19329/499f220f7293ce61-02d065dcf96d.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/44115\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4\">View video</a></p></blockquote>",
+      "published": "Tue, 29 Dec 2026 12:00:46 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-29T12:05:49.053264Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44114"
     }
   }
 }
