@@ -45128,6 +45128,22 @@
       "fingerprint": "fp:The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exch",
       "next_retry_at": "2026-12-29T14:30:49.834374Z",
       "truth_social_id": "117870040941951467"
+    },
+    "truth:117870064469828702": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44117",
+      "source_text": "<p>Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats’ constantly threatening the Republican Party with all forms of retribution and scorn. This tremendous sign of Weakness and Disunity within the U.S.A. is a “Hope Certificate” that will make a Deal impossible to get until that “hope” is GONE from their very evil minds. We are on the one yard line with Iran, their military is gone, their economy is gone, their oil is gone, their money is gone, their spirit is gone — The only thing that isn’t gone is Inflation, which is now at 301%. If there was even a minor sign of Unity between the Democrats and Republicans, that War would end, IMMEDIATELY! President DONALD J. TRUMP</p>",
+      "published": "Tue, 29 Dec 2026 14:27:30 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-29T14:30:42.911625Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44117",
+      "first_seen": "2026-12-29T14:30:42.911589Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Iran is desperate to make a Deal, which will be legendary for the United States and, indeed, the World, but they’re holding out based on the Democrats",
+      "next_retry_at": "2026-12-29T14:35:42.911632Z",
+      "truth_social_id": "117870064469828702"
     }
   }
 }
