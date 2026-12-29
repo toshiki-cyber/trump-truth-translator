@@ -45092,21 +45092,135 @@
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
     },
     "truth:117871799739142256": {
-      "post_status": "RETRY",
+      "post_status": "POST_VERIFY_PENDING",
       "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/44123",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/original/9e34662407061071.jpg\">View image</a></p>",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19336/9e34662407061071-cc826dc9c57f.jpg\">View image</a></p>",
       "published": "Tue, 29 Dec 2026 21:48:48 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-29T21:50:33.939166Z",
+      "updated_at": "2026-12-29T22:00:47.135427Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44123",
-      "source_fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/original/9e34662407061071.jpg",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19336/9e34662407061071-cc826dc9c57f.jpg",
       "media_identity": "attachment:117871799739142256:9e34662407061071.jpg",
-      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/small/9e34662407061071.jpg",
-      "fingerprint": "fp:https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/871/798/859/477/908/original/9e34662407061071.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19336/9e34662407061071-cc826dc9c57f.jpg",
       "truth_social_id": "117871799739142256",
-      "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-29T21:55:33.939182Z"
+      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
+      "retry_count": 1,
+      "translation": "",
+      "thread_checkpoint": {
+        "root_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5tn2pnt52xa",
+          "cid": "bafyreiasjmo3incpjidhwpomrahhyb2hv4auvkt7zeqlzywr57tvh3enkm"
+        },
+        "parent_ref": {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5tn2pnt52xa",
+          "cid": "bafyreiasjmo3incpjidhwpomrahhyb2hv4auvkt7zeqlzywr57tvh3enkm"
+        },
+        "next_index": 1,
+        "last_rkey": "3n5tn2pnt52xa",
+        "last_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-29T22:00:40.373666Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiggbuw2pxxj3chgo6nog5wcpjzpicsi2riucq74mj3vkcxrus3ohy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 195518
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 886,
+                  "height": 898
+                }
+              }
+            ]
+          }
+        },
+        "root_rkey": "3n5tn2pnt52xa",
+        "root_record": {
+          "$type": "app.bsky.feed.post",
+          "text": "",
+          "createdAt": "2026-12-29T22:00:40.373666Z",
+          "langs": [
+            "ja"
+          ],
+          "embed": {
+            "$type": "app.bsky.embed.images",
+            "images": [
+              {
+                "image": {
+                  "$type": "blob",
+                  "ref": {
+                    "$link": "bafkreiggbuw2pxxj3chgo6nog5wcpjzpicsi2riucq74mj3vkcxrus3ohy"
+                  },
+                  "mimeType": "image/jpeg",
+                  "size": 195518
+                },
+                "alt": "",
+                "aspectRatio": {
+                  "width": 886,
+                  "height": 898
+                }
+              }
+            ]
+          }
+        },
+        "created_records": [
+          {
+            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5tn2pnt52xa",
+            "rkey": "3n5tn2pnt52xa"
+          }
+        ]
+      },
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5tn2pnt52xa",
+      "expected_embed": "images",
+      "expected_images": 1,
+      "root_rkey": "3n5tn2pnt52xa",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2026-12-29T22:00:40.373666Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.images",
+          "images": [
+            {
+              "image": {
+                "$type": "blob",
+                "ref": {
+                  "$link": "bafkreiggbuw2pxxj3chgo6nog5wcpjzpicsi2riucq74mj3vkcxrus3ohy"
+                },
+                "mimeType": "image/jpeg",
+                "size": 195518
+              },
+              "alt": "",
+              "aspectRatio": {
+                "width": 886,
+                "height": 898
+              }
+            }
+          ]
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5tn2pnt52xa",
+          "rkey": "3n5tn2pnt52xa"
+        }
+      ],
+      "failure_stage": "VERIFY",
+      "next_retry_at": "2026-12-29T22:05:47.135443Z"
     }
   }
 }
