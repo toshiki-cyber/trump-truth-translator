@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117373388463106981",
-    "https://www.trumpstruth.org/statuses/42084",
-    "truth:117374600935041605",
     "https://www.trumpstruth.org/statuses/42088",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117374600935041605",
     "truth:117374601736336522",
@@ -5000,45 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44121",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg",
     "truth:117871228513031271",
-    "https://www.trumpstruth.org/statuses/44119"
+    "https://www.trumpstruth.org/statuses/44119",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19331/ba0366d611e9d1f2-783d90bfc069.jpg",
+    "truth:117871228995453942",
+    "https://www.trumpstruth.org/statuses/44118"
   ],
   "posts": {
-    "truth:117569336938341217": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43494",
-      "source_text": "<p>NEWSMAX: “Trump is a Winner, and he’s right on Iran!”</p>",
-      "published": "Fri, 06 Nov 2026 11:48:32 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-06T12:55:38.063276Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43494",
-      "first_seen": "2026-11-06T12:25:37.203313Z",
-      "no_media_confirmations": 4,
-      "failure_reason": null,
-      "fingerprint": "fp:NEWSMAX: “Trump is a Winner, and he’s right on Iran!”",
-      "truth_social_id": "117569336938341217",
-      "source_fingerprint": "fp:NEWSMAX: “Trump is a Winner, and he’s right on Iran!”",
-      "media_identity": "attachment:117569336938341217:",
-      "translation": "ニューズマックス：「トランプは勝者だ。そしてイランについても彼は正しい！」",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzncskmnw2mp",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3mzncskmnw2mp",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "ニューズマックス：「トランプは勝者だ。そしてイランについても彼は正しい！」",
-        "createdAt": "2026-11-06T12:45:41.539698Z",
-        "langs": [
-          "ja"
-        ]
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzncskmnw2mp",
-          "rkey": "3mzncskmnw2mp"
-        }
-      ]
-    },
     "truth:117570819049322754": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20618,6 +20582,22 @@
       "failure_reason": null,
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg",
       "truth_social_id": "117871228513031271",
+      "translation": ""
+    },
+    "truth:117871228995453942": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44118",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19331/ba0366d611e9d1f2-783d90bfc069.jpg\">View image</a></p>",
+      "published": "Tue, 29 Dec 2026 19:23:39 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-29T20:00:40.501870Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44118",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19331/ba0366d611e9d1f2-783d90bfc069.jpg",
+      "media_identity": "attachment:117871228995453942:ba0366d611e9d1f2.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19331/ba0366d611e9d1f2-783d90bfc069.jpg",
+      "truth_social_id": "117871228995453942",
       "translation": ""
     },
     "truth:117847642946250770": {
@@ -45110,16 +45090,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 71.8MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
-    },
-    "truth:117871228995453942": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44118",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19331/ba0366d611e9d1f2-783d90bfc069.jpg\">View image</a></p>",
-      "published": "Tue, 29 Dec 2026 19:23:39 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-29T19:25:27.976881Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44118"
     }
   }
 }
