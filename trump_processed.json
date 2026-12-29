@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117372766735299421",
-    "https://www.trumpstruth.org/statuses/42083",
-    "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117372766735299421",
     "truth:117372767454121009",
     "https://www.trumpstruth.org/statuses/42082",
     "fp:Thank you Oklahoma! President DONALD J. TRUMP",
@@ -5000,45 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44117",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19335/aa79d86b6f5efba2-e2735b76e1ac.jpg",
     "truth:117871227182127455",
-    "https://www.trumpstruth.org/statuses/44122"
+    "https://www.trumpstruth.org/statuses/44122",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19333/c21de84f47d42423-748cb5751a48.jpg",
+    "truth:117871227878130682",
+    "https://www.trumpstruth.org/statuses/44120"
   ],
   "posts": {
-    "truth:117566560747501657": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43492",
-      "source_text": "<p>The Stock Market crashed today because the Dumocrats had a big Tuesday — So sad to see, you only have yourselves to blame! President DONALD J. TRUMP</p>",
-      "published": "Fri, 06 Nov 2026 00:02:31 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-06T01:25:40.616240Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43492",
-      "first_seen": "2026-11-06T00:50:38.672695Z",
-      "no_media_confirmations": 4,
-      "failure_reason": null,
-      "fingerprint": "fp:The Stock Market crashed today because the Dumocrats had a big Tuesday — So sad to see, you only have yourselves to blame! President DONALD J. TRUMP",
-      "truth_social_id": "117566560747501657",
-      "source_fingerprint": "fp:The Stock Market crashed today because the Dumocrats had a big Tuesday — So sad to see, you only have yourselves to blame! President DONALD J. TRUMP",
-      "media_identity": "attachment:117566560747501657:",
-      "translation": "今日、株式市場が暴落したのはデモクラット（民主党）が火曜日に大きな成功を収めたからだ。悲しいことだが、責任は自分たちにある！ドナルド・J・トランプ大統領",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzm3e3q25cz6",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3mzm3e3q25cz6",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "今日、株式市場が暴落したのはデモクラット（民主党）が火曜日に大きな成功を収めたからだ。悲しいことだが、責任は自分たちにある！ドナルド・J・トランプ大統領",
-        "createdAt": "2026-11-06T01:15:40.631582Z",
-        "langs": [
-          "ja"
-        ]
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzm3e3q25cz6",
-          "rkey": "3mzm3e3q25cz6"
-        }
-      ]
-    },
     "truth:117566606657912243": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20605,6 +20569,22 @@
           "rkey": "3n5tewdu7hkyi"
         }
       ]
+    },
+    "truth:117871227878130682": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44120",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19333/c21de84f47d42423-748cb5751a48.jpg\">View image</a></p>",
+      "published": "Tue, 29 Dec 2026 19:23:22 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-29T19:45:33.990850Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44120",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19333/c21de84f47d42423-748cb5751a48.jpg",
+      "media_identity": "attachment:117871227878130682:c21de84f47d42423.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19333/c21de84f47d42423-748cb5751a48.jpg",
+      "truth_social_id": "117871227878130682",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45227,16 +45207,6 @@
       ],
       "failure_stage": "VERIFY",
       "next_retry_at": "2026-12-29T19:45:36.914012Z"
-    },
-    "truth:117871227878130682": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44120",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19333/c21de84f47d42423-748cb5751a48.jpg\">View image</a></p>",
-      "published": "Tue, 29 Dec 2026 19:23:22 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-29T19:25:27.977076Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44120"
     },
     "truth:117871228513031271": {
       "post_status": "DISCOVERED",
