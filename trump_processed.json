@@ -45169,19 +45169,20 @@
     },
     "truth:117869486558353463": {
       "post_status": "RETRY",
-      "media_state": "PENDING",
+      "media_state": "READY",
       "status_url": "https://www.trumpstruth.org/statuses/44115",
       "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4\">View video</a></p>",
       "published": "Tue, 29 Dec 2026 12:00:32 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-29T12:05:49.924311Z",
+      "updated_at": "2026-12-29T12:15:53.899328Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44115",
       "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4",
-      "media_identity": "attachment:117869486558353463:395adddc40c7c1e0.mp4",
-      "failure_reason": "動画取得・検証失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/869/025/585/914/595/original/395adddc40c7c1e0.mp4",
+      "media_identity": "attachment:117869486558353463:395adddc40c7c1e0-e60e1f4c1f2b.mp4",
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19330/395adddc40c7c1e0-e60e1f4c1f2b.mp4",
       "truth_social_id": "117869486558353463",
-      "next_retry_at": "2026-12-29T12:10:49.924331Z"
+      "failure_reason": "Blueskyメディアアップロード失敗: 502 Server Error: Bad Gateway for url: https://video.bsky.app/xrpc/app.bsky.video.getJobStatus?jobId=dcpq8tboq7qc73avugtg",
+      "retry_count": 1,
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-29T12:20:53.899344Z"
     }
   }
 }
