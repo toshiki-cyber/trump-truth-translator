@@ -45112,6 +45112,22 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 71.8MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
+    },
+    "truth:117870040941951467": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44116",
+      "source_text": "<p>The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exchanged and released in Belarus on December 30th and 31st, and are expected to be HOME in time for the New Year.<br /> <br />This will complete the LARGEST Prisoner Exchange of this terrible War, made possible through the Diplomatic Efforts of the United States, and me, as your President. I want to thank President Lukashenko, of Belarus, for his assistance in hosting the Exchange, and Presidents Putin and Zelenskyy for their commitment to making this happen.<br /> <br />Thousands of families who have endured so much will finally be reunited with their loved ones this Holiday Season. These beautiful and emotional reunions are a powerful reminder of what can be achieved through Diplomacy. Now, let’s END THE WAR!<br /> <br />The Christmas Ceasefire was another very positive step. The NEW YEAR’S CEASEFIRE will begin on December 31st at 12:01 A.M., Moscow time. I expect both sides to fully honor their agreed commitments.<br /> <br />We will continue working to bring more people HOME, STOP THE KILLING and, ultimately, achieve a LASTING PEACE between Russia and Ukraine! President DONALD J. TRUMP</p>",
+      "published": "Tue, 29 Dec 2026 14:21:31 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-29T14:25:49.834367Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44116",
+      "first_seen": "2026-12-29T14:25:49.834333Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:The final 1,400 Prisoners of War covered by the Agreement my Team negotiated in Abu Dhabi between Russia and Ukraine (700 from each side) will be exch",
+      "next_retry_at": "2026-12-29T14:30:49.834374Z",
+      "truth_social_id": "117870040941951467"
     }
   }
 }
