@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117373586079029403",
-    "https://www.trumpstruth.org/statuses/42086",
-    "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117373336850052625Why would the Governor of New York, Kathy Hochul, appoint a Corrupt Prose",
     "truth:117373388463106981",
     "https://www.trumpstruth.org/statuses/42084",
     "truth:117374600935041605",
@@ -5000,27 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44120",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19334/37dabdeff4321ebf-ae05313a4277.jpg",
     "truth:117871227374314970",
-    "https://www.trumpstruth.org/statuses/44121"
+    "https://www.trumpstruth.org/statuses/44121",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg",
+    "truth:117871228513031271",
+    "https://www.trumpstruth.org/statuses/44119"
   ],
   "posts": {
-    "truth:117569389226840480": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43495",
-      "source_text": "<p>As President, I am 100% in favor of Super Intelligence (SI), and will work with the many States in the U.S. that want to become RICH by having them. They are GOLD, and only foolish leadership will say “NO” to the riches they bring! President DJT</p>",
-      "published": "Fri, 06 Nov 2026 12:01:50 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-11-06T12:50:42.233495Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43495",
-      "first_seen": "2026-11-06T12:25:38.281409Z",
-      "no_media_confirmations": 3,
-      "failure_reason": null,
-      "fingerprint": "fp:As President, I am 100% in favor of Super Intelligence (SI), and will work with the many States in the U.S. that want to become RICH by having them. T",
-      "truth_social_id": "117569389226840480",
-      "source_fingerprint": "fp:As President, I am 100% in favor of Super Intelligence (SI), and will work with the many States in the U.S. that want to become RICH by having them. T",
-      "media_identity": "attachment:117569389226840480:",
-      "translation": "大統領として、私はスーパーインテリジェンス（SI）に100％賛成であり、それを持つことで豊かになりたいと考える米国の多くの州と協力する。それらはGOLDであり、それらがもたらす富に「ノー」と言うのは愚かなリーダーシップだけだ！大統領 DJT"
-    },
     "truth:117569336938341217": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20621,6 +20603,22 @@
           "rkey": "3n5tewgnoqk4x"
         }
       ]
+    },
+    "truth:117871228513031271": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44119",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg\">View image</a></p>",
+      "published": "Tue, 29 Dec 2026 19:23:32 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-29T19:55:36.373656Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44119",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg",
+      "media_identity": "attachment:117871228513031271:07c52828077b6c4b.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg",
+      "truth_social_id": "117871228513031271",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45112,16 +45110,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 71.8MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/864/377/995/170/739/original/850fbfab3488d0c1.mp4",
       "retry_count": 1,
       "next_retry_at": "2026-12-28T22:05:49.699725Z"
-    },
-    "truth:117871228513031271": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44119",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19332/07c52828077b6c4b-8bf306763eea.jpg\">View image</a></p>",
-      "published": "Tue, 29 Dec 2026 19:23:32 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-29T19:25:27.976978Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44119"
     },
     "truth:117871228995453942": {
       "post_status": "DISCOVERED",
