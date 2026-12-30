@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:Newt Gingrich has written an incredible new book, “America's Golden Age: Trumpism and an Era of Limitless Possibilities.” From the very beginning, New",
-    "truth:117374710858193847",
-    "https://www.trumpstruth.org/statuses/42092",
     "fp:Dr. Marc Siegel has written a beautiful new book, “The Angels Among Us: How God’s Messengers Play a Role in Healing.” Through the power of individual ",
     "truth:117374723143795331",
     "https://www.trumpstruth.org/statuses/42096",
@@ -5000,79 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44124",
     "fp:I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be do",
     "truth:117875578860643972",
-    "https://www.trumpstruth.org/statuses/44126"
+    "https://www.trumpstruth.org/statuses/44126",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19340/bb6cfc88fd94c26f-3d8f977255ab.jpg",
+    "truth:117877736746332124",
+    "https://www.trumpstruth.org/statuses/44128"
   ],
   "posts": {
-    "truth:117572967883828397": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43501",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg\">View image</a></p>",
-      "published": "Sat, 07 Nov 2026 03:11:56 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-07T04:36:07.801637Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43501",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg",
-      "media_identity": "attachment:117572967883828397:66610edadbc16cae.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg",
-      "truth_social_id": "117572967883828397",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzowfptfmsrb",
-      "expected_embed": "images",
-      "expected_images": 1,
-      "root_rkey": "3mzowfptfmsrb",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg",
-        "createdAt": "2026-11-07T04:26:09.720663Z",
-        "langs": [
-          "ja"
-        ],
-        "facets": [
-          {
-            "$type": "app.bsky.richtext.facet",
-            "index": {
-              "$type": "app.bsky.richtext.facet#byteSlice",
-              "byteStart": 0,
-              "byteEnd": 100
-            },
-            "features": [
-              {
-                "$type": "app.bsky.richtext.facet#link",
-                "uri": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18896/66610edadbc16cae-271e860e2d99.jpg"
-              }
-            ]
-          }
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.images",
-          "images": [
-            {
-              "image": {
-                "$type": "blob",
-                "ref": {
-                  "$link": "bafkreifqth3prr5uutelf2r3kz24batarigbvj7weyoks3romk57xi625q"
-                },
-                "mimeType": "image/jpeg",
-                "size": 92403
-              },
-              "alt": "",
-              "aspectRatio": {
-                "width": 632,
-                "height": 784
-              }
-            }
-          ]
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzowfptfmsrb",
-          "rkey": "3mzowfptfmsrb"
-        }
-      ]
-    },
     "truth:117572971236611756": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20665,6 +20595,22 @@
       "source_fingerprint": "fp:I just spoke to President Vladimir Putin concerning the War with Russia and Ukraine. He has just released 1,000 prisoners, and will additionally be do",
       "media_identity": "attachment:117875578860643972:",
       "translation": "ウラジーミル・プーチン大統領とロシア・ウクライナ戦争について電話会談を行ったばかりだ。大統領はたった今1,000人の囚人を釈放し、さらに双方から702人ずつ、計1,404人の捕虜交換を行うことになっている。これらすべてが新年を迎える前に完了し、あまりにも多くの苦難を味わってきた誰もが家族のもとに帰れるようになることを喜んで報告する。それは明日行われる。プーチン大統領は戦争を終わらせ、平和を見たいと強く望んでいるという強い確信を抱いている。同様に、欧州の指導者たちも平和を望んでいる。それは強力な組み合わせだ！この件への関心に感謝する。\nドナルド・J・トランプ大統領"
+    },
+    "truth:117877736746332124": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44128",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19340/bb6cfc88fd94c26f-3d8f977255ab.jpg\">View image</a></p>",
+      "published": "Wed, 30 Dec 2026 22:58:40 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-30T23:10:31.064237Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44128",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19340/bb6cfc88fd94c26f-3d8f977255ab.jpg",
+      "media_identity": "attachment:117877736746332124:bb6cfc88fd94c26f.jpeg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19340/bb6cfc88fd94c26f-3d8f977255ab.jpg",
+      "truth_social_id": "117877736746332124",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45304,16 +45250,6 @@
         }
       ],
       "next_retry_at": "2026-12-30T23:10:56.629918Z"
-    },
-    "truth:117877736746332124": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44128",
-      "source_text": "<p></p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/877/736/606/285/702/original/bb6cfc88fd94c26f.jpeg\">View image</a></p>",
-      "published": "Wed, 30 Dec 2026 22:58:40 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-30T23:00:42.272591Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44128"
     }
   }
 }
