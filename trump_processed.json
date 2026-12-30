@@ -45163,16 +45163,16 @@
       "status_url": "https://www.trumpstruth.org/statuses/44125",
       "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19338/452b4636856933d6-1b6e07a51346.mp4\">View video</a></p>",
       "published": "Wed, 30 Dec 2026 04:18:38 +0000",
-      "updated_at": "2026-12-30T15:25:35.933364Z",
+      "updated_at": "2026-12-30T21:30:33.394818Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44125",
       "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19338/452b4636856933d6-1b6e07a51346.mp4",
       "media_identity": "attachment:117873332616341920:452b4636856933d6-1b6e07a51346.mp4",
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19338/452b4636856933d6-1b6e07a51346.mp4",
       "truth_social_id": "117873332616341920",
       "failure_reason": "Blueskyメディアアップロード失敗: Bluesky動画送信失敗 (HTTP 400): {\"did\":\"\",\"error\":\"video duration (638.62 sec) is longer than the maximum allowed duration (600 sec)\",\"jobId\":\"\",\"state\":\"\"}\n",
-      "retry_count": 8,
+      "retry_count": 9,
       "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-30T21:25:35.933384Z"
+      "next_retry_at": "2026-12-31T03:30:33.394834Z"
     }
   }
 }
