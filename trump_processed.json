@@ -45164,18 +45164,18 @@
       "status_url": "https://www.trumpstruth.org/statuses/44129",
       "source_text": "<p>RT <span class=\"h-card\"><a href=\"https://truthsocial.com/@Schoenlaw\" rel=\"nofollow\">@<span>Schoenlaw</span></a></span><a href=\"https://www.facebook.com/share/r/1JN5kSQg1z/?mibextid=wwXIfr\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">facebook.com/share/r/1JN5kSQg1</span><span class=\"invisible\">z/?mibextid=wwXIfr</span></a></p><p>Reposted <a href=\"https://www.trumpstruth.org/statuses/44130\">Schoenlaw</a></p><blockquote><p><a href=\"https://www.facebook.com/share/r/1JN5kSQg1z/?mibextid=wwXIfr\" rel=\"nofollow\"><span class=\"invisible\">https://www.</span><span class=\"ellipsis\">facebook.com/share/r/1JN5kSQg1</span><span class=\"invisible\">z/?mibextid=wwXIfr</span></a></p></blockquote>",
       "published": "Thu, 31 Dec 2026 02:53:58 +0000",
-      "retry_count": 2,
-      "updated_at": "2026-12-31T03:27:44.274798Z",
+      "retry_count": 3,
+      "updated_at": "2026-12-31T03:42:47.447400Z",
       "feed_post_id": "https://www.trumpstruth.org/statuses/44129",
       "first_seen": "2026-12-31T02:55:26.539690Z",
-      "no_media_confirmations": 4,
+      "no_media_confirmations": 5,
       "failure_reason": "翻訳結果に日本語がない",
       "fingerprint": "fp:RT \nhttps://truthsocial.com/@Schoenlaw\nhttps://www.facebook.com/share/r/1JN5kSQg1z/?mibextid=wwXIfr\nReposted \nhttps://www.trumpstruth.org/statuses/441",
       "truth_social_id": "117872638649519719",
       "source_fingerprint": "fp:RT \nhttps://truthsocial.com/@Schoenlaw\nhttps://www.facebook.com/share/r/1JN5kSQg1z/?mibextid=wwXIfr\nReposted \nhttps://www.trumpstruth.org/statuses/441",
       "media_identity": "attachment:117872638649519719:",
       "failure_stage": "TRANSLATION",
-      "next_retry_at": "2026-12-31T03:37:44.274808Z"
+      "next_retry_at": "2026-12-31T04:02:47.447411Z"
     }
   }
 }
