@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:I am pleased to announce that my Administration will, immediately, begin sending “Checks” of nearly $100 to over 20 MILLION wonderful Seniors to help ",
-    "truth:117374727722154598",
-    "https://www.trumpstruth.org/statuses/42093",
     "fp:The Democrat Social Agenda would cost Americans TRILLIONS of Dollars if they were elected to Office. America as we know it would be completely destroy",
     "truth:117374767217423174",
     "https://www.trumpstruth.org/statuses/42097",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44131",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
     "truth:117882336072961049",
-    "https://www.trumpstruth.org/statuses/44133"
+    "https://www.trumpstruth.org/statuses/44133",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19342/dc90db74975fcdb6-114fc5692ad1.jpg",
+    "truth:117882337545287492",
+    "https://www.trumpstruth.org/statuses/44132"
   ],
   "posts": {
-    "truth:117576237317240178": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43506",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18901/5f57770dfa2daa33-3a5b163ec5fd.mp4\">View video</a></p>",
-      "published": "Sat, 07 Nov 2026 17:03:23 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-07T18:26:55.999096Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43506",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18901/5f57770dfa2daa33-3a5b163ec5fd.mp4",
-      "media_identity": "attachment:117576237317240178:5f57770dfa2daa33-3a5b163ec5fd.mp4",
-      "failure_reason": null,
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18901/5f57770dfa2daa33-3a5b163ec5fd.mp4",
-      "truth_social_id": "117576237317240178",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18901/5f57770dfa2daa33-3a5b163ec5fd.mp4"
-    },
     "truth:117576238725728602": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20712,6 +20696,22 @@
       "failure_reason": null,
       "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
       "truth_social_id": "117882336072961049",
+      "translation": ""
+    },
+    "truth:117882337545287492": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44132",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19342/dc90db74975fcdb6-114fc5692ad1.jpg\">View image</a></p>",
+      "published": "Thu, 31 Dec 2026 18:28:42 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-31T19:00:25.668248Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44132",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19342/dc90db74975fcdb6-114fc5692ad1.jpg",
+      "media_identity": "attachment:117882337545287492:dc90db74975fcdb6.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19342/dc90db74975fcdb6-114fc5692ad1.jpg",
+      "truth_social_id": "117882337545287492",
       "translation": ""
     },
     "truth:117847642946250770": {
@@ -45221,16 +45221,6 @@
       "retry_count": 12,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2026-12-31T21:45:29.744772Z"
-    },
-    "truth:117882337545287492": {
-      "post_status": "DISCOVERED",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44132",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19342/dc90db74975fcdb6-114fc5692ad1.jpg\">View image</a></p>",
-      "published": "Thu, 31 Dec 2026 18:28:42 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-12-31T18:45:29.436029Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44132"
     }
   }
 }
