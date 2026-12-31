@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:Highly Respected and very popular Oklahoma State Auditor, Cindy Byrd, is running to be next State Treasurer of Oklahoma, a place I love and WON BIG, w",
-    "truth:117374725939253690",
-    "https://www.trumpstruth.org/statuses/42094",
     "fp:I am pleased to announce that my Administration will, immediately, begin sending “Checks” of nearly $100 to over 20 MILLION wonderful Seniors to help ",
     "truth:117374727722154598",
     "https://www.trumpstruth.org/statuses/42093",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44129",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19341/cd0383d5134d5961-0d1804ef253c.jpg",
     "truth:117881302998171390",
-    "https://www.trumpstruth.org/statuses/44131"
+    "https://www.trumpstruth.org/statuses/44131",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
+    "truth:117882336072961049",
+    "https://www.trumpstruth.org/statuses/44133"
   ],
   "posts": {
-    "truth:117575684780434068": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43504",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18899/38cdeb702635c596-00946487bfbe.jpg\">View image</a></p>",
-      "published": "Sat, 07 Nov 2026 14:42:52 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-07T16:41:09.339408Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43504",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18899/38cdeb702635c596-00946487bfbe.jpg",
-      "media_identity": "attachment:117575684780434068:38cdeb702635c596.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18899/38cdeb702635c596-00946487bfbe.jpg",
-      "truth_social_id": "117575684780434068",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18899/38cdeb702635c596-00946487bfbe.jpg"
-    },
     "truth:117576237317240178": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20713,6 +20697,22 @@
           "rkey": "3n5xu4cbnucpd"
         }
       ]
+    },
+    "truth:117882336072961049": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44133",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg\">View image</a></p>",
+      "published": "Thu, 31 Dec 2026 18:28:20 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-31T18:55:24.150239Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44133",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
+      "media_identity": "attachment:117882336072961049:f9d0d45fb9a51702.jpg",
+      "failure_reason": null,
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
+      "truth_social_id": "117882336072961049",
+      "translation": ""
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45221,23 +45221,6 @@
       "retry_count": 12,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2026-12-31T21:45:29.744772Z"
-    },
-    "truth:117882336072961049": {
-      "post_status": "RETRY",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44133",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg\">View image</a></p>",
-      "published": "Thu, 31 Dec 2026 18:28:20 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-12-31T18:45:30.247623Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44133",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
-      "media_identity": "attachment:117882336072961049:f9d0d45fb9a51702.jpg",
-      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/882/335/894/710/495/small/f9d0d45fb9a51702.jpg",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19343/f9d0d45fb9a51702-3706d231e50b.jpg",
-      "truth_social_id": "117882336072961049",
-      "failure_stage": "MEDIA_UPLOAD",
-      "next_retry_at": "2026-12-31T18:50:30.247642Z"
     },
     "truth:117882337545287492": {
       "post_status": "DISCOVERED",
