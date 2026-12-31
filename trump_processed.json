@@ -45221,6 +45221,33 @@
       "retry_count": 12,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2026-12-31T21:45:29.744772Z"
+    },
+    "truth:117882535897213269": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44135",
+      "source_text": "<p>The United States is winning like never before! President DONALD J. TRUMP</p><p><a href=\"https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/882/440/642/300/093/original/470d7eb978036ed4.jpg\">View image</a></p>",
+      "published": "Thu, 31 Dec 2026 19:19:09 +0000",
+      "retry_count": 1,
+      "updated_at": "2026-12-31T19:30:26.136200Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44135",
+      "source_fingerprint": "fp:The United States is winning like never before! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachmen",
+      "media_identity": "attachment:117882535897213269:470d7eb978036ed4.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/882/440/642/300/093/small/470d7eb978036ed4.jpg",
+      "fingerprint": "fp:The United States is winning like never before! President DONALD J. TRUMP\nhttps://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachmen",
+      "truth_social_id": "117882535897213269",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2026-12-31T19:35:26.136211Z"
+    },
+    "truth:117882536901441330": {
+      "post_status": "DISCOVERED",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44134",
+      "source_text": "<p>The story about me receiving “graphic war pornography” of people and soldiers being vaporized, as though I enjoy it, is FAKE NEWS! Not only don’t I receive it, if I did, I would be repulsed. These are all made up stories by people that want to remain relevant, but have lost such credibility that they can’t. It’s important for me to respond to these things, even though there should be no reason to do so. In referring to Iran, we’ve lost 18 people over a very long period of time, as opposed to hundreds of thousands of people being lost in other Wars, and I’ve won the Wars in both Venezuela and Iran. See chart attached. Don’t believe these people that have lost their prestige and relevance. They are a waste of time, and grasping at straws. These are made up stories, FICTION, and that’s not what MAGA is all about! President DONALD J. TRUMP</p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19344/e4773e6b3ec2bc82-be32d2117fd4.jpg\">View image</a></p>",
+      "published": "Thu, 31 Dec 2026 19:19:24 +0000",
+      "retry_count": 0,
+      "updated_at": "2026-12-31T19:30:25.454658Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44134"
     }
   }
 }
