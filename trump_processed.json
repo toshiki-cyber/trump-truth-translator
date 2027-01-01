@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "fp:Roger Stone: Donald Trump is the Greatest Campaigner in the History of the Republican Party: \nhttps://rumble.com/v7gauli-roger-stone-donald-trump-is-t",
-    "truth:117376675283821396",
-    "https://www.trumpstruth.org/statuses/42102",
     "truth:117376697000958924",
     "https://www.trumpstruth.org/statuses/42110",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117376697000958924",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44136",
     "fp:Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremis",
     "truth:117883591863130778",
-    "https://www.trumpstruth.org/statuses/44137"
+    "https://www.trumpstruth.org/statuses/44137",
+    "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
+    "truth:117884249988458670",
+    "https://www.trumpstruth.org/statuses/44138"
   ],
   "posts": {
-    "truth:117576893933424183": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43512",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4\">View video</a></p>",
-      "published": "Sat, 07 Nov 2026 19:50:23 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-07T20:36:23.026250Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43512",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4",
-      "media_identity": "attachment:117576893933424183:d4316f56c017cd87-9bb4901f0293.mov",
-      "failure_reason": null,
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4",
-      "truth_social_id": "117576893933424183",
-      "translation": "https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4"
-    },
     "truth:117576894858031741": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20787,6 +20771,56 @@
         {
           "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5yun5nhxccl",
           "rkey": "3n5yun5nhxccl"
+        }
+      ]
+    },
+    "truth:117884249988458670": {
+      "post_status": "POSTED",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44138",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4\">View video</a></p>",
+      "published": "Fri, 01 Jan 2027 02:35:04 +0000",
+      "updated_at": "2027-01-01T03:00:28.744297Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44138",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
+      "media_identity": "attachment:117884249988458670:f971e7e1aaa0e0be-26e22b743df5.mp4",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
+      "truth_social_id": "117884249988458670",
+      "failure_reason": null,
+      "retry_count": 1,
+      "translation": "",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
+      "expected_embed": "video",
+      "expected_images": 0,
+      "root_rkey": "3n5z5ygmwz22l",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "",
+        "createdAt": "2027-01-01T02:50:44.983227Z",
+        "langs": [
+          "ja"
+        ],
+        "embed": {
+          "$type": "app.bsky.embed.video",
+          "video": {
+            "$type": "blob",
+            "ref": {
+              "$link": "bafkreieidix6jpghuawcy22a75nrwxlx2o6qo42fna526xcp3hk4ynu7vm"
+            },
+            "mimeType": "video/mp4",
+            "size": 22514849
+          },
+          "alt": "",
+          "aspectRatio": {
+            "width": 1919,
+            "height": 1012
+          }
+        }
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
+          "rkey": "3n5z5ygmwz22l"
         }
       ]
     },
@@ -45297,125 +45331,6 @@
       "retry_count": 13,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2027-01-01T03:45:51.006608Z"
-    },
-    "truth:117884249988458670": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/44138",
-      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4\">View video</a></p>",
-      "published": "Fri, 01 Jan 2027 02:35:04 +0000",
-      "updated_at": "2027-01-01T02:50:52.938765Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44138",
-      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
-      "media_identity": "attachment:117884249988458670:f971e7e1aaa0e0be-26e22b743df5.mp4",
-      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
-      "truth_social_id": "117884249988458670",
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "retry_count": 1,
-      "translation": "",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
-          "cid": "bafyreifdkzryvelhgepukmytvvceqhh273duvq2njyrwbjlhun6kdygqtq"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
-          "cid": "bafyreifdkzryvelhgepukmytvvceqhh273duvq2njyrwbjlhun6kdygqtq"
-        },
-        "next_index": 1,
-        "last_rkey": "3n5z5ygmwz22l",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2027-01-01T02:50:44.983227Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.video",
-            "video": {
-              "$type": "blob",
-              "ref": {
-                "$link": "bafkreieidix6jpghuawcy22a75nrwxlx2o6qo42fna526xcp3hk4ynu7vm"
-              },
-              "mimeType": "video/mp4",
-              "size": 22514849
-            },
-            "alt": "",
-            "aspectRatio": {
-              "width": 1919,
-              "height": 1012
-            }
-          }
-        },
-        "root_rkey": "3n5z5ygmwz22l",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "",
-          "createdAt": "2027-01-01T02:50:44.983227Z",
-          "langs": [
-            "ja"
-          ],
-          "embed": {
-            "$type": "app.bsky.embed.video",
-            "video": {
-              "$type": "blob",
-              "ref": {
-                "$link": "bafkreieidix6jpghuawcy22a75nrwxlx2o6qo42fna526xcp3hk4ynu7vm"
-              },
-              "mimeType": "video/mp4",
-              "size": 22514849
-            },
-            "alt": "",
-            "aspectRatio": {
-              "width": 1919,
-              "height": 1012
-            }
-          }
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
-            "rkey": "3n5z5ygmwz22l"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
-      "expected_embed": "video",
-      "expected_images": 0,
-      "root_rkey": "3n5z5ygmwz22l",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "",
-        "createdAt": "2027-01-01T02:50:44.983227Z",
-        "langs": [
-          "ja"
-        ],
-        "embed": {
-          "$type": "app.bsky.embed.video",
-          "video": {
-            "$type": "blob",
-            "ref": {
-              "$link": "bafkreieidix6jpghuawcy22a75nrwxlx2o6qo42fna526xcp3hk4ynu7vm"
-            },
-            "mimeType": "video/mp4",
-            "size": 22514849
-          },
-          "alt": "",
-          "aspectRatio": {
-            "width": 1919,
-            "height": 1012
-          }
-        }
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n5z5ygmwz22l",
-          "rkey": "3n5z5ygmwz22l"
-        }
-      ],
-      "failure_stage": "VERIFY",
-      "next_retry_at": "2027-01-01T02:55:52.938788Z"
     }
   }
 }
