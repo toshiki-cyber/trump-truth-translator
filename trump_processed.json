@@ -45277,6 +45277,22 @@
       "retry_count": 13,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2027-01-01T03:45:51.006608Z"
+    },
+    "truth:117883591863130778": {
+      "post_status": "RETRY",
+      "media_state": "PENDING",
+      "status_url": "https://www.trumpstruth.org/statuses/44137",
+      "source_text": "<p>Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremist or seditious organizations operating inside the United States, including those of foreign origin, from illegally conspiring with the Communist Regime in Cuba or, from illegally seeking to overthrow the U.S. system of Government with Communism. President DONALD J. TRUMP</p>",
+      "published": "Thu, 31 Dec 2026 23:47:42 +0000",
+      "retry_count": 1,
+      "updated_at": "2027-01-01T00:05:26.194564Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44137",
+      "first_seen": "2027-01-01T00:05:26.194530Z",
+      "no_media_confirmations": 1,
+      "failure_reason": "メディアなしの確認猶予中",
+      "fingerprint": "fp:Today I proudly signed an Order implementing the Communist Control Act, Bipartisan Legislation enacted under President Eisenhower, to prevent extremis",
+      "next_retry_at": "2027-01-01T00:10:26.194572Z",
+      "truth_social_id": "117883591863130778"
     }
   }
 }
