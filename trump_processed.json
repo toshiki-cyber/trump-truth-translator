@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "truth:117376697000958924",
-    "https://www.trumpstruth.org/statuses/42110",
-    "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117376697000958924",
     "truth:117376700640782000",
     "https://www.trumpstruth.org/statuses/42109",
     "truth:117376705404850468",
@@ -5000,25 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44137",
     "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19346/f971e7e1aaa0e0be-26e22b743df5.mp4",
     "truth:117884249988458670",
-    "https://www.trumpstruth.org/statuses/44138"
+    "https://www.trumpstruth.org/statuses/44138",
+    "fp:HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been ",
+    "truth:117887045851457218",
+    "https://www.trumpstruth.org/statuses/44139"
   ],
   "posts": {
-    "truth:117576894858031741": {
-      "post_status": "POSTED",
-      "media_state": "READY",
-      "status_url": "https://www.trumpstruth.org/statuses/43511",
-      "source_text": "<p><span><br />RT: https://truthsocial.com/users/realDonaldTrump/statuses/117576893933424183</span></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18904/72cd2858bf1842b9-39db6bce4383.jpg\">View image</a></p><p>Quoted <a href=\"https://www.trumpstruth.org/statuses/43512\">Donald J. Trump</a></p><blockquote><p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4\">View video</a></p></blockquote>",
-      "published": "Sat, 07 Nov 2026 19:50:37 +0000",
-      "retry_count": 0,
-      "updated_at": "2026-11-07T20:41:08.826777Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43511",
-      "source_fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117576893933424183https://truth-archive.us-iad-1.linodeobjects.com/attachments/18904/72cd28",
-      "media_identity": "attachment:117576894858031741:72cd2858bf1842b9.jpg",
-      "failure_reason": null,
-      "fingerprint": "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117576893933424183https://truth-archive.us-iad-1.linodeobjects.com/attachments/18904/72cd28",
-      "truth_social_id": "117576894858031741",
-      "translation": "https://truthsocial.com/users/realDonaldTrump/statuses/117576893933424183https://truth-archive.us-iad-1.linodeobjects.com/attachments/18904/72cd2858bf1842b9-39db6bce4383.jpgQuoted\nhttps://www.trumpstruth.org/statuses/43512https://truth-archive.us-iad-1.linodeobjects.com/attachments/18905/browser-safe.mp4"
-    },
     "truth:117576962903788046": {
       "post_status": "POSTED",
       "media_state": "READY",
@@ -20823,6 +20807,24 @@
           "rkey": "3n5z5ygmwz22l"
         }
       ]
+    },
+    "truth:117887045851457218": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44139",
+      "source_text": "<p>HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP</p>",
+      "published": "Fri, 01 Jan 2027 14:26:05 +0000",
+      "retry_count": 2,
+      "updated_at": "2027-01-01T14:51:10.310736Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44139",
+      "first_seen": "2027-01-01T14:30:25.373049Z",
+      "no_media_confirmations": 3,
+      "failure_reason": null,
+      "fingerprint": "fp:HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been ",
+      "truth_social_id": "117887045851457218",
+      "source_fingerprint": "fp:HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been ",
+      "media_identity": "attachment:117887045851457218:",
+      "translation": "あけましておめでとう、みんな！可能性は素晴らしい、おそらく今まで以上に素晴らしい！我が国は「大暴れする」準備が完璧に整っている！国中至るところで何千もの企業、工場、プラントがオープンしており、これほど強固な財政状態にあったことはかつてない。共和党と民主党が団結できれば、記録が塗り替えられるだろう。できなければ、多くの時間が無駄になるが、世界は回り続ける。歴史上これほど重要な時期に大統領であることは、私の最大の光栄である。うまくいけば、これからの2年間は非常に、非常に特別なものになるだろう！ドナルド・J・トランプ大統領"
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45331,22 +45333,6 @@
       "retry_count": 15,
       "failure_stage": "MEDIA_UPLOAD",
       "next_retry_at": "2027-01-01T15:50:34.679079Z"
-    },
-    "truth:117887045851457218": {
-      "post_status": "RETRY",
-      "media_state": "PENDING",
-      "status_url": "https://www.trumpstruth.org/statuses/44139",
-      "source_text": "<p>HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been in a stronger financial position, with thousands of businesses, factories, and plants opening up all throughout the Country. If Republicans and Democrats can unify, Records will be broken. If not, lots of time will be wasted, but the World will go on. It is my Great Honor to be your President at such an important time in History. Hopefully, the next two years will turn out to be very, very special! President DONALD J. TRUMP</p>",
-      "published": "Fri, 01 Jan 2027 14:26:05 +0000",
-      "retry_count": 2,
-      "updated_at": "2027-01-01T14:35:26.170399Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44139",
-      "first_seen": "2027-01-01T14:30:25.373049Z",
-      "no_media_confirmations": 2,
-      "failure_reason": "メディアなしの確認猶予中",
-      "fingerprint": "fp:HAPPY NEW YEAR, EVERYONE! The potential is GREAT, maybe GREATER THAN EVER BEFORE! Our Country is perfectly set to “rock and roll!” We have never been ",
-      "next_retry_at": "2027-01-01T14:45:26.170410Z",
-      "truth_social_id": "117887045851457218"
     }
   }
 }
