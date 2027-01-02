@@ -1,9 +1,6 @@
 {
   "version": 2,
   "processed": [
-    "https://www.trumpstruth.org/statuses/42107",
-    "truth:117376707058642062",
-    "https://www.trumpstruth.org/statuses/42106",
     "fp:RT: https://truthsocial.com/users/realDonaldTrump/statuses/117376707058642062",
     "truth:117376709448414660",
     "https://www.trumpstruth.org/statuses/42105",
@@ -5000,45 +4997,12 @@
     "https://www.trumpstruth.org/statuses/44141",
     "fp:A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA\nThis evening, the United States struck the Islamic Republic of Iran in a m",
     "truth:117889134011222781",
-    "https://www.trumpstruth.org/statuses/44142"
+    "https://www.trumpstruth.org/statuses/44142",
+    "fp:There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of Wa",
+    "truth:117889632457081462",
+    "https://www.trumpstruth.org/statuses/44143"
   ],
   "posts": {
-    "truth:117576637813209602": {
-      "post_status": "POSTED",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/43509",
-      "source_text": "<p>The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. Please report them to the Department of Justice, IMMEDIATELY! If you would like, send them directly to me, your President. These SLEAZEBAGS should go to jail for what they are doing. The Senate must act, and stop being pushed around to the point of the Republican Party losing Elections, and worse! Likewise, the DOJ and House of Representatives. Thank you for your attention to this matter. President DONALD J. TRUMP</p>",
-      "published": "Sat, 07 Nov 2026 18:45:15 +0000",
-      "retry_count": 1,
-      "updated_at": "2026-11-07T21:01:09.782752Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/43509",
-      "first_seen": "2026-11-07T20:31:07.465918Z",
-      "no_media_confirmations": 4,
-      "failure_reason": null,
-      "fingerprint": "fp:The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. P",
-      "truth_social_id": "117576637813209602",
-      "source_fingerprint": "fp:The threats being made by the Democrat Party against innocent Republican Donors and Party Members are absolutely unprecedented, and totally illegal. P",
-      "media_identity": "attachment:117576637813209602:",
-      "translation": "民主党が無実の共和党献金者と党員に対して行っている脅迫は絶対に前代未聞であり、完全に違法である。司法省に直ちに報告してもらいたい。希望であれば、俺、お前たちの大統領に直接送ってくれ。このクズ野郎どもは自分たちがやっていることで獄に行くべきだ。上院は行動しなければならず、共和党が選挙で敗北し、その他にも悪いことが起きるまで押し回される状態から抜け出せよ。同様に、司法省と下院もだ。この問題への注視に感謝する。ドナルド・J・トランプ大統領",
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzqkkmdgmcy7",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3mzqkkmdgmcy7",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "民主党が無実の共和党献金者と党員に対して行っている脅迫は絶対に前代未聞であり、完全に違法である。司法省に直ちに報告してもらいたい。希望であれば、俺、お前たちの大統領に直接送ってくれ。このクズ野郎どもは自分たちがやっていることで獄に行くべきだ。上院は行動しなければならず、共和党が選挙で敗北し、その他にも悪いことが起きるまで押し回される状態から抜け出せよ。同様に、司法省と下院もだ。この問題への注視に感謝する。ドナルド・J・トランプ大統領",
-        "createdAt": "2026-11-07T20:51:14.553460Z",
-        "langs": [
-          "ja"
-        ]
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3mzqkkmdgmcy7",
-          "rkey": "3mzqkkmdgmcy7"
-        }
-      ]
-    },
     "truth:117576912671985823": {
       "post_status": "POSTED",
       "media_state": "NO_MEDIA",
@@ -20865,6 +20829,42 @@
       "source_fingerprint": "fp:A STATEMENT FROM DONALD J. TRUMP, PRESIDENT OF THE UNITED STATES OF AMERICA\nThis evening, the United States struck the Islamic Republic of Iran in a m",
       "media_identity": "attachment:117889134011222781:",
       "translation": "アメリカ合衆国大統領ドナルド・J・トランプからの声明\n今夜、アメリカ合衆国は、現代の軍事の歴史において滅多に見られない規模のミサイル、航空機、およびドローンによる攻撃をもって、イラン・イスラム共和国を攻撃した。これは歴代大統領によってずっと以前に行われるべきものであったが、誰一人としてそうする勇気や意志を持っていなかったのだ！イランによるアメリカおよびその他の国々に対する長期的かつ継続的な攻撃は、47年間にわたり続いてきた。この期間中に何千人ものアメリカ兵が殺害され、イランの好む兵器である路肩爆弾（IED）によって手足を失ったり、人生が破壊されるほどの重傷を負ったりした数多くの兵士やその他の人々の犠牲は言うまでもない。イランとその指導部、特にカセム・ソレイマニ将軍のせいで、イランの怒りに満ちた、完全に暴力的な行動によって、何千人もの人々が足や腕を失い、人生が破壊されるほどの深刻な負傷を負った。最も重要なことに、2025年6月21/22日、オペレーション・ミッドナイト・ハマーにおいて我が偉大なB-2爆撃機が彼らを攻撃するまで、イランは核兵器保有まであと数週間のところに迫っていた。さらに、極めて重要なことに、我々はバラク・ハセイン・オバマのJCPOA、あるいは一部で「イランに対する米国核降伏法」と呼ばれるものを終了させた。\nここ数ヶ月間におけるイランのますます厚顔無恥な行動には以下が含まれる――大統領、その閣僚、米国の国会議員、その家族、および我々の軍人等を標的とした広範で致命的な陰謀および暗殺工作、大規模な人口密集地上空へのエアロゾル化したフェンタニルの散布計画を含む化学兵器の急速な開発、世界の石油およびエネルギー不足を引き起こす目的でのホルムズ海峡の機雷敷設および閉鎖を含む、世界の海運および世界貿易に対するますます激化する攻撃、核兵器に向けた再度の猛進、欧米各地のジハード主義者セルを利用した計画的なテロ攻撃、欧米の首都を攻撃可能な長距離ミサイルの追求、全世界のテロリストに密輸可能な攻撃用ドローンの開発、そして直近では、75,000人のイラン人デモ参加者が殺害され、さらに多くの人々が残忍かつ不当に投獄されているという事実である。\n私は議会と世界に対し、私が最近機密解除した特定の情報に目を通すよう強く促す。そうすれば、私には行動を起こす絶対的な義務があったことが、誰の目にも明らかになるだろう。IRGC（イスラム革命防衛隊）はイスラムテロの世界的源泉であり、我々皆を殺害することが彼らの強い願いである。この「癌」は根絶されなければならない。1979年の米国大使館占拠と外交官の人質化に始まり、1983年の我が偉大な海兵隊員の爆破（241人が死亡）、そして2000年の米艦コール爆破による17人のアメリカ人の殺害に至るまで、それはあまりにも長い間、世界の災いであった。\nこれらの宗教的狂信者たちは、それ以来中東全域に混乱、死、破壊をまき散らしており、さらに危険な存在になることに傾注している。最も重要なことに、世界最大のテロ支援国家は決して核兵器を保有してはならない。外交には何度も機会が与えられた。最高指導者とIRGCは、公平で公正な合意に向けた数々の試みを無駄にし、その過程で数多くの約束を破ってきた。\nこの声明が、もしイランがいかなる形であれ地域のエネルギーを攻撃した場合、イランのエネルギー、そしてイランのインフラおよび経済のその他の要素が同時に消滅させられるという事実を示すものであることを、ここに強く明言する！イランによる殺戮、テロ、脅迫の何十年を経て、長かった待機期間は終わりを迎えた。最も重要なことに、イランが核兵器を持つことは絶対にない！大統領 ドナルド・J・トランプ"
+    },
+    "truth:117889632457081462": {
+      "post_status": "POSTED",
+      "media_state": "NO_MEDIA",
+      "status_url": "https://www.trumpstruth.org/statuses/44143",
+      "source_text": "<p>There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP</p>",
+      "published": "Sat, 02 Jan 2027 01:23:54 +0000",
+      "retry_count": 1,
+      "updated_at": "2027-01-02T02:16:26.058854Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44143",
+      "first_seen": "2027-01-02T01:41:06.618293Z",
+      "no_media_confirmations": 4,
+      "failure_reason": null,
+      "fingerprint": "fp:There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of Wa",
+      "truth_social_id": "117889632457081462",
+      "source_fingerprint": "fp:There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of Wa",
+      "media_identity": "attachment:117889632457081462:",
+      "translation": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
+      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
+      "expected_embed": "none",
+      "expected_images": 0,
+      "root_rkey": "3n63ki3ua7kuy",
+      "root_record": {
+        "$type": "app.bsky.feed.post",
+        "text": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
+        "createdAt": "2027-01-02T02:06:19.275828Z",
+        "langs": [
+          "ja"
+        ]
+      },
+      "created_records": [
+        {
+          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
+          "rkey": "3n63ki3ua7kuy"
+        }
+      ]
     },
     "truth:117847642946250770": {
       "post_status": "DISCOVERED",
@@ -45389,79 +45389,6 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 66.1MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/884/252/357/071/149/original/e1f6ed76871f072f.mp4",
       "retry_count": 1,
       "next_retry_at": "2027-01-01T19:10:27.005499Z"
-    },
-    "truth:117889632457081462": {
-      "post_status": "POST_VERIFY_PENDING",
-      "media_state": "NO_MEDIA",
-      "status_url": "https://www.trumpstruth.org/statuses/44143",
-      "source_text": "<p>There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of War, Pete Hegseth, Director of the CIA, John Ratcliffe, and Director of National Intelligence, Jay Clayton, will discuss and document the so far very successful attack on the World's State Sponsor of Terror, the Islamic Republic of Iran. I will likewise attend. Thank you for your attention to this matter! President DONALD J. TRUMP</p>",
-      "published": "Sat, 02 Jan 2027 01:23:54 +0000",
-      "retry_count": 1,
-      "updated_at": "2027-01-02T02:06:25.635694Z",
-      "feed_post_id": "https://www.trumpstruth.org/statuses/44143",
-      "first_seen": "2027-01-02T01:41:06.618293Z",
-      "no_media_confirmations": 3,
-      "failure_reason": "投稿後embed確認待ち: 公開APIに投稿が未反映",
-      "fingerprint": "fp:There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of Wa",
-      "truth_social_id": "117889632457081462",
-      "source_fingerprint": "fp:There will be a News Conference tomorrow morning at 9 A.M., at Mar-a-Lago, where Chairman of the Joint Chiefs of Staff, General Caine, Secretary of Wa",
-      "media_identity": "attachment:117889632457081462:",
-      "translation": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
-      "thread_checkpoint": {
-        "root_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
-          "cid": "bafyreicwxvzi2bthgj6bn7uqlycjxhklzzmcrozr4zkb2tlebi3r2yhm6a"
-        },
-        "parent_ref": {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
-          "cid": "bafyreicwxvzi2bthgj6bn7uqlycjxhklzzmcrozr4zkb2tlebi3r2yhm6a"
-        },
-        "next_index": 1,
-        "last_rkey": "3n63ki3ua7kuy",
-        "last_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
-          "createdAt": "2027-01-02T02:06:19.275828Z",
-          "langs": [
-            "ja"
-          ]
-        },
-        "root_rkey": "3n63ki3ua7kuy",
-        "root_record": {
-          "$type": "app.bsky.feed.post",
-          "text": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
-          "createdAt": "2027-01-02T02:06:19.275828Z",
-          "langs": [
-            "ja"
-          ]
-        },
-        "created_records": [
-          {
-            "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
-            "rkey": "3n63ki3ua7kuy"
-          }
-        ]
-      },
-      "root_uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
-      "expected_embed": "none",
-      "expected_images": 0,
-      "root_rkey": "3n63ki3ua7kuy",
-      "root_record": {
-        "$type": "app.bsky.feed.post",
-        "text": "明朝午前9時、マー・ア・ラゴにおいて記者会見を行う。統合参謀本部議長のケイン将軍、戦争長官のピート・ヘグセス、CIA長官のジョン・ラトクリフ、国家情報長官のジェイ・クレイトンが出席し、世界のテロ支援国家であるイラン・イスラム共和国に対する、これまでのところ非常に成功している攻撃について説明と報告を行う。私も同様に出席する。本件にご注目いただき感謝する！ ドナルド・J・トランプ大統領",
-        "createdAt": "2027-01-02T02:06:19.275828Z",
-        "langs": [
-          "ja"
-        ]
-      },
-      "created_records": [
-        {
-          "uri": "at://did:plc:pei54lmz7zh5mz2tvsua7pqz/app.bsky.feed.post/3n63ki3ua7kuy",
-          "rkey": "3n63ki3ua7kuy"
-        }
-      ],
-      "failure_stage": "VERIFY",
-      "next_retry_at": "2027-01-02T02:11:25.635710Z"
     }
   }
 }
