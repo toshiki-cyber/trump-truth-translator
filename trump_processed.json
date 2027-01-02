@@ -45389,6 +45389,23 @@
       "failure_reason": "動画候補がすべて不正: 動画サイズ超過: 66.1MB > 50MB / 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/884/252/357/071/149/original/e1f6ed76871f072f.mp4",
       "retry_count": 1,
       "next_retry_at": "2027-01-01T19:10:27.005499Z"
+    },
+    "truth:117891282224988113": {
+      "post_status": "RETRY",
+      "media_state": "READY",
+      "status_url": "https://www.trumpstruth.org/statuses/44144",
+      "source_text": "<p></p><p><a href=\"https://truth-archive.us-iad-1.linodeobjects.com/attachments/19349/60b86864d1d40f9a-1a027553981a.jpg\">View image</a></p>",
+      "published": "Sat, 02 Jan 2027 08:23:27 +0000",
+      "retry_count": 1,
+      "updated_at": "2027-01-02T08:36:09.341169Z",
+      "feed_post_id": "https://www.trumpstruth.org/statuses/44144",
+      "source_fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19349/60b86864d1d40f9a-1a027553981a.jpg",
+      "media_identity": "attachment:117891282224988113:60b86864d1d40f9a.jpg",
+      "failure_reason": "Blueskyメディアアップロード失敗: 403 Client Error: Forbidden for url: https://static-assets-1.truthsocial.com/tmtg:prime-ts-assets/media_attachments/files/117/891/280/840/432/121/small/60b86864d1d40f9a.jpg",
+      "fingerprint": "fp:https://truth-archive.us-iad-1.linodeobjects.com/attachments/19349/60b86864d1d40f9a-1a027553981a.jpg",
+      "truth_social_id": "117891282224988113",
+      "failure_stage": "MEDIA_UPLOAD",
+      "next_retry_at": "2027-01-02T08:41:09.341183Z"
     }
   }
 }
